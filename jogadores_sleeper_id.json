@@ -1,0 +1,5591 @@
+[
+ {
+  "sleeper_id": "11565",
+  "nome": "J.J. McCarthy",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "NYG",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "3257",
+  "nome": "Jacoby Brissett",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "3198",
+  "nome": "Derrick Henry",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "9221",
+  "nome": "Jahmyr Gibbs",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "DET",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "7611",
+  "nome": "Rhamondre Stevenson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NE",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "9753",
+  "nome": "Zach Charbonnet",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "SEA",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "12491",
+  "nome": "Corey Kiner",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NE",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "7525",
+  "nome": "DeVonta Smith",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "PHI",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "2216",
+  "nome": "Mike Evans",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "SF",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "9997",
+  "nome": "Zay Flowers",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "7562",
+  "nome": "Tutu Atwell",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LAR",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "7571",
+  "nome": "Rashod Bateman",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "4039",
+  "nome": "Cooper Kupp",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "SEA",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "8131",
+  "nome": "Isaiah Likely",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "NYG",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "11603",
+  "nome": "AJ Barner",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "SEA",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "9482",
+  "nome": "Michael Mayer",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "LV",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "8400",
+  "nome": "Travis Jones",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "8269",
+  "nome": "Jordan Davis",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "JAX",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "10916",
+  "nome": "Kobie Turner",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "LAR",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "4135",
+  "nome": "Trey Hendrickson",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "13457",
+  "nome": "Gabe Jacas",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "NE",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "5912",
+  "nome": "Carl Granderson",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "NO",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "7726",
+  "nome": "Derrick Barnes",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DET",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "4118",
+  "nome": "Alex Anzalone",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "TB",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "10935",
+  "nome": "Trenton Simpson",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "12140",
+  "nome": "Omar Speights",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LAR",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "8680",
+  "nome": "Jack Gibbens",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "ARI",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "8339",
+  "nome": "Kyle Hamilton",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "7811",
+  "nome": "Talanoa Hufanga",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DEN",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "3233",
+  "nome": "Kevin Byard III",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NE",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "13385",
+  "nome": "Mansoor Delane",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "KC",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "5876",
+  "nome": "Julian Love",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "SEA",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "4881",
+  "nome": "Lamar Jackson",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "10232",
+  "nome": "Michael Wilson",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "ARI",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "10944",
+  "nome": "Tavius Robinson",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "8476",
+  "nome": "DaRon Bland",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "13293",
+  "nome": "Ja'Kobi Lane",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "13268",
+  "nome": "Elijah Sarratt",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "13324",
+  "nome": "Matt Hibner",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "BAL",
+  "franquia": "Ravens"
+ },
+ {
+  "sleeper_id": "4984",
+  "nome": "Josh Allen",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "1166",
+  "nome": "Kirk Cousins",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "MIN",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "8138",
+  "nome": "James Cook III",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "6790",
+  "nome": "D'Andre Swift",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CHI",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "12504",
+  "nome": "Kaleb Johnson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "GB",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "11575",
+  "nome": "Ray Davis",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "11588",
+  "nome": "Jawhar Jordan",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "HOU",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "6918",
+  "nome": "Salvon Ahmed",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CHI",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "4983",
+  "nome": "DJ Moore",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "8134",
+  "nome": "Khalil Shakir",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "11637",
+  "nome": "Keon Coleman",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "12519",
+  "nome": "Luther Burden III",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CHI",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "11646",
+  "nome": "Jalen Coker",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CAR",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "11834",
+  "nome": "Devaughn Vele",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NO",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "9484",
+  "nome": "Tucker Kraft",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "GB",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "10236",
+  "nome": "Dalton Kincaid",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "6125",
+  "nome": "Jeffery Simmons",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "CHI",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "7627",
+  "nome": "Greg Rousseau",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "5841",
+  "nome": "Ed Oliver",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "3172",
+  "nome": "DeForest Buckner",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "SF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "12612",
+  "nome": "T.J. Sanders",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "6868",
+  "nome": "DJ Wonnum",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "DET",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "4967",
+  "nome": "Bradley Chubb",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "5041",
+  "nome": "Fred Warner",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "SF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "8329",
+  "nome": "Devin Lloyd",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CAR",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "8311",
+  "nome": "Terrel Bernard",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "13375",
+  "nome": "Sonny Styles",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "WAS",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "4081",
+  "nome": "Budda Baker",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "ARI",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "8487",
+  "nome": "Christian Benford",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "8752",
+  "nome": "Ja'Quan McMillian",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "DEN",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "10974",
+  "nome": "Antonio Johnson",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "JAX",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "6923",
+  "nome": "Geno Stone",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "8362",
+  "nome": "Leo Chenal",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "WAS",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "13281",
+  "nome": "Jordyn Tyson",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NO",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "13417",
+  "nome": "De'Zhaun Stribling",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "SF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "13402",
+  "nome": "Skyler Bell",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "BUF",
+  "franquia": "Bills"
+ },
+ {
+  "sleeper_id": "6770",
+  "nome": "Joe Burrow",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "CIN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "11566",
+  "nome": "Jayden Daniels",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "WAS",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "9224",
+  "nome": "Chase Brown",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CIN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "13286",
+  "nome": "Jadarian Price",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "SEA",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "12490",
+  "nome": "Bhayshul Tuten",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "JAX",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "7564",
+  "nome": "Ja'Marr Chase",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CIN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "8144",
+  "nome": "Chris Olave",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NO",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "6819",
+  "nome": "Michael Pittman Jr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "PIT",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "7049",
+  "nome": "Jauan Jennings",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": NaN,
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "1479",
+  "nome": "Keenan Allen",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "SF",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "13296",
+  "nome": "Caleb Douglas",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "MIA",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "10226",
+  "nome": "Andrei Iosivas",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CIN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "4993",
+  "nome": "Mike Gesicki",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "CIN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "12506",
+  "nome": "Harold Fannin Jr.",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "CLE",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "5816",
+  "nome": "Nick Bosa",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "SF",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "12652",
+  "nome": "Deone Walker",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "BUF",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "11827",
+  "nome": "Jonah Laulu",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "TEN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "10911",
+  "nome": "Derick Hall",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "SEA",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "4032",
+  "nome": "Jonathan Allen",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "CIN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "1947",
+  "nome": "Jadeveon Clowney",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "HOU",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "2036",
+  "nome": "Khalil Mack",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LAC",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "6119",
+  "nome": "Devin White",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DET",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "1052",
+  "nome": "Demario Davis",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NYJ",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "5346",
+  "nome": "Zaire Franklin",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "GB",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "12617",
+  "nome": "Demetrius Knight Jr.",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CIN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "12614",
+  "nome": "Shemar James",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DAL",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "7659",
+  "nome": "Tre'von Moehrig",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "CAR",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "6888",
+  "nome": "Antoine Winfield Jr.",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "TB",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "7136",
+  "nome": "Kam Curl",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "LAR",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "5792",
+  "nome": "Jeremy Reaves",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "WAS",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "11675",
+  "nome": "Kool-Aid McKinstry",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NO",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "12605",
+  "nome": "Jacob Parrish",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "TB",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "11726",
+  "nome": "Kamren Kinchens",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "LAR",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "8294",
+  "nome": "Bryan Cook",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "CIN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "9508",
+  "nome": "Tyjae Spears",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "TEN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "6815",
+  "nome": "Zack Baun",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "PHI",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "13288",
+  "nome": "Nicholas Singleton",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "TEN",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "13311",
+  "nome": "Chris Bell",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "MIA",
+  "franquia": "Bengals"
+ },
+ {
+  "sleeper_id": "12524",
+  "nome": "Shedeur Sanders",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "5870",
+  "nome": "Daniel Jones",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "ATL",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "6806",
+  "nome": "J.K. Dobbins",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "JAX",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "12512",
+  "nome": "Quinshon Judkins",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "11581",
+  "nome": "MarShawn Lloyd",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "GB",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "12469",
+  "nome": "Dylan Sampson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "6130",
+  "nome": "Devin Singletary",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NYG",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "6801",
+  "nome": "Tee Higgins",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CIN",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "8112",
+  "nome": "Drake London",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "ATL",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "6783",
+  "nome": "Jerry Jeudy",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "13346",
+  "nome": "Denzel Boston",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "2449",
+  "nome": "Stefon Diggs",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "WAS",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "8110",
+  "nome": "Jake Ferguson",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "DAL",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "5022",
+  "nome": "Dallas Goedert",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "PHI",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "6865",
+  "nome": "Colby Parkinson",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "LAR",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "3973",
+  "nome": "Myles Garrett",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "LAR",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "5991",
+  "nome": "Maxx Crosby",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "LV",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "11665",
+  "nome": "Jared Verse",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "12556",
+  "nome": "Donovan Ezeiruaku",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "DAL",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "2393",
+  "nome": "Danielle Hunter",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "HOU",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "8267",
+  "nome": "Nakobe Dean",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LV",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "10933",
+  "nome": "DeMarvion Overshown",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DAL",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "11724",
+  "nome": "Trevin Wallace",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NYJ",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "12083",
+  "nome": "Winston Reid",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "10949",
+  "nome": "Chamarri Conner",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "KC",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "11352",
+  "nome": "Ronnie Hickman",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "12597",
+  "nome": "Nick Emmanwori",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "SEA",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "11678",
+  "nome": "Cooper DeJean",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "PHI",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "12559",
+  "nome": "Shavon Revel Jr.",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DAL",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "12588",
+  "nome": "Kevin Winston Jr.",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "TEN",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "6836",
+  "nome": "A.J. Terrell Jr.",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "ATL",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "4964",
+  "nome": "Denzel Ward",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "4017",
+  "nome": "Deshaun Watson",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "12540",
+  "nome": "Chimere Dike",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "TEN",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "8376",
+  "nome": "Alex Wright",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "12578",
+  "nome": "Carson Schwesinger",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CLE",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "11687",
+  "nome": "Edgerrin Cooper",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "GB",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "13275",
+  "nome": "Ty Simpson",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "LAR",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "13320",
+  "nome": "Zachariah Branch",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "ATL",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "13389",
+  "nome": "Avieon Terrell",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "ATL",
+  "franquia": "Browns"
+ },
+ {
+  "sleeper_id": "8183",
+  "nome": "Brock Purdy",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "SF",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "11563",
+  "nome": "Bo Nix",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "4199",
+  "nome": "Aaron Jones Sr.",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "MIN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "13345",
+  "nome": "Jonah Coleman",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "9511",
+  "nome": "Keaton Mitchell",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "LAC",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "13337",
+  "nome": "Emmett Johnson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "KC",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "12489",
+  "nome": "RJ Harvey",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "12457",
+  "nome": "Jaydon Blue",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NO",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "6786",
+  "nome": "CeeDee Lamb",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "DAL",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "7526",
+  "nome": "Jaylen Waddle",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "5045",
+  "nome": "Courtland Sutton",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "5872",
+  "nome": "Deebo Samuel Sr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "SF",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "12492",
+  "nome": "Pat Bryant",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "11618",
+  "nome": "Jalen McMillan",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "TB",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "9494",
+  "nome": "Marvin Mims Jr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "10859",
+  "nome": "Sam LaPorta",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "DET",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "12502",
+  "nome": "Gunnar Helm",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "TEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "12493",
+  "nome": "Oronde Gadsden",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "LAC",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "5871",
+  "nome": "Zach Allen",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "12585",
+  "nome": "James Pearce Jr.",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "ATL",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "11658",
+  "nome": "Darius Robinson",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "ARI",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "8280",
+  "nome": "Nik Bonitto",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "4070",
+  "nome": "T.J. Watt",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "PIT",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "7765",
+  "nome": "Jonathon Cooper",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "12571",
+  "nome": "Mike Green",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "BAL",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "4960",
+  "nome": "Roquan Smith",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "BAL",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "2617",
+  "nome": "Alex Singleton",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "6977",
+  "nome": "Justin Strnad",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DEN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "11701",
+  "nome": "Junior Colson",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LAC",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "5017",
+  "nome": "Jessie Bates III",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "JAX",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "5864",
+  "nome": "Byron Murphy Jr.",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "MIN",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "11656",
+  "nome": "Nate Wiggins",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "BAL",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "5946",
+  "nome": "Jamel Dean",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "PIT",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "12591",
+  "nome": "Xavier Watts",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "ATL",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "11731",
+  "nome": "Malik Mustapha",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "SF",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "13353",
+  "nome": "Chris Brazzell II",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CAR",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "13278",
+  "nome": "Max Klare",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "LAR",
+  "franquia": "Broncos"
+ },
+ {
+  "sleeper_id": "6797",
+  "nome": "Justin Herbert",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "LAC",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "96",
+  "nome": "Aaron Rodgers",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": NaN,
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "9229",
+  "nome": "Anthony Richardson Sr.",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "IND",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "9509",
+  "nome": "Bijan Robinson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "ATL",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "12495",
+  "nome": "Ollie Gordon II",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "MIA",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "12474",
+  "nome": "Woody Marks",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "11643",
+  "nome": "Jaylen Wright",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "MIA",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "11729",
+  "nome": "Sione Vaki",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "DET",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "7569",
+  "nome": "Nico Collins",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "5947",
+  "nome": "Jakobi Meyers",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "JAX",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "11628",
+  "nome": "Marvin Harrison Jr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "12520",
+  "nome": "Xavier Restrepo",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "TEN",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "4217",
+  "nome": "George Kittle",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "SF",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "5844",
+  "nome": "T.J. Hockenson",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "MIN",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "5001",
+  "nome": "Dalton Schultz",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "12573",
+  "nome": "Mason Graham",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "CLE",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "8360",
+  "nome": "Logan Hall",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "11677",
+  "nome": "Braden Fiske",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "LAR",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "2227",
+  "nome": "Aaron Donald",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "LAR",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "10892",
+  "nome": "Will Anderson Jr.",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "7635",
+  "nome": "Jaelan Phillips",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CAR",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "6065",
+  "nome": "Cody Barton",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "TEN",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "10970",
+  "nome": "Henry To'oTo'o",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "7647",
+  "nome": "Pete Werner",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NO",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "13365",
+  "nome": "Anthony Hill Jr.",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "TEN",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "13453",
+  "nome": "Jacob Rodriguez",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIA",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "13488",
+  "nome": "Kaleb Elarms-Orr",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "BUF",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "8406",
+  "nome": "Reed Blankenship",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "10918",
+  "nome": "Mekhi Blackmon",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "CLE",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "7058",
+  "nome": "Jaylinn Hawkins",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "SS",
+  "nfl": "BAL",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "11662",
+  "nome": "Quinyon Mitchell",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "PHI",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "11685",
+  "nome": "Kamari Lassiter",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "6333",
+  "nome": "Keisean Nixon",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "GB",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "5892",
+  "nome": "David Montgomery",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "8126",
+  "nome": "Wan'Dale Robinson",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "TEN",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "12536",
+  "nome": "Jaylin Noel",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "6485",
+  "nome": "Azeez Al-Shaair",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "13372",
+  "nome": "R Mason Thomas",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "KC",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "13406",
+  "nome": "Kamari Ramsey",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "HOU",
+  "franquia": "Texans"
+ },
+ {
+  "sleeper_id": "2306",
+  "nome": "Jameis Winston",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "NYG",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "4866",
+  "nome": "Saquon Barkley",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "PHI",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "6813",
+  "nome": "Jonathan Taylor",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "4035",
+  "nome": "Alvin Kamara",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NO",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "11583",
+  "nome": "Jonathon Brooks",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CAR",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "12534",
+  "nome": "Kyle Monangai",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CHI",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "13424",
+  "nome": "Seth McGowan",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "12501",
+  "nome": "Matthew Golden",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "GB",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "8135",
+  "nome": "Treylon Burks",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "WAS",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "12518",
+  "nome": "Tyler Warren",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "8127",
+  "nome": "Charlie Kolar",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "LAC",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "2064",
+  "nome": "DeMarcus Lawrence",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "SEA",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "4999",
+  "nome": "Josh Sweat",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "ARI",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "11669",
+  "nome": "Laiatu Latu",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "11328",
+  "nome": "Jalen Redmond",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "MIN",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "4168",
+  "nome": "Grover Stewart",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "10901",
+  "nome": "Keeanu Benton",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "NT",
+  "nfl": "PIT",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "13388",
+  "nome": "CJ Allen",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "6131",
+  "nome": "Mack Wilson Sr.",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "ARI",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "11017",
+  "nome": "Dee Winters",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DAL",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "7023",
+  "nome": "Willie Gay Jr.",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIA",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "6348",
+  "nome": "Del'Shawn Phillips",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LAC",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "7715",
+  "nome": "Cam Bynum",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "8290",
+  "nome": "Sauce Gardner",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "5493",
+  "nome": "Charvarius Ward",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "11682",
+  "nome": "Cole Bishop",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "BUF",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "12625",
+  "nome": "Justin Walley",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "6301",
+  "nome": "Nick Scott",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "CAR",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "6901",
+  "nome": "Joshua Metellus",
+  "pos_black_belt": "DB/LB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "MIN",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "6904",
+  "nome": "Jalen Hurts",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "PHI",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "12508",
+  "nome": "Jaxson Dart",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "NYG",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "11559",
+  "nome": "Michael Penix Jr.",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "ATL",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "5927",
+  "nome": "Terry McLaurin",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "WAS",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "2133",
+  "nome": "Davante Adams",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LAR",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "4950",
+  "nome": "Christian Kirk",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "SF",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "12521",
+  "nome": "Elijah Arroyo",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "SEA",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "12562",
+  "nome": "Nic Scourton",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "CAR",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "10880",
+  "nome": "Jack Campbell",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DET",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "6860",
+  "nome": "Akeem Davis-Gaither",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "13319",
+  "nome": "Oscar Delp",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "NO",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "13384",
+  "nome": "A.J. Haulcy",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "IND",
+  "franquia": "Colts"
+ },
+ {
+  "sleeper_id": "7523",
+  "nome": "Trevor Lawrence",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "JAX",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "9758",
+  "nome": "C.J. Stroud",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "HOU",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "5850",
+  "nome": "Josh Jacobs",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "GB",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "10219",
+  "nome": "Chris Rodriguez Jr.",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "JAX",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "10235",
+  "nome": "Roschon Johnson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CHI",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "12969",
+  "nome": "Lan Larison",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NE",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "12472",
+  "nome": "Raheim Sanders",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CLE",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "11631",
+  "nome": "Brian Thomas Jr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "JAX",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "9504",
+  "nome": "Kayshon Boutte",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "HOU",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "10229",
+  "nome": "Rashee Rice",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "KC",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "12547",
+  "nome": "Kyle Williams",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NE",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "11783",
+  "nome": "Ryan Flournoy",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "DAL",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "8130",
+  "nome": "Trey McBride",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "ARI",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "4066",
+  "nome": "Evan Engram",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "DEN",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "11668",
+  "nome": "Byron Murphy II",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "SEA",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "10904",
+  "nome": "Keion White",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "SF",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "11703",
+  "nome": "Jalyx Hunt",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "PHI",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "8265",
+  "nome": "Travon Walker",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "JAX",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "7626",
+  "nome": "Odafe Oweh",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "WAS",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "10873",
+  "nome": "Nolan Smith Jr.",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "PHI",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "5332",
+  "nome": "Foyesade Oluokun",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "JAX",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "5843",
+  "nome": "Devin Bush",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CHI",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "6214",
+  "nome": "Quincy Williams",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CLE",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "10923",
+  "nome": "Dorian Williams",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "BUF",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "13379",
+  "nome": "Josiah Trotter",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "TB",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "10947",
+  "nome": "Ventrell Miller",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "JAX",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "8314",
+  "nome": "Jalen Pitre",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "HOU",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "8305",
+  "nome": "Montaric Brown",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "JAX",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "8392",
+  "nome": "Nick Cross",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "WAS",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "13376",
+  "nome": "Caleb Downs",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DAL",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "12712",
+  "nome": "Marcus Harris",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "TEN",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "7016",
+  "nome": "Jeremy Chinn",
+  "pos_black_belt": "DB/LB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "LV",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "12530",
+  "nome": "Travis Hunter",
+  "pos_black_belt": "DB/WR",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "JAX",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "13287",
+  "nome": "Jeremiyah Love",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "ARI",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "8142",
+  "nome": "Alec Pierce",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "IND",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "12590",
+  "nome": "Alfred Collins",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "SF",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "13455",
+  "nome": "TJ Parker",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "BUF",
+  "franquia": "Jaguars"
+ },
+ {
+  "sleeper_id": "6804",
+  "nome": "Jordan Love",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "GB",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "4034",
+  "nome": "Christian McCaffrey",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "SF",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "8151",
+  "nome": "Kenneth Walker III",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "8408",
+  "nome": "Jordan Mason",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "MIN",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "8136",
+  "nome": "Rachaad White",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "WAS",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "6794",
+  "nome": "Justin Jefferson",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "MIN",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "8146",
+  "nome": "Garrett Wilson",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NYJ",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "11624",
+  "nome": "Xavier Worthy",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "12483",
+  "nome": "Jack Bech",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LV",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "7553",
+  "nome": "Kyle Pitts Sr.",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "ATL",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "9479",
+  "nome": "Darnell Washington",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "PIT",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "3558",
+  "nome": "Chris Jones",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "11699",
+  "nome": "Jer'Zhan Newton",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "WAS",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "12623",
+  "nome": "Ashton Gillotte",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "12610",
+  "nome": "Princely Umanmielen",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "CAR",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "6800",
+  "nome": "K'Lavon Chaisson",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "WAS",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "5839",
+  "nome": "Rashan Gary",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DAL",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "7637",
+  "nome": "Zaven Collins",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "ARI",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "7648",
+  "nome": "Nick Bolton",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "5580",
+  "nome": "Frankie Luvu",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "WAS",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "7921",
+  "nome": "Christian Elliss",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NE",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "12672",
+  "nome": "Jeffrey Bassa",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "13482",
+  "nome": "Kendal Daniels",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "ATL",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "13520",
+  "nome": "Jaden Dugger",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "SF",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "7667",
+  "nome": "Tyson Campbell",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "CLE",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "12567",
+  "nome": "Malaki Starks",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "BAL",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "12622",
+  "nome": "Nohl Williams",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "12619",
+  "nome": "Jonas Sanker",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NO",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "7117",
+  "nome": "L'Jarius Sneed",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "6896",
+  "nome": "Amik Robertson",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "WAS",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "13485",
+  "nome": "Will Lee III",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "CAR",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "12183",
+  "nome": "Chris Roland-Wallace",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "9493",
+  "nome": "Puka Nacua",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LAR",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "13501",
+  "nome": "Gracen Halton",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "SF",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "12568",
+  "nome": "Jalon Walker",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "ATL",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "13347",
+  "nome": "Demond Claiborne",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "MIN",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "13302",
+  "nome": "Adam Randall",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "BAL",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "13390",
+  "nome": "Peter Woods",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "KC",
+  "franquia": "Chiefs"
+ },
+ {
+  "sleeper_id": "11560",
+  "nome": "Caleb Williams",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "CHI",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "13269",
+  "nome": "Fernando Mendoza",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12527",
+  "nome": "Ashton Jeanty",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "8132",
+  "nome": "Tyler Allgeier",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "ARI",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "13305",
+  "nome": "Mike Washington Jr.",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "9225",
+  "nome": "Tank Bigsby",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "PHI",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12467",
+  "nome": "Jordan James",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "SF",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "8180",
+  "nome": "Jalen Nailor",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "11632",
+  "nome": "Malik Nabers",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NYG",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "9756",
+  "nome": "Jordan Addison",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "MIN",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "10213",
+  "nome": "Tre Tucker",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12541",
+  "nome": "Dont'e Thornton Jr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "13394",
+  "nome": "Josh Cameron",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "JAX",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "8210",
+  "nome": "Chig Okonkwo",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "WAS",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12517",
+  "nome": "Colston Loveland",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "CHI",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "11604",
+  "nome": "Brock Bowers",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "6782",
+  "nome": "Chase Young",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "NO",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12552",
+  "nome": "Walter Nolen III",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "ARI",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "11760",
+  "nome": "Austin Booker",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "CHI",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "7633",
+  "nome": "Kwity Paye",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "7640",
+  "nome": "Micah Parsons",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "GB",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12574",
+  "nome": "Abdul Carter",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "NYG",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "8266",
+  "nome": "Quay Walker",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "6302",
+  "nome": "Kaden Elliss",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NO",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "6217",
+  "nome": "Blake Cashman",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIN",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "6141",
+  "nome": "Drue Tranquill",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "KC",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "11470",
+  "nome": "Drake Thomas",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "SEA",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12566",
+  "nome": "Jihaad Campbell",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "PHI",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "10891",
+  "nome": "Devon Witherspoon",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "SEA",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "10905",
+  "nome": "Brian Branch",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DET",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12557",
+  "nome": "Jahdae Barron",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DEN",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "13398",
+  "nome": "Treydan Stukes",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12604",
+  "nome": "Andrew Mukuba",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "PHI",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "13369",
+  "nome": "Brandon Cisse",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "GB",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "8188",
+  "nome": "Tyquan Thornton",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "KC",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "8289",
+  "nome": "Aidan Hutchinson",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "DET",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "12565",
+  "nome": "Will Johnson",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "ARI",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "13368",
+  "nome": "Jermod McCoy",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "LV",
+  "franquia": "Raiders"
+ },
+ {
+  "sleeper_id": "421",
+  "nome": "Matthew Stafford",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "LAR",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "11564",
+  "nome": "Drake Maye",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "NE",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "12507",
+  "nome": "Omarion Hampton",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "8205",
+  "nome": "Isiah Pacheco",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "DET",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "11586",
+  "nome": "Blake Corum",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "LAR",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "12533",
+  "nome": "Jacory Croskey-Merritt",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "WAS",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "9488",
+  "nome": "Jaxon Smith-Njigba",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "SEA",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "8148",
+  "nome": "Jameson Williams",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "DET",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "8676",
+  "nome": "Rashid Shaheed",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "SEA",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "9754",
+  "nome": "Quentin Johnston",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "11635",
+  "nome": "Ladd McConkey",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "7002",
+  "nome": "Juwan Johnson",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "NO",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "4033",
+  "nome": "David Njoku",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "8172",
+  "nome": "Greg Dulcich",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "MIA",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "6118",
+  "nome": "Quinnen Williams",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "DAL",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "5847",
+  "nome": "Dexter Lawrence II",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "CIN",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "12602",
+  "nome": "Mykel Williams",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "SF",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "13341",
+  "nome": "Akheem Mesidor",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "11743",
+  "nome": "Justin Eboigbe",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "13377",
+  "nome": "Arvell Reese",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NYG",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "10921",
+  "nome": "Yaya Diaby",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "TB",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "6807",
+  "nome": "Patrick Queen",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "PIT",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "6056",
+  "nome": "Dre Greenlaw",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "SF",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "10914",
+  "nome": "Daiyan Henley",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "6941",
+  "nome": "Troy Dye",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "2353",
+  "nome": "Denzel Perryman",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "11752",
+  "nome": "Jeremiah Trotter Jr.",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "PHI",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "10881",
+  "nome": "Christian Gonzalez",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NE",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "12647",
+  "nome": "Billy Bowman Jr.",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "ATL",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "11779",
+  "nome": "Tarheeb Still",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "11749",
+  "nome": "Cam Hart",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "7641",
+  "nome": "Pat Surtain II",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "DEN",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "5372",
+  "nome": "D.J. Reed",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "DET",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "8286",
+  "nome": "Dax Hill",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "CIN",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "8154",
+  "nome": "Brian Robinson Jr.",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "ATL",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "10222",
+  "nome": "Jayden Reed",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "GB",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "5862",
+  "nome": "Brian Burns",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "NYG",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "4968",
+  "nome": "Tremaine Edmunds",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NYG",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "7677",
+  "nome": "Divine Deablo",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "ATL",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "4971",
+  "nome": "Derwin James Jr.",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "LAC",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "13405",
+  "nome": "Kaytron Allen",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "MIA",
+  "franquia": "Chargers"
+ },
+ {
+  "sleeper_id": "3294",
+  "nome": "Dak Prescott",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "DAL",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "11292",
+  "nome": "Tommy DeVito",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "NE",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "7021",
+  "nome": "Rico Dowdle",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "PIT",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "4147",
+  "nome": "Samaje Perine",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CIN",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "9757",
+  "nome": "Kendre Miller",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "DAL",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "4037",
+  "nome": "Chris Godwin Jr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "TB",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "12526",
+  "nome": "Tetairoa McMillan",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CAR",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "9502",
+  "nome": "Tank Dell",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "HOU",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "12509",
+  "nome": "Tre' Harris",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LAC",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "13338",
+  "nome": "Kevin Coleman Jr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "MIA",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "8111",
+  "nome": "Cade Otton",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "TB",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "6784",
+  "nome": "Derrick Brown",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "CAR",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "10888",
+  "nome": "Jalen Carter",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "PHI",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "843",
+  "nome": "Cameron Heyward",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "PIT",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "10879",
+  "nome": "Calijah Kancey",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "TB",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "8355",
+  "nome": "Kayvon Thibodeaux",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "NYG",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "10917",
+  "nome": "Byron Young",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LAR",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "11663",
+  "nome": "Chop Robinson",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "MIA",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "6921",
+  "nome": "Josh Uche",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIA",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "6949",
+  "nome": "Jordyn Brooks",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIA",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "7782",
+  "nome": "Isaiah McDuffie",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "GB",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "11086",
+  "nome": "Ivan Pace Jr.",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIN",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "6315",
+  "nome": "Tyrel Dodson",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CAR",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "6911",
+  "nome": "Brandon Jones",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DEN",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "6788",
+  "nome": "Xavier McKinney",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "GB",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "4071",
+  "nome": "Marlon Humphrey",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "BAL",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "10930",
+  "nome": "Riley Moss",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DEN",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "11686",
+  "nome": "Javon Bullard",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "GB",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "12673",
+  "nome": "Dante Trader Jr.",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "MIA",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "10906",
+  "nome": "JuJu Brents",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "MIA",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "9226",
+  "nome": "De'Von Achane",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "MIA",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "4137",
+  "nome": "James Conner",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "ARI",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "11589",
+  "nome": "Trey Benson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "ARI",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "12048",
+  "nome": "George Holani",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "SEA",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "11638",
+  "nome": "Ricky Pearsall",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "SF",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "4454",
+  "nome": "Kendrick Bourne",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "ARI",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "13370",
+  "nome": "Chris Johnson",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "MIA",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "13294",
+  "nome": "Makai Lemon",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "PHI",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "13301",
+  "nome": "Antonio Williams",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "WAS",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "13371",
+  "nome": "Dillon Thieneman",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "CHI",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "13360",
+  "nome": "Emmanuel McNeil-Warren",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "CLE",
+  "franquia": "Dolphins"
+ },
+ {
+  "sleeper_id": "3163",
+  "nome": "Jared Goff",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "DET",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "4943",
+  "nome": "Sam Darnold",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "SEA",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "8150",
+  "nome": "Kyren Williams",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "LAR",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "7588",
+  "nome": "Javonte Williams",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "DAL",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "11435",
+  "nome": "Emanuel Wilson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "SEA",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "8121",
+  "nome": "Romeo Doubs",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "13274",
+  "nome": "Germie Bernard",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "PIT",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "13075",
+  "nome": "Myles Price",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "MIN",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "9501",
+  "nome": "DeMario Douglas",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "1466",
+  "nome": "Travis Kelce",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "KC",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "3271",
+  "nome": "Tyler Higbee",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "LAR",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "6124",
+  "nome": "Montez Sweat",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "CHI",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "2311",
+  "nome": "Leonard Williams",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "SEA",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "957",
+  "nome": "Cameron Jordan",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "NO",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "5865",
+  "nome": "Dre'Mont Jones",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "7696",
+  "nome": "Milton Williams",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "6183",
+  "nome": "Andrew Van Ginkel",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIN",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "5726",
+  "nome": "Robert Spillane",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "4413",
+  "nome": "Eric Wilson",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIN",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "8659",
+  "nome": "Nate Landman",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "LAR",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "1233",
+  "nome": "Bobby Wagner",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "DET",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "11842",
+  "nome": "Tatum Bethune",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "TEN",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "8359",
+  "nome": "Marcus Jones",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "7069",
+  "nome": "Alohi Gilman",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "KC",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "6025",
+  "nome": "Mike Jackson",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "CAR",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "8104",
+  "nome": "Dee Alford",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "BUF",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "11710",
+  "nome": "Calen Bullock",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "HOU",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "12654",
+  "nome": "Craig Woodson",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "11739",
+  "nome": "Evan Williams",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "GB",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "7682",
+  "nome": "Elijah Molden",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "LAC",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "12529",
+  "nome": "TreVeyon Henderson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "5859",
+  "nome": "A.J. Brown",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "11610",
+  "nome": "Malik Washington",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "MIA",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "12484",
+  "nome": "Jayden Higgins",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "HOU",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "12487",
+  "nome": "Terrance Ferguson",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "LAR",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "5030",
+  "nome": "Harold Landry III",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "13421",
+  "nome": "Eli Raridon",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "13340",
+  "nome": "Rueben Bain Jr.",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "TB",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "13542",
+  "nome": "Namdi Obiazor",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NE",
+  "franquia": "Patriots"
+ },
+ {
+  "sleeper_id": "12545",
+  "nome": "Tyler Shough",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "NO",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "4892",
+  "nome": "Baker Mayfield",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "TB",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "8155",
+  "nome": "Breece Hall",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "7543",
+  "nome": "Travis Etienne Jr.",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NO",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "7594",
+  "nome": "Chuba Hubbard",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "CAR",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "13414",
+  "nome": "Kaelon Black",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "SF",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "11576",
+  "nome": "Braelon Allen",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "12787",
+  "nome": "Josh Williams",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "TB",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "9487",
+  "nome": "Parker Washington",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "JAX",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "9500",
+  "nome": "Josh Downs",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "KC",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "13276",
+  "nome": "Omar Cooper Jr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "12514",
+  "nome": "Emeka Egbuka",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "TB",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "12718",
+  "nome": "Konata Mumpfield",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "LAR",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "11625",
+  "nome": "Adonai Mitchell",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "13330",
+  "nome": "Kenyon Sadiq",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "9480",
+  "nome": "Brenton Strange",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "JAX",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "12498",
+  "nome": "Mason Taylor",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "10885",
+  "nome": "Lukas Van Ness",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "GB",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "7678",
+  "nome": "Joseph Ossai",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "10940",
+  "nome": "Nick Herbig",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "PIT",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "13363",
+  "nome": "David Bailey",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "7841",
+  "nome": "Jamien Sherwood",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "5960",
+  "nome": "T.J. Edwards",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CHI",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "13165",
+  "nome": "Easton Mascarenas-Arnold",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CLE",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "12646",
+  "nome": "Barrett Carter",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CIN",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "11712",
+  "nome": "Ty'Ron Hopper",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "GB",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "5944",
+  "nome": "Bobby Okereke",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CAR",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "4963",
+  "nome": "Minkah Fitzpatrick",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "8395",
+  "nome": "Dane Belton",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "10927",
+  "nome": "Jordan Battle",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "CIN",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "8330",
+  "nome": "Quentin Lake",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "LAR",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "6711",
+  "nome": "Jalen Thompson",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DAL",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "4224",
+  "nome": "Chuck Clark",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DET",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "8800",
+  "nome": "Malik Davis",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "DAL",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "6900",
+  "nome": "Jonathan Greenard",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "PHI",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "12666",
+  "nome": "Kiko Mauigoa",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "13413",
+  "nome": "Cyrus Allen",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "KC",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "13391",
+  "nome": "Jake Golday",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIN",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "13386",
+  "nome": "D'Angelo Ponds",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NYJ",
+  "franquia": "Jets"
+ },
+ {
+  "sleeper_id": "9228",
+  "nome": "Bryce Young",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "CAR",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "1373",
+  "nome": "Geno Smith",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "NYJ",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "5967",
+  "nome": "Tony Pollard",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "TEN",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8228",
+  "nome": "Jaylen Warren",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "PIT",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "11655",
+  "nome": "Tyrone Tracy Jr.",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NYG",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "11584",
+  "nome": "Bucky Irving",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "TB",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "9506",
+  "nome": "Sean Tucker",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "TB",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "5846",
+  "nome": "DK Metcalf",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "PIT",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8137",
+  "nome": "George Pickens",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "DAL",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "13279",
+  "nome": "Carnell Tate",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "TEN",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "13317",
+  "nome": "Ted Hurst III",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "TB",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "11630",
+  "nome": "Roman Wilson",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "PIT",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8119",
+  "nome": "Jahan Dotson",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "ATL",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "5012",
+  "nome": "Mark Andrews",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "BAL",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "2505",
+  "nome": "Darren Waller",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "CAR",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8385",
+  "nome": "George Karlaftis",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "KC",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "10899",
+  "nome": "Gervon Dexter Sr.",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "ATL",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "12593",
+  "nome": "Jack Sawyer",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "PIT",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "7679",
+  "nome": "Alim McNeill",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "NT",
+  "nfl": "DET",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "5840",
+  "nome": "Josh Hines-Allen",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "JAX",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "7113",
+  "nome": "Alex Highsmith",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "PIT",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "11667",
+  "nome": "Dallas Turner",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIN",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "2427",
+  "nome": "Za'Darius Smith",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "ATL",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "11727",
+  "nome": "Payton Wilson",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "PIT",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8367",
+  "nome": "D'Marco Jackson",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "CHI",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "12645",
+  "nome": "David Walker",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "TB",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8349",
+  "nome": "Jake Hansen",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "HOU",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "12650",
+  "nome": "Danny Stutsman",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NO",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "6799",
+  "nome": "Grant Delpit",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "CLE",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "4074",
+  "nome": "Malik Hooker",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "DAL",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8364",
+  "nome": "Trent McDuffie",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "LAR",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8323",
+  "nome": "Jaquan Brisker",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "PIT",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8308",
+  "nome": "Derek Stingley Jr.",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "HOU",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "3160",
+  "nome": "Jalen Ramsey",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "PIT",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "7567",
+  "nome": "Kenny Gainwell",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "TB",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "8698",
+  "nome": "Jake Tonges",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "SF",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "13349",
+  "nome": "Eli Stowers",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "PHI",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "13364",
+  "nome": "Cashius Howell",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "CIN",
+  "franquia": "Steelers"
+ },
+ {
+  "sleeper_id": "4046",
+  "nome": "Patrick Mahomes",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "KC",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "12522",
+  "nome": "Cam Ward",
+  "pos_black_belt": "QB",
+  "pos_analise": "QB",
+  "pos_sleeper": "QB",
+  "nfl": "TEN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "12481",
+  "nome": "Cam Skattebo",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NYG",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "11579",
+  "nome": "Audric Estime",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "NO",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "5995",
+  "nome": "Justice Hill",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "BAL",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "6039",
+  "nome": "Ty Johnson",
+  "pos_black_belt": "RB",
+  "pos_analise": "RB",
+  "pos_sleeper": "RB",
+  "nfl": "BUF",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "7547",
+  "nome": "Amon-Ra St. Brown",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "DET",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "8167",
+  "nome": "Christian Watson",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "GB",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13298",
+  "nome": "KC Concepcion Jr.",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CLE",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "11620",
+  "nome": "Rome Odunze",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "CHI",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "10218",
+  "nome": "Xavier Hutchinson",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "HOU",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "12499",
+  "nome": "Elic Ayomanor",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "TEN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "3214",
+  "nome": "Hunter Henry",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "NE",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "7600",
+  "nome": "Pat Freiermuth",
+  "pos_black_belt": "TE",
+  "pos_analise": "TE",
+  "pos_sleeper": "TE",
+  "nfl": "PIT",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13395",
+  "nome": "Keldric Faulk",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "TEN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "12978",
+  "nome": "Elijah Ponder",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "NE",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "8398",
+  "nome": "Jermaine Johnson II",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "TEN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "10898",
+  "nome": "Tuli Tuipulotu",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "LAC",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "10875",
+  "nome": "Myles Murphy",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "CIN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "5378",
+  "nome": "Jacob Martin",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DE",
+  "nfl": "TEN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "8343",
+  "nome": "Boye Mafe",
+  "pos_black_belt": "DL/LB",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "CIN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "7672",
+  "nome": "Ernest Jones IV",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "SEA",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "8396",
+  "nome": "Micah McFadden",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "NYG",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "11742",
+  "nome": "Cedric Gray",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "TEN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13555",
+  "nome": "Harold Perkins Jr.",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "ATL",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13481",
+  "nome": "Bryce Boettcher",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "IND",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "8333",
+  "nome": "Alontae Taylor",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "TEN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "5908",
+  "nome": "Amani Hooker",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "BUF",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "11705",
+  "nome": "Tykee Smith",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "TB",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "8310",
+  "nome": "Cor'Dale Flott",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "TEN",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "8384",
+  "nome": "Zyon McCollum",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "TB",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13470",
+  "nome": "Daylen Everette",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "CB",
+  "nfl": "PIT",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13517",
+  "nome": "Michael Taaffe",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "MIA",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "7666",
+  "nome": "Jevón Holland",
+  "pos_black_belt": "DB",
+  "pos_analise": "DB",
+  "pos_sleeper": "DB",
+  "nfl": "NYG",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "5297",
+  "nome": "Zach Sieler",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DT",
+  "nfl": "MIA",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13285",
+  "nome": "Malachi Fields",
+  "pos_black_belt": "WR",
+  "pos_analise": "WR",
+  "pos_sleeper": "WR",
+  "nfl": "NYG",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13374",
+  "nome": "Kayden McDonald",
+  "pos_black_belt": "DL",
+  "pos_analise": "DL",
+  "pos_sleeper": "DL",
+  "nfl": "HOU",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13490",
+  "nome": "Wade Woodaz",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "HOU",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13479",
+  "nome": "Kyle Louis",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "MIA",
+  "franquia": "Titans"
+ },
+ {
+  "sleeper_id": "13572",
+  "nome": "Aiden Fisher",
+  "pos_black_belt": "LB",
+  "pos_analise": "LB",
+  "pos_sleeper": "LB",
+  "nfl": "KC",
+  "franquia": "Titans"
+ }
+]
