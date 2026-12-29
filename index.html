@@ -281,20 +281,21 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 <h2 class="sec" id="cl-alvos">Como ler o Trade Hub: alvos de troca</h2>
 <h3>Preço e nota</h3>
 <ul>
-<li><b>Preço (V):</b> valor de troca em pontos. Parte do valor bruto da produção projetada em até 3 anos (desconto de 15% ao ano), com o contrato limitado a ±15% e um corte fixo de 20%. Depois entra o fator de idade escolhido.</li>
-<li><b>Nota:</b> V antes do corte de 20% dividido por 2, em que 100 é um ativo de elite por 3 anos.</li>
+<li><b>Preço (V):</b> valor de troca em pontos, calculado só para 2027. Parte do valor da produção projetada (pontos por jogo acima da reposição, mais a curva de mercado da posição) e aplica cinco fatores: o <b>custo do contrato</b> (salário contra valor, limitado a ±15%), os <b>anos de contrato</b> (1 ano 0%, 2 anos 5%, 3 anos 10% e 4 anos 15%), a <b>posição</b> (RB, WR e LB 100%, QB e TE 83%, DL e DB 48%), a <b>conferência</b> (±1,5%) e um corte fixo de 20%. Depois entra o fator de idade escolhido. A escala é a do modelo: o jogador mais valioso (Jahmyr Gibbs, em conferência neutra e idade normal) vale 100.</li>
+<li><b>Curva de mercado do QB:</b> a curva sobe de cerca de 13 para cerca de 40 pontos entre 18,4 e 18,9 pontos por jogo. Essa subida é esticada em 1,5 vez (de 18,4 a 19,1), para que um jogo a mais ou a menos não mude muito o preço de um QB perto do degrau.</li>
+<li><b>Nota:</b> V antes do corte de 20% dividido por 2. O jogador mais valioso fica em torno de 61.</li>
 <li><b>Ganho no time:</b> pontos por jogo que o alvo acrescenta ao seu time titular. É calculado contra o seu titular atual mais fraco da posição, por isso um buraco no elenco (WR, LB) pesa mais. Em LB, DL e DB contam só os 3 titulares da posição; as 2 vagas de IDP não entram na conta.</li>
 </ul>
 <h3>Eficiência, saldo e prateleira</h3>
 <ul>
-<li><b>Valor de uso (U):</b> o que o jogador vale para os Colts, calculado sobre o ganho em relação ao seu titular, nos mesmos 3 anos.</li>
+<li><b>Valor de uso (U):</b> o que o jogador vale para os Colts, calculado sobre o ganho em relação ao seu titular, no mesmo ano de 2027 e com os mesmos fatores de contrato e de posição do preço.</li>
 <li><b>Eficiência:</b> U ÷ preço. <b>Saldo:</b> U menos o preço, em pontos de V.</li>
 <li>Barganha: 1,5 ou mais. Bom negócio: de 1,15 a 1,5. Justo: de 0,85 a 1,15. Caro: abaixo de 0,85 (fica escondido por padrão, mas dá para simular).</li>
 </ul>
 <h3>Estágio e idade</h3>
 <ul>
 <li>O mercado desconta a idade no preço: acima do pico da posição o jogador fica mais barato, abaixo ele tem prêmio. O pico é a idade central da posição menos 3 anos (RB 25, WR 27, LB e DL 28, DB 27, TE 29, QB 31).</li>
-<li>Os cenários conservador, normal e agressivo definem a força desse fator (de 3% a 8% por ano acima do pico, de 1% a 3% por ano abaixo).</li>
+<li>Os cenários conservador, normal e agressivo definem a força desse fator (de 3% a 8% por ano acima do pico, de 1% a 3% por ano abaixo). O fator nunca fica abaixo de 0,50, e o bônus de jovem tem teto de +10%, +20% e +30% (conservador, normal e agressivo).</li>
 <li>O estágio do time diz quanto a idade pesa para você: <b>contender</b> não pesa (o veterano rende mais por pick), <b>mid</b> é neutro, <b>rebuild</b> pesa em dobro (o jovem sobe e o veterano cai).</li>
 </ul>
 <h3>Pacote de picks</h3>
@@ -347,16 +348,17 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 
 <h2 class="sec" id="cl-picks">Como ler as picks</h2>
 <ul>
-<li>Os valores estão em pontos de V, na mesma escala do preço dos jogadores. São as 18 picks que os Colts têm hoje, incluindo as que vieram de outros times.</li>
+<li>Os valores estão em pontos de V, na mesma escala do preço dos jogadores (Gibbs = 100). São as 18 picks que os Colts têm hoje, incluindo as que vieram de outros times.</li>
 <li>As de 2027 valem pelo slot real. As de 2028 e 2029 usam a faixa da escolha conforme o estágio do time de origem: Rebuild vale Early (picks 1 a 4 da rodada), Mid vale Mid (5 a 12) e Contender vale Late (13 a 16). O desconto é de 10% em 2028 e 20% em 2029.</li>
 <li><b>De onde vem a curva:</b> a forma é o consenso de três tabelas de mercado de dynasty (KeepTradeCut, DynastyCalc e DynastyDealer). Na 1ª rodada a faixa Early vale 1,19 da Mid e a Late 0,84. A 2ª rodada vale 0,73, 0,63 e 0,57 da 1ª Mid (Early, Mid e Late), e a 3ª vale 0,41, 0,38 e 0,36. A 4ª rodada não tem fonte e vale 85% da 3ª. Dentro da rodada os slots são interpolados entre as faixas. Com isso, a 1.03 vale cerca de 1,4 vez a 1.15, e não 4 vezes como na curva anterior, que vinha só da produção histórica dos rookies.</li>
-<li>A escala em pontos de V é a do modelo: a média da 1ª rodada de cada liga é a mesma da curva anterior. O consenso só redistribui o valor entre os slots e as rodadas, por isso as primeiras escolhas valem menos que antes e as das rodadas seguintes valem mais.</li>
+<li><b>Escala:</b> o valor de uma pick parte do valor de um calouro do draft no primeiro ano (salário de rookie, contrato controlado de 4 anos), com +15% pelo controle do contrato e +8% pela idade jovem, como no preço dos jogadores. A curva de consenso distribui esse valor entre os slots e as rodadas. Na escala atual, uma 1ª rodada de 2027 no slot 3 vale cerca de 25 pontos e uma 2ª rodada no slot 3 cerca de 12.</li>
 </ul>
 
 <h2 class="sec" id="cl-proj">Como a projeção de pontos é feita</h2>
 <h3>Base</h3>
 <ul>
 <li>A projeção de 2027 parte dos pontos por jogo de 2026, puxados para a média da posição quando o jogador atuou pouco, e aplica uma curva de idade própria de cada posição. 2028 e 2029 seguem a mesma curva. É a projeção que alimenta nota, preço, valor de uso e prateleiras.</li>
+<li>Em WR e TE a projeção usa também os alvos por jogo de 2026, junto com os pontos por jogo e a idade. Na validação cruzada por temporada isso reduziu o erro de projeção em WR e TE e não ajudou em RB, que fica sem esse fator por enquanto.</li>
 </ul>
 <h3>Quem perdeu a temporada</h3>
 <ul>
@@ -373,11 +375,11 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 <li>A comparação usa as projeções já com os descontos acima. Se o titular de hoje está voltando de lesão ou de duas temporadas sem jogar, ele pode deixar de ser titular na projeção e o reserva não leva o desconto. WR não entra: o time tem três titulares e a regra não apareceu nos dados.</li>
 <li>Vale para o elenco atual da NFL. Depois da free agency e do draft, a regra precisa ser recalculada.</li>
 </ul>
-<h3>Incerteza da projeção (todos os jogadores)</h3>
+<h3>Incerteza da projeção (amostra pequena)</h3>
 <ul>
-<li>O modelo não trata a projeção como um número exato. Para cada ano do contrato, o preço e o valor de uso são a média do valor em cada resultado possível, com a dispersão histórica do ppg do ano seguinte em relação ao previsto (2019 a 2024, jogadores com 7 ou mais jogos num ano e 8 ou mais no seguinte). O desvio é de 3,6 pontos por jogo em RB e QB, 3,3 em WR, 3,0 em LB, 2,6 em TE, 2,4 em DB e 2,1 em DL.</li>
-<li>Como a curva de valor sobe rápido acima do nível de reposição, essa média é maior que o valor da projeção pontual para quem projeta perto da reposição: há um prêmio pela chance de o jogador render bem mais. A dispersão é parecida para rookies e veteranos, então a regra vale igual para todos, sem depender do tipo de contrato.</li>
-<li>Os rookies não têm regra à parte: a projeção deles já vem regredida pela tabela de projeção, e antes de 28/12 uma segunda regressão em direção à média da posição inflava o preço dos rookies de projeção baixa. Ela foi removida.</li>
+<li>Para quem tem pouca amostra, o modelo não trata a projeção como um número exato. Isso vale para os jogadores sem classificação: veteranos com menos de 17 jogos entre 2023 e 2026 e rookies com menos de 10 jogos em 2026. O preço e o valor de uso são a média do valor em cada resultado possível, com a dispersão histórica do ppg do ano seguinte em relação ao previsto (2019 a 2024, jogadores com 7 ou mais jogos num ano e 8 ou mais no seguinte). O desvio é de 3,6 pontos por jogo em RB e QB, 3,3 em WR, 3,0 em LB, 2,6 em TE, 2,4 em DB e 2,1 em DL.</li>
+<li>Como a curva de valor sobe rápido acima do nível de reposição, essa média é maior que o valor da projeção pontual para quem projeta perto da reposição: há um prêmio pela chance de o jogador render bem mais. O prêmio tem teto de 25% sobre o valor da projeção pontual, porque em jogadores quase em cima da reposição, como um QB projetado em 16,5, ele chegava a quase o dobro.</li>
+<li>Quem tem amostra grande (17 jogos ou mais) não leva esse prêmio. Até 29/12 ele valia para todos, e isso encarecia posições como DL e QB sem motivo, porque a curva de mercado já mede a diferença entre elas.</li>
 </ul>
 <h2 class="sec" id="cl-base">Dados e regras</h2>
 <h3>Posição</h3>
