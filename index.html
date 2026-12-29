@@ -281,16 +281,16 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 <h2 class="sec" id="cl-alvos">Como ler o Trade Hub: alvos de troca</h2>
 <h3>Preço e nota</h3>
 <ul>
-<li><b>Preço (V):</b> valor de troca em pontos, calculado só para 2027. Parte do valor da produção projetada (pontos por jogo acima da reposição, mais a curva de mercado da posição) e aplica cinco fatores: o <b>custo do contrato</b> (salário contra valor, limitado a ±15%), os <b>anos de contrato</b> (1 ano 0%, 2 anos 5%, 3 anos 10% e 4 anos 15%), a <b>posição</b> (RB, WR e LB 100%, QB e TE 83%, DL e DB 48%), a <b>conferência</b> (±1,5%) e um corte fixo de 20%. Depois entra o fator de idade escolhido. A escala é a do modelo: o jogador mais valioso (Jahmyr Gibbs, em conferência neutra e idade normal) vale 100.</li>
+<li><b>Preço (V):</b> valor de troca em pontos, calculado só para 2027. Parte do valor da produção projetada (pontos por jogo acima da reposição, mais a curva de mercado da posição) e aplica cinco fatores: o <b>custo do contrato</b> (salário contra valor, limitado a ±15%), os <b>anos de contrato</b> (contados desde 2026, a temporada atual: 2 anos 5%, 3 anos 10% e 4 anos ou mais 15%; depois que o ano virar, a contagem começa em 2027), a <b>posição</b> (RB, WR e LB 100%, QB e TE 83%, DL e DB 48%), a <b>conferência</b> (±1,5%) e um corte fixo de 20%. A curva de mercado de todas as posições, menos a do QB, é suavizada (média móvel de 1,5 ponto por jogo), para que um jogo a mais ou a menos não mude muito o preço quando o jogador passa por um degrau. Depois entra o fator de idade escolhido. A escala é a do modelo: o jogador mais valioso (Jahmyr Gibbs, em conferência neutra e idade normal) vale 100.</li>
 <li><b>Curva de mercado do QB:</b> a curva sobe de cerca de 13 para cerca de 40 pontos entre 18,4 e 18,9 pontos por jogo. Essa subida é esticada em 1,5 vez (de 18,4 a 19,1), para que um jogo a mais ou a menos não mude muito o preço de um QB perto do degrau.</li>
 <li><b>Nota:</b> V antes do corte de 20% dividido por 2. O jogador mais valioso fica em torno de 61.</li>
-<li><b>Ganho no time:</b> pontos por jogo que o alvo acrescenta ao seu time titular. É calculado contra o seu titular atual mais fraco da posição, por isso um buraco no elenco (WR, LB) pesa mais. Em LB, DL e DB contam só os 3 titulares da posição; as 2 vagas de IDP não entram na conta.</li>
+<li><b>Ganho no time:</b> pontos por jogo que o alvo acrescenta ao seu time titular. É calculado contra o pior titular da posição no seu elenco de hoje (sem o taxi squad e contando só os slots fixos: 1 QB, 2 RB, 2 WR, 1 TE, 3 DL, 3 LB e 3 DB; os slots flex e IDP não entram). Se a posição tem menos jogadores do que slots, a vaga vazia vale o nível de reposição, não zero.</li>
 </ul>
 <h3>Eficiência, saldo e prateleira</h3>
 <ul>
-<li><b>Valor de uso (U):</b> o que o jogador vale para os Colts, calculado sobre o ganho em relação ao seu titular, no mesmo ano de 2027 e com os mesmos fatores de contrato e de posição do preço.</li>
+<li><b>Valor de uso (U):</b> o que o jogador vale para o seu time, calculado sobre o ganho em relação ao pior titular da posição no elenco de hoje, no mesmo ano de 2027 e com os mesmos fatores de contrato e de posição do preço.</li>
 <li><b>Eficiência:</b> U ÷ preço. <b>Saldo:</b> U menos o preço, em pontos de V.</li>
-<li>Barganha: 1,5 ou mais. Bom negócio: de 1,15 a 1,5. Justo: de 0,85 a 1,15. Caro: abaixo de 0,85 (fica escondido por padrão, mas dá para simular).</li>
+<li><b>Prateleira por posição:</b> a eficiência de cada jogador é comparada só com a dos outros da mesma posição. Os 20% mais eficientes da posição ficam em Barganha, os 25% seguintes em Bom negócio, os 30% seguintes em Justo e os 25% finais em Caro (escondido por padrão, mas dá para simular). Isso evita que uma posição inteira caia na mesma prateleira só porque o seu elenco está forte ou fraco nela. O número da eficiência (×1,2, por exemplo) continua absoluto: abaixo de ×1,0 o jogador custa mais do que acrescenta ao seu time.</li>
 </ul>
 <h3>Estágio e idade</h3>
 <ul>
@@ -508,10 +508,14 @@ const SH=[['Barganha',1.5,'#12805c','var(--goodbg)'],['Bom negócio',1.15,'#1d5f
 const shelfOf=e=>SH.find(s=>e>=s[1]);
 function calc(){
   const mk={C:'mC',N:'mN',A:'mA'}[S.scen];
-  return DATA.alvos.map(t=>{
+  const L=DATA.alvos.map(t=>{
     const m=t[mk], price=t.P*m*S.band, Ua=t.U*Math.pow(m,S.stage), ef=Ua/price, nota=t.P/.8/2;
-    return {...t,m,price,Ua,ef,saldo:Ua-price,nota,sh:shelfOf(ef)};
+    return {...t,m,price,Ua,ef,saldo:Ua-price,nota};
   });
+  /* prateleira por posição: ordena a eficiência dentro de cada posição (20% Barganha, 25% Bom negócio, 30% Justo, 25% Caro) */
+  const by={}; L.forEach(t=>(by[t.pos]=by[t.pos]||[]).push(t));
+  Object.values(by).forEach(g=>{g.sort((a,b)=>b.ef-a.ef); g.forEach((t,i)=>{const q=(i+.5)/g.length; t.sh=q<=.20?SH[0]:q<=.45?SH[1]:q<=.75?SH[2]:SH[3]; t.rk=i+1; t.rn=g.length})});
+  return L;
 }
 const PLAYERS=DATA.exemplos.slice().sort((a,b)=>b.V-a.V);
 const FB=[[-.35,'r','Muito abaixo do preço','O GM tende a recusar.'],[-.10,'g','Abaixo do preço','Ótimo para você, mas o GM pode pedir mais.'],[.10,'m','Valor justo','Equilibrado para os dois lados.'],[.35,'w','Acima do preço','Você paga caro por este jogador.'],[Infinity,'r','Overpay','O jogador não se paga.']];
