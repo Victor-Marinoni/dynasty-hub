@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynasty Hub 2027</title>
+<meta name="claude:search" content="Painel de dynasty fantasy football, com acesso por usuário e senha.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+.kick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.ligasel{margin-left:0;white-space:nowrap;font-size:12px;text-transform:none;letter-spacing:0;opacity:.95}
+.ligasel{color:inherit;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:3px 10px;background:rgba(255,255,255,.12);font-weight:600}
+.ligasel:hover{background:rgba(255,255,255,.22)}
+.ligasel select{font:600 13px var(--fb);margin-left:6px;padding:4px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:inherit}
+.ligasel option{color:#111}
+.espera{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:22px 0;max-width:70ch}
+.espera h2{margin:0 0 8px}
+
+:root{--bg:#f3f5f9;--card:#fff;--ink:#14213a;--mute:#5b6881;--line:#dde3ee;--pri:#002c5f;--acc:#2e90fa;--lab:#84caff;--good:#12805c;--goodbg:#e2f5ec;--mid:#1d5fc4;--midbg:#e3edfc;--flat:#5b6881;--flatbg:#eceff5;--bad:#b42318;--badbg:#fde8e6;--warn:#a15c07;--warnbg:#fdf0d8;--fd:'Barlow Condensed','Arial Narrow',sans-serif;--fb:'Barlow',system-ui,sans-serif}
+:root[data-theme="dark"]{--bg:#0c1424;--card:#142038;--ink:#e8eefb;--mute:#9aa9c6;--line:#27375a;--pri:#0a4491;--good:#5ad3a2;--goodbg:#10382b;--mid:#7db4ff;--midbg:#122c55;--flat:#9aa9c6;--flatbg:#1c2a47;--bad:#ff8f84;--badbg:#44201d;--warn:#f2b560;--warnbg:#44300f;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1424;--card:#142038;--ink:#e8eefb;--mute:#9aa9c6;--line:#27375a;--pri:#0a4491;--good:#5ad3a2;--goodbg:#10382b;--mid:#7db4ff;--midbg:#122c55;--flat:#9aa9c6;--flatbg:#1c2a47;--bad:#ff8f84;--badbg:#44201d;--warn:#f2b560;--warnbg:#44300f;color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:15px;line-height:1.45}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+#home{position:fixed;inset:0;z-index:50;overflow:auto;background:linear-gradient(135deg,#0b1830 0%,#14305f 100%);color:#fff;font-family:var(--fb)}
+#home[hidden]{display:none}
+.hin{max-width:560px;margin:0 auto;padding:56px 22px 40px}
+.hk{font:600 12px var(--fb);letter-spacing:.16em;text-transform:uppercase;color:#84caff}
+#home h1{font:700 44px/1 var(--fd);text-transform:uppercase;margin:8px 0 22px}
+#home label{display:block;font-size:13px;color:#cfe2ff;margin-bottom:6px}
+.hrow{display:flex;gap:8px}
+#huser{flex:1;font:500 16px var(--fb);padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff}
+#huser::placeholder{color:#a9bbdc}
+.hrow button{font:600 15px var(--fb);padding:12px 18px;border-radius:10px;border:0;background:#fff;color:#0b1830;cursor:pointer}
+#hleagues{margin-top:22px;display:grid;gap:12px}
+.lcard{display:block;width:100%;text-align:left;cursor:pointer;border:0;border-radius:14px;padding:16px 18px;color:#fff;font-family:var(--fb);position:relative;overflow:hidden}
+.lcard:hover{filter:brightness(1.1)}
+.lcard .ln{font:600 12px var(--fb);letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.lcard .lt{font:700 28px/1.05 var(--fd);text-transform:uppercase;margin-top:4px}
+.lcard .ls{font-size:13px;opacity:.85;margin-top:4px}
+.lcard::after{content:"";position:absolute;right:0;top:0;bottom:0;width:8px;background:var(--c2)}
+.hu{font-size:15px;margin:20px 0 0;color:#cfe2ff}.hu a{color:#fff;cursor:pointer;text-decoration:underline}
+.hn{color:#ffd9a0;font-size:14px;margin-top:16px}
+</style>
+</head>
+<body>
+<div id="home"><div class="hin"><div class="hk">Dynasty 2027</div><h1 id="h1-home">Entrar</h1>
+<form id="hform"><label for="huser">Usuário do Sleeper</label><input id="huser" type="text" autocomplete="username" spellcheck="false" autocapitalize="off" style="width:100%;margin-bottom:12px"><label for="hpass">Senha</label><div class="hrow"><input id="hpass" type="password" autocomplete="current-password" style="flex:1"><button type="submit">Entrar</button></div><label style="margin-top:12px;display:flex;gap:8px;align-items:center"><input id="hrem" type="checkbox" style="width:auto"> Lembrar neste aparelho</label></form>
+<div id="hleagues"></div><p class="hn" id="hmsg"></p></div></div>
+<style>
+.top{background:linear-gradient(135deg,var(--g1,#002c5f) 0%,var(--g2,#0a4491) 100%);color:#fff;padding:22px 20px 0;border-bottom:var(--stripe,0) solid var(--stripec,transparent)}
+.top .in{max-width:1180px;margin:0 auto}
+.kick{font:600 12px var(--fb);letter-spacing:.14em;color:var(--lab);text-transform:uppercase}
+.top h1{font:700 44px/1 var(--fd);margin:6px 0 4px;letter-spacing:.01em;text-transform:uppercase}
+.sub{color:var(--tint,#cfe2ff);font-size:14px;max-width:70ch}
+.badge{display:inline-block;margin-top:10px;padding:3px 10px;border-radius:99px;background:#ffffff1f;border:1px solid #ffffff40;font-size:12px;color:#fff}
+.tabs{display:flex;gap:4px;margin-top:18px;overflow-x:auto}
+.tab{appearance:none;border:0;background:transparent;color:var(--tint,#cfe2ff);font:600 16px var(--fd);letter-spacing:.06em;text-transform:uppercase;padding:10px 16px;border-radius:8px 8px 0 0;cursor:pointer;white-space:nowrap}
+.tab:hover{background:#ffffff14}
+.tab[aria-selected="true"]{background:var(--bg);color:var(--pri)}
+:root[data-theme="dark"] .tab[aria-selected="true"]{color:var(--lab)}
+.tab:focus-visible,.ctl select:focus-visible,.ctl input:focus-visible,.seg button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{max-width:1180px;margin:0 auto;padding:20px 16px 60px}
+section.view[hidden]{display:none}
+h2{font:700 26px var(--fd);text-transform:uppercase;letter-spacing:.03em;margin:26px 0 10px;color:var(--pri)}
+:root[data-theme="dark"] h2{color:var(--lab)}
+.lead{color:var(--mute);margin:0 0 14px;max-width:75ch}
+</style>
+<header class="top"><div class="in">
+  <div class="kick"><span id="kick-t">Dirty Birds AFC · Dynasty · Rebuild</span><a class="ligasel" id="home-link" href="?home=1">← Minhas ligas</a></div>
+  <h1 id="h1-t">Indianapolis Colts 2027</h1>
+  <div class="sub">Elenco em prateleiras, alvos de troca com preço em picks e valor do seu capital de draft. Dados da temporada 2026 até a semana 15, projeções para 2027 a 2029, com teto salarial estimado de $325M em 2027 e contratos conferidos com o Black Belt em 26/12.</div>
+  <nav class="tabs" role="tablist" aria-label="Seções">
+    <button class="tab" role="tab" id="t-roster" data-v="roster">Elenco</button>
+    <button class="tab" role="tab" id="t-alvos" data-v="alvos">Trade Hub</button>
+    <button class="tab" role="tab" id="t-fa" data-v="fa">Free agency</button>
+    <button class="tab" role="tab" id="t-como-ler" data-v="como-ler">Como ler</button>
+  </nav>
+</div></header>
+<main>
+
+<section class="view" id="v-roster">
+<style>
+.cuts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 6px}
+.cut{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--mute)}
+.cut b{display:block;font:700 22px var(--fd);color:var(--ink)}
+.shelf{margin:18px 0 0}
+.shelf>summary{cursor:pointer;list-style:none}.shelf>summary::-webkit-details-marker{display:none}.shelf>summary h3::before{content:"▸";display:inline-block;transition:transform .15s;color:var(--mute);font-size:16px}.shelf[open]>summary h3::before{transform:rotate(90deg)}
+.shelf h3{font:700 20px var(--fd);text-transform:uppercase;letter-spacing:.04em;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.shelf h3 .n{font:600 12px var(--fb);background:var(--flatbg);color:var(--flat);padding:2px 8px;border-radius:99px;letter-spacing:0}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.pc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--sc,var(--line));border-radius:10px;padding:10px 12px;min-width:0}
+.pc .nm{font:600 16px var(--fb);display:flex;justify-content:space-between;gap:6px}
+.pc .meta{color:var(--mute);font-size:12.5px;margin-top:2px}
+.bar{height:6px;background:var(--flatbg);border-radius:4px;margin:8px 0 4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--sc,var(--acc))}
+.pc .row{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute)}
+.pc .row b{color:var(--ink);font-variant-numeric:tabular-nums}
+.chip{display:inline-block;font:600 11.5px var(--fb);padding:1px 7px;border-radius:6px;background:var(--flatbg);color:var(--flat);white-space:nowrap}
+.chip.p{background:var(--midbg);color:var(--mid)}
+.chip.hi{background:var(--badbg);color:var(--bad)}.chip.me{background:var(--warnbg);color:var(--warn)}.chip.lo{background:var(--flatbg);color:var(--flat)}
+</style>
+<h2>Elenco por prateleira</h2>
+<p class="lead">Cada jogador entra em uma prateleira pela nota (valor de uso, idade, posição e contrato). Cortes de nota: Importante a partir de 61,9, Intocável a partir de 70,9, OK a partir de 54,0.</p>
+<div class="cuts" id="cuts"></div>
+<div id="roster-body"></div>
+</section>
+
+<section class="view" id="v-alvos" hidden>
+<style>
+.ctls{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 12px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end}
+.ctl{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mute);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.ctl select{font:500 14px var(--fb);padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
+.seg button{appearance:none;border:0;background:transparent;color:var(--ink);font:500 14px var(--fb);padding:6px 11px;cursor:pointer;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--pri);color:#fff}
+.ctl.chk{flex-direction:row;align-items:center;gap:6px;text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);font-weight:500;padding-bottom:6px}
+.summary{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:120px}
+.sum b{display:block;font:700 26px var(--fd);font-variant-numeric:tabular-nums}
+.sum span{font-size:12px;color:var(--mute)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+.tc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--sc);border-radius:12px;padding:12px 14px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.tc .hd{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.tc .nm{font:700 20px/1.1 var(--fd);text-transform:uppercase;letter-spacing:.02em}
+.tc .who{font-size:12.5px;color:var(--mute);margin-top:3px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+.nums div{background:var(--bg);border-radius:8px;padding:5px 2px}
+.nums b{display:block;font:700 18px var(--fd);font-variant-numeric:tabular-nums}
+.nums span{font-size:10.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.price{font-size:13px;color:var(--mute)}
+.price b{color:var(--ink);font-variant-numeric:tabular-nums}
+.pk{display:flex;flex-wrap:wrap;gap:5px}
+.pk .p{font:600 13px var(--fb);background:var(--midbg);color:var(--mid);padding:2px 8px;border-radius:6px}
+.pk .c{font:600 13px var(--fb);background:var(--warnbg);color:var(--warn);padding:2px 8px;border-radius:6px}
+.ex{font-size:12.5px;color:var(--mute)}
+.simb{align-self:flex-start;margin-top:2px;background:var(--flatbg);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 12px;font:600 13px var(--fb);cursor:pointer}
+.simb[aria-expanded="true"]{background:var(--pri);color:#fff;border-color:var(--pri)}
+.sp{border-top:1px dashed var(--line);padding-top:10px;display:flex;flex-direction:column;gap:8px}
+.sp h4{margin:0;font:700 13px var(--fb);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.ckg{display:flex;flex-wrap:wrap;gap:6px}
+.ck{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:12.5px;cursor:pointer;background:var(--card)}
+.ck:has(input:checked){background:var(--midbg);border-color:var(--mid);color:var(--mid);font-weight:600}
+.ck small{color:var(--mute);font-weight:400}
+.sact{display:flex;gap:8px;flex-wrap:wrap}
+.sact button{background:none;border:1px solid var(--line);border-radius:8px;padding:5px 10px;font:600 12.5px var(--fb);color:var(--ink);cursor:pointer}
+.res{border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
+.res b{font:700 17px var(--fd);text-transform:uppercase;letter-spacing:.03em}
+.res .l2{font-size:12.5px}
+.res.g{background:var(--goodbg);color:var(--good)}.res.m{background:var(--midbg);color:var(--mid)}.res.w{background:var(--warnbg);color:var(--warn)}.res.r{background:var(--badbg);color:var(--bad)}.res.n{background:var(--flatbg);color:var(--mute)}
+
+.tag{font:600 11.5px var(--fb);padding:2px 8px;border-radius:99px;white-space:nowrap;background:var(--sbg);color:var(--sc)}
+.empty{color:var(--mute);padding:14px 0}
+</style>
+<h2>Trade Hub</h2>
+<p class="lead">Alvos, simulador de troca e as suas picks em um só lugar. Os alvos são jogadores acima do nível de reposição, fora da franquia de quem os possui. A prateleira vem da eficiência: valor de uso para os Colts dividido pelo preço. Mude o estágio e o fator de idade e tudo se recalcula.</p>
+<div class="ctls">
+  <div class="ctl">Estágio do time<div class="seg" id="s-stage"><button data-v="0">Contender</button><button data-v="1">Mid</button><button data-v="2">Rebuild</button></div></div>
+  <div class="ctl">Fator de idade<div class="seg" id="s-scen"><button data-v="C">Conservador</button><button data-v="N">Normal</button><button data-v="A">Agressivo</button></div></div>
+  <label class="ctl" for="f-pos">Posição<select id="f-pos"><option value="">Todas</option><option>WR</option><option>RB</option><option>LB</option><option>DL</option><option>DB</option><option>TE</option><option>QB</option></select></label>
+  <label class="ctl" for="f-sort">Ordenar por<select id="f-sort"><option value="saldo">Saldo</option><option value="ef">Eficiência</option><option value="price">Preço (menor)</option><option value="idade">Idade (menor)</option><option value="ganho">Ganho no time</option></select></label>
+  <label class="ctl chk" for="f-caro"><input type="checkbox" id="f-caro"> Mostrar caros</label>
+</div>
+<div class="summary" id="sumbar"></div>
+<div id="alvos-body"></div>
+
+<style>
+.tr-panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:18px 0 12px}
+.tr-panel>summary{cursor:pointer;font:700 16px var(--fd);text-transform:uppercase;letter-spacing:.04em}
+.tr-panel>summary span{font:500 13px var(--fb);color:var(--mute);text-transform:none;letter-spacing:0;margin-left:10px}
+.tr-panel[open]>summary{margin-bottom:10px}
+.tr-top{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin:0 0 10px}
+.tr-top label{display:flex;flex-direction:column;gap:3px;font:600 12px var(--fb);color:var(--mute);text-transform:uppercase;letter-spacing:.05em;flex:1;min-width:240px}
+.tr-top input{font:500 15px var(--fb);padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tr-ctx{font-size:12.5px;color:var(--mute);margin:0 0 10px}
+.tr-ctx a{color:var(--mid);cursor:pointer;text-decoration:underline}
+.tr-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.tr-card .nm{font:700 20px var(--fd);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tr-card .who{font-size:13px;color:var(--mute);margin:2px 0 8px}
+.tr-res{position:sticky;top:0;z-index:5;margin:0 0 10px;box-shadow:0 6px 12px -8px rgba(0,0,0,.25)}
+.tr-grp{margin:14px 0 6px;font:700 13px var(--fb);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.ck.off{opacity:.45;cursor:not-allowed}
+.ck .tg{font-size:10.5px;background:var(--flatbg);color:var(--mute);border-radius:99px;padding:1px 6px}
+.tr-chk{font-size:12.5px;display:flex;flex-direction:column;gap:2px;margin:8px 0 0}
+.tr-chk .ok{color:var(--good)}.tr-chk .bd{color:var(--bad)}.tr-chk .wn{color:var(--warn)}
+.tr-sel{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+</style><details class="tr-panel" id="tr-panel"><summary>Simulador de troca<span>escolha um jogador e monte a oferta</span></summary><p class="tr-ctx" style="margin-top:0">Escolha qualquer jogador da análise, inclusive os da prateleira Caro, e veja quanto custaria.</p>
+<p class="tr-ctx" id="tr-ctx"></p>
+<div class="tr-top"><label>Jogador alvo<input id="tr-q" list="tr-dl" placeholder="Digite o nome do jogador" autocomplete="off"></label>
+<div class="sact"><button id="tr-sug">Usar pacote sugerido</button><button id="tr-clr">Limpar oferta</button></div></div>
+<datalist id="tr-dl"></datalist>
+<div id="tr-body"><div class="res n"><b>Escolha um alvo</b><span class="l2">Digite o nome de qualquer jogador da análise, inclusive os da prateleira Caro, e monte a oferta com suas picks e jogadores.</span></div></div>
+</details>
+<style>
+table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.pt th,.pt td{padding:8px 14px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.pt th:first-child,.pt td:first-child{text-align:left}
+.pt th{font:600 13px var(--fb);color:var(--mute);text-transform:uppercase;letter-spacing:.05em;background:var(--bg)}
+.pt td b{font:700 17px var(--fd)}
+.pt tr:last-child td{border-bottom:0}
+.scroll{overflow-x:auto}
+.pk-panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 16px}
+.pk-panel summary{cursor:pointer;font:700 16px var(--fd);text-transform:uppercase;letter-spacing:.04em}
+.pk-panel summary b{font:700 20px var(--fd);color:var(--pri);margin:0 4px 0 8px}
+.pk-panel summary span{font:500 13px var(--fb);color:var(--mute);text-transform:none;letter-spacing:0}
+.pk-panel .tr-ctx{margin:10px 0}
+</style>
+<details class="pk-panel" id="pk-panel"><summary>Suas picks<b id="cap">0</b><span>pontos de V · clique para ver a lista</span></summary>
+<p class="tr-ctx">Pontos de V, na mesma escala do preço dos jogadores. São as 18 picks que os Colts têm hoje, incluindo as que vieram de outros times. As de 2027 valem pelo slot real. As de 2028 e 2029 usam a faixa da escolha conforme o estágio do time de origem: Rebuild vale Early (picks 1 a 4 da rodada), Mid vale Mid (5 a 12) e Contender vale Late (13 a 16). O desconto é de 10% em 2028 e 20% em 2029.</p>
+<div class="scroll"><table class="pt" id="ptab"></table></div></details>
+</section>
+
+<section class="view" id="v-fa" hidden>
+<style>
+.fa-pan{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin:0 0 6px}
+.fa-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.fa-box h4{margin:0 0 6px;font:700 13px var(--fb);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.fa-box p{margin:4px 0 0;font-size:12.5px;color:var(--mute)}
+.fa-slot{display:flex;align-items:center;gap:8px;font-size:13px;margin:3px 0}
+.fa-slot b{width:26px}.fa-slot .cells{display:flex;gap:3px;flex:1}
+.fa-slot u{width:14px;height:14px;border-radius:3px;background:var(--pri);display:inline-block;text-decoration:none}
+.fa-slot u.f{background:var(--flatbg);border:1px dashed var(--line)}
+.fa-slot span{font-size:12px;color:var(--mute);min-width:60px;text-align:right}
+.fa-bar{height:10px;border-radius:99px;background:var(--flatbg);overflow:hidden;margin:6px 0}
+.fa-bar i{display:block;height:100%;background:var(--pri)}
+.bids{display:flex;gap:6px}.bids div{flex:1;background:var(--sbg);border-radius:8px;padding:6px 8px;text-align:center}
+.bids span{display:block;font-size:10.5px;color:var(--mute);letter-spacing:.05em}.bids b{font:700 15px var(--fd)}
+.bids .rc{outline:2px solid var(--sc)}
+</style>
+<h2>Free agency 2027</h2>
+<p class="tr-ctx">Candidatos a free agent para o leilão de junho, com os contratos do Black Belt de 26/12. Valores em milhões de dólares por ano, já com o teto estimado de $325M.</p>
+<div class="fa-pan" id="fa-pan"></div>
+<div class="ctls"><label class="ctl" for="fa-pos">Posição<select id="fa-pos"><option value="">Todas</option><option>WR</option><option>RB</option><option>LB</option><option>DL</option><option>DB</option><option>TE</option><option>QB</option></select></label></div>
+<div id="fa-body"></div>
+</section>
+
+<section class="view" id="v-como-ler" hidden>
+<style>
+.doc{max-width:74ch}
+.doc h2.sec{font:700 26px var(--fd);text-transform:uppercase;letter-spacing:.04em;margin:34px 0 4px;padding-top:14px;border-top:2px solid var(--line);scroll-margin-top:12px}
+.doc h3{font:700 18px var(--fd);text-transform:uppercase;letter-spacing:.04em;margin:18px 0 6px;color:var(--mute)}
+.doc p,.doc li{color:var(--ink)}
+.doc li{margin:4px 0}
+.doc code{background:var(--flatbg);padding:1px 6px;border-radius:5px;font-size:13px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.toc button{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:600 13px var(--fb);color:var(--ink);cursor:pointer}
+.toc button:hover{background:var(--midbg);border-color:var(--mid);color:var(--mid)}
+</style>
+<h2>Como ler</h2>
+<p class="lead">Um guia por aba. Escolha o assunto para ir direto à seção.</p>
+<nav class="toc" aria-label="Assuntos">
+<button data-sc="cl-elenco">Elenco</button><button data-sc="cl-alvos">Trade Hub</button><button data-sc="cl-sim">Simulador de troca</button><button data-sc="cl-fa">Free agency</button><button data-sc="cl-picks">Picks</button><button data-sc="cl-proj">Projeção de pontos</button><button data-sc="cl-base">Dados e regras</button>
+</nav>
+<div class="doc">
+
+<h2 class="sec" id="cl-elenco">Como ler o elenco</h2>
+<h3>Nota</h3>
+<ul>
+<li>A nota de cada jogador combina o valor de uso (produção projetada acima do nível de reposição), a idade, a posição e o contrato. O contrato pesa 4 em 20.</li>
+<li>Cortes de nota: <b>Intocável</b> a partir de 70,9, <b>Importante</b> a partir de 61,9 e <b>OK</b> a partir de 54,0.</li>
+</ul>
+<h3>Prateleiras abaixo de OK</h3>
+<ul>
+<li><b>Trade block:</b> nota abaixo de 54,0, custo de saída de até 2% do teto (US$6,0M) e projeção acima da reposição. Cada card traz uma tag de interesse (alto, médio, baixo ou sem interesse) cuja base é a projeção contra a reposição, por posição e por conferência do time NFL. Idade e contrato ajustam essa razão em poucos pontos (idade, usando a pontuação de idade do modelo, que depende da posição: um RB envelhece bem antes de um QB, de +3 a −6; contrato de −3, muito caro, a +3, muito barato), então a produção continua sendo o fator principal.</li>
+<li><b>Pode dropar:</b> mesma faixa de custo baixo, mas com projeção abaixo da reposição.</li>
+<li><b>Sem Saída:</b> nota baixa e custo de saída maior que 2% do teto, então liberar o jogador sai caro.</li>
+<li><b>Potencial Anistia:</b> um por time, nunca rookie. É um jogador de saída pesada que projeta abaixo da reposição (até 90% em WR, RB e LB, 95% em QB e TE, 100% em DL e DB). Entre os elegíveis vai quem somar mais pontos num mix de 70% projeção (quanto mais abaixo da reposição, melhor candidato) e 30% contrato (quanto maior o prejuízo, melhor candidato). Se ninguém do elenco é elegível, o time fica sem Potencial Anistia.</li>
+<li><b>Candidato a WET:</b> um por time, só contrato tipo Waiver que vence em 2026 e projeta acima da reposição (100% em WR, RB e LB, 110% em QB e TE, 125% em DL e DB).</li>
+<li><b>Só Pela Regra:</b> jogador da franquia mantido para cumprir o mínimo de 6 no elenco principal.</li>
+<li><b>Taxi squad</b> e <b>Sem classificação:</b> Sem classificação é quem tem amostra pequena demais para a nota. Para veteranos, são menos de 17 jogos entre 2023 e 2026. Para rookies (quem estreou em 2026), são menos de 10 jogos na temporada. A nota de quem entra aqui não é calculada.</li>
+</ul>
+<h3>Reposição</h3>
+<ul>
+<li>O nível de reposição é a projeção do jogador que ocupa o limite de cada posição na liga: QB 16º, RB e WR 40º, TE 16º, DL, LB e DB 48º. Hoje: QB 16,26, RB 9,01, WR 9,97, TE 8,21, DL 6,76, LB 10,89 e DB 9,49 pontos por jogo.</li>
+</ul>
+
+<h2 class="sec" id="cl-alvos">Como ler o Trade Hub: alvos de troca</h2>
+<h3>Preço e nota</h3>
+<ul>
+<li><b>Preço (V):</b> valor de troca em pontos. Parte do valor bruto da produção projetada em até 3 anos (desconto de 15% ao ano), com o contrato limitado a ±15% e um corte fixo de 20%. Depois entra o fator de idade escolhido.</li>
+<li><b>Nota:</b> V antes do corte de 20% dividido por 2, em que 100 é um ativo de elite por 3 anos.</li>
+<li><b>Ganho no time:</b> pontos por jogo que o alvo acrescenta ao seu time titular. É calculado contra o seu titular atual mais fraco da posição, por isso um buraco no elenco (WR, LB) pesa mais. Em LB, DL e DB contam só os 3 titulares da posição; as 2 vagas de IDP não entram na conta.</li>
+</ul>
+<h3>Eficiência, saldo e prateleira</h3>
+<ul>
+<li><b>Valor de uso (U):</b> o que o jogador vale para os Colts, calculado sobre o ganho em relação ao seu titular, nos mesmos 3 anos.</li>
+<li><b>Eficiência:</b> U ÷ preço. <b>Saldo:</b> U menos o preço, em pontos de V.</li>
+<li>Barganha: 1,5 ou mais. Bom negócio: de 1,15 a 1,5. Justo: de 0,85 a 1,15. Caro: abaixo de 0,85 (fica escondido por padrão, mas dá para simular).</li>
+</ul>
+<h3>Estágio e idade</h3>
+<ul>
+<li>O mercado desconta a idade no preço: acima do pico da posição o jogador fica mais barato, abaixo ele tem prêmio. O pico é a idade central da posição menos 3 anos (RB 25, WR 27, LB e DL 28, DB 27, TE 29, QB 31).</li>
+<li>Os cenários conservador, normal e agressivo definem a força desse fator (de 3% a 8% por ano acima do pico, de 1% a 3% por ano abaixo).</li>
+<li>O estágio do time diz quanto a idade pesa para você: <b>contender</b> não pesa (o veterano rende mais por pick), <b>mid</b> é neutro, <b>rebuild</b> pesa em dobro (o jovem sobe e o veterano cai).</li>
+</ul>
+<h3>Pacote de picks</h3>
+<ul>
+<li>O pacote sugerido prefere picks que valem pelo menos 30% do preço do alvo (se elas não cobrem, relaxa para 20% e depois usa todas) e busca a combinação de até 6 picks mais próxima do preço. Não existe limite de picks na oferta que você monta.</li>
+<li>O pacote nunca passa do preço. Quando a combinação passaria, a pick menos valiosa é trocada por outra, do mesmo ano, de menor valor (da mesma rodada ou de uma rodada abaixo), a que chegar mais perto do preço sem passar.</li>
+<li>O que sobra aparece como <b>(jogadores - X pontos)</b>, com um exemplo de jogador do seu elenco que cobre o valor, dando prioridade aos do Trade block.</li>
+</ul>
+
+<h2 class="sec" id="cl-sim">Como ler o simulador de troca</h2>
+<h3>Como usar</h3>
+<ul>
+<li>A aba Trade Hub tem três blocos, nesta ordem: as prateleiras de alvos, o simulador de troca e o valor das suas picks. Cada prateleira, o simulador e as picks abrem e fecham com um clique no título. No simulador, digite qualquer jogador da análise, inclusive os da prateleira Caro, ou use o botão <b>Simular esta troca</b> de um card, que abre o simulador já com o jogador escolhido.</li>
+<li>Marque as suas picks e os seus jogadores. O preço do alvo segue o estágio e o fator de idade escolhidos nos ajustes do topo da aba.</li>
+<li>O botão <b>Usar pacote sugerido</b> monta só com picks o pacote mais próximo do preço, sem passar.</li>
+</ul>
+<h3>Resultado</h3>
+<ul>
+<li><b>Mais de 35% abaixo:</b> o GM tende a recusar. <b>De 35% a 10% abaixo:</b> bom para você, mas o GM pode pedir mais. <b>Até 10% para cima ou para baixo:</b> valor justo. <b>De 10% a 35% acima:</b> você paga caro. <b>Mais de 35% acima:</b> overpay, o jogador não se paga.</li>
+<li>Separado disso, o site mostra o valor de uso do jogador para os Colts e o saldo da oferta. Se a oferta passa do valor de uso, o jogador não se paga para o seu time, mesmo que o GM aceite.</li>
+</ul>
+<h3>Seus ativos</h3>
+<ul>
+<li>O valor dos seus jogadores é o V deles com o corte de 20%, igual ao preço dos alvos. Jogadores da franquia IND entram sem o bônus de franquia, porque para o outro GM eles valem só pela conferência.</li>
+<li>Jogadores com contrato que vence em 2026 não aparecem: já são free agents. Quem não tem projeção aparece com valor 0.</li>
+<li>Os avisos de elenco mostram o elenco ativo de 2027 antes e depois da troca (faixa de 28 a 34) e os limites por posição (QB 2, RB 6, WR 6, TE 3, DL 6, LB 8, DB 8). O alvo sempre conta como ativo, mesmo que esteja em IR ou taxi hoje. Há também o lembrete da regra dos 6 titulares da franquia quando a oferta inclui jogador de IND.</li>
+<li>Não há limite de picks. Uma pick conta como de baixo valor quando vale menos de 30% do preço do alvo. Se a oferta tem 3 ou mais picks assim, o simulador avisa "Muitas picks de baixo valor, o outro GM não irá aceitar".</li>
+</ul>
+
+<h2 class="sec" id="cl-fa">Como ler a free agency</h2>
+<h3>Quem aparece</h3>
+<ul>
+<li>A lista cobre quem fica sem contrato em 2027: contratos que vencem em 2026 (de qualquer time da liga) e jogadores sem contrato. A etiqueta de origem diz de quem o contrato vence. Jogadores dos Colts levam a marca COLTS.</li>
+<li>Os painéis do topo mostram o elenco ativo de 2027 (só contratos que seguem, fora IR e taxi), as vagas por posição e o teto livre depois dos contratos que continuam. O teto é o estimado de $325M.</li>
+</ul>
+<h3>Prateleiras</h3>
+<ul>
+<li>A nota usa os mesmos cortes do elenco (54,0, 61,9 e 70,9).</li>
+<li><b>Prioridade:</b> nota de 61,9 ou mais, projeção acima da reposição e sem baixa confiança. É por onde começar.</li>
+<li><b>Interessante:</b> nota de 54,0 ou mais e projeção de pelo menos 90% da reposição.</li>
+<li><b>Profundidade:</b> nota de 45 a 54, com a mesma exigência de projeção. Serve de reforço de elenco.</li>
+<li><b>Apostas:</b> longe de jogar há 1 a 2 anos, mas com teto alto. O lance é o mínimo de $1M por 1 ano. "Volta" é a chance de o jogador voltar a jogar, e a lista é ordenada pelo valor esperado: chance de voltar vezes o valor menos o custo.</li>
+</ul>
+<h3>Preço</h3>
+<ul>
+<li>Cada card traz o preço <b>mínimo, recomendado e máximo</b> por ano. O recomendado é o valor justo de 2027 já ajustado pelo teto de $325M e pelo risco de queda ou aposentadoria por idade. O mínimo e o máximo ficam 25% abaixo e acima.</li>
+<li>O número de anos sugerido depende da idade: 4 anos abaixo de 28, 3 de 28 a 29, 2 de 30 a 31 e 1 a partir de 32. O total soma os anos, com o contrato subindo 20% por ano.</li>
+<li><b>Baixa confiança</b> marca quem não tem amostra recente, e a projeção parte de 80% da reposição. Esses jogadores vão para as Apostas, com lance de $1M por 1 ano, mesmo quando a nota seria de Interessante. Nas Apostas, o card mostra o ano do último jogo (quem volta de uma ausência) ou os jogos em 2026 (quem tem poucos jogos), e a nota no lugar da chance de voltar. Eles aparecem depois dos jogadores com chance de voltar calculada.</li>
+</ul>
+
+<h2 class="sec" id="cl-picks">Como ler as picks</h2>
+<ul>
+<li>Os valores estão em pontos de V, na mesma escala do preço dos jogadores. São as 18 picks que os Colts têm hoje, incluindo as que vieram de outros times.</li>
+<li>As de 2027 valem pelo slot real. As de 2028 e 2029 usam a faixa da escolha conforme o estágio do time de origem: Rebuild vale Early (picks 1 a 4 da rodada), Mid vale Mid (5 a 12) e Contender vale Late (13 a 16). O desconto é de 10% em 2028 e 20% em 2029.</li>
+<li><b>De onde vem a curva:</b> a forma é o consenso de três tabelas de mercado de dynasty (KeepTradeCut, DynastyCalc e DynastyDealer). Na 1ª rodada a faixa Early vale 1,19 da Mid e a Late 0,84. A 2ª rodada vale 0,73, 0,63 e 0,57 da 1ª Mid (Early, Mid e Late), e a 3ª vale 0,41, 0,38 e 0,36. A 4ª rodada não tem fonte e vale 85% da 3ª. Dentro da rodada os slots são interpolados entre as faixas. Com isso, a 1.03 vale cerca de 1,4 vez a 1.15, e não 4 vezes como na curva anterior, que vinha só da produção histórica dos rookies.</li>
+<li>A escala em pontos de V é a do modelo: a média da 1ª rodada de cada liga é a mesma da curva anterior. O consenso só redistribui o valor entre os slots e as rodadas, por isso as primeiras escolhas valem menos que antes e as das rodadas seguintes valem mais.</li>
+</ul>
+
+<h2 class="sec" id="cl-proj">Como a projeção de pontos é feita</h2>
+<h3>Base</h3>
+<ul>
+<li>A projeção de 2027 parte dos pontos por jogo de 2026, puxados para a média da posição quando o jogador atuou pouco, e aplica uma curva de idade própria de cada posição. 2028 e 2029 seguem a mesma curva. É a projeção que alimenta nota, preço, valor de uso e prateleiras.</li>
+</ul>
+<h3>Quem perdeu a temporada</h3>
+<ul>
+<li>Para jogadores com menos de 6 jogos em 2026, o modelo usa a última temporada completa e aplica um desconto, porque na história (2018 a 2025) quem volta de uma temporada perdida rende menos do que o modelo projetaria.</li>
+<li><b>Lesionado</b> (6 ou mais semanas no IR em 2026): desconto por posição. RB 19%, WR 24%, TE 21%, DL 15%, LB 18% e DB 13%. QB não leva desconto: os QBs que voltaram renderam em média o esperado, mas só 4 de 10 voltaram a jogar 8 ou mais jogos no ano seguinte.</li>
+<li><b>IR curto</b> (2 a 5 semanas): 20%, exceto QB.</li>
+<li><b>Sem IR</b> (banco ou fora do time): 30%. Quem fica a temporada sem jogar e sem IR quase nunca volta a ser relevante: só 11% voltaram a jogar 8 ou mais jogos.</li>
+<li><b>2 ou mais temporadas sem jogar:</b> 30%, em qualquer posição, inclusive QB.</li>
+<li>As taxas por posição vêm de 285 casos de lesionados que voltaram, aproximadas da média geral (17%) nas posições com poucos casos. O tipo da lesão (joelho, ombro etc.) e a duração do IR não explicaram diferença além da margem de erro, então não entram. Os descontos medem o jogador que volta; a chance de ele nem voltar não está incluída.</li>
+</ul>
+<h3>Reserva atrás de um titular melhor</h3>
+<ul>
+<li>RBs e TEs projetados acima da reposição que têm no mesmo time um companheiro de posição projetado pelo menos 1 ponto por jogo acima levam desconto de 20%. Nos dados de 2018 a 2025, esses jogadores renderam entre 16% e 20% abaixo do que o modelo projetava.</li>
+<li>A comparação usa as projeções já com os descontos acima. Se o titular de hoje está voltando de lesão ou de duas temporadas sem jogar, ele pode deixar de ser titular na projeção e o reserva não leva o desconto. WR não entra: o time tem três titulares e a regra não apareceu nos dados.</li>
+<li>Vale para o elenco atual da NFL. Depois da free agency e do draft, a regra precisa ser recalculada.</li>
+</ul>
+<h3>Incerteza da projeção (todos os jogadores)</h3>
+<ul>
+<li>O modelo não trata a projeção como um número exato. Para cada ano do contrato, o preço e o valor de uso são a média do valor em cada resultado possível, com a dispersão histórica do ppg do ano seguinte em relação ao previsto (2019 a 2024, jogadores com 7 ou mais jogos num ano e 8 ou mais no seguinte). O desvio é de 3,6 pontos por jogo em RB e QB, 3,3 em WR, 3,0 em LB, 2,6 em TE, 2,4 em DB e 2,1 em DL.</li>
+<li>Como a curva de valor sobe rápido acima do nível de reposição, essa média é maior que o valor da projeção pontual para quem projeta perto da reposição: há um prêmio pela chance de o jogador render bem mais. A dispersão é parecida para rookies e veteranos, então a regra vale igual para todos, sem depender do tipo de contrato.</li>
+<li>Os rookies não têm regra à parte: a projeção deles já vem regredida pela tabela de projeção, e antes de 28/12 uma segunda regressão em direção à média da posição inflava o preço dos rookies de projeção baixa. Ela foi removida.</li>
+</ul>
+<h2 class="sec" id="cl-base">Dados e regras</h2>
+<h3>Posição</h3>
+<ul>
+<li>A posição de análise é a primeira listada no Sleeper: DE, DT e NT viram DL, OLB, ILB e MLB viram LB, CB, S, SS e FS viram DB. Cada jogador também carrega o ID do Sleeper, usado como chave entre as bases.</li>
+</ul>
+<h3>Regras da liga usadas no cálculo</h3>
+<ul>
+<li>Elenco ativo de 28 a 34 jogadores (IR e taxi não contam; jogador com duas posições conta 0,5 em cada). Teto salarial de $325M estimado para 2027. Contratos de 1 a 4 anos, com aumento de 20% ao ano.</li>
+<li>Escalação: 1 QB, 2 RB, 2 WR, 1 TE, 2 FLEX (sem QB), 3 DL, 3 LB e 3 DB. No ganho de posições defensivas contam só os 3 titulares.</li>
+</ul>
+<h3>Limites do protótipo</h3>
+<ul>
+<li>Os dados são um retrato da temporada 2026 até a semana 15. Contratos conferidos com o Black Belt em 26/12.</li>
+<li>Cada alvo é avaliado sozinho. O ganho de dois jogadores da mesma posição não soma.</li>
+<li>Sem taxa de consolidação (dar várias picks por um jogador) e sem ajuste por teto salarial nas trocas.</li>
+</ul>
+</div>
+</section>
+</main>
+
+<script type="text/plain" id="app-js">
+/* ---------- ligas ---------- */
+const LIGAS=window.__LIGAS;
+const QP=new URLSearchParams(location.search); const HOME=!QP.get('liga')||QP.has('home')||!LIGAS.some(l=>l.id===QP.get('liga'));
+let LID=QP.get('liga'); if(!LIGAS.some(l=>l.id===LID)) LID=LIGAS[0].id;
+const LG=LIGAS.find(l=>l.id===LID), KS=LID==='dirty-afc'?'':'_'+LID, TN=LG.nick, TF=LG.nfl;
+(function(){const P=LG.pal||{}, dk=`--pri:${P.priD};--bg:${P.bgD};--card:${P.cardD};--line:${P.lineD}`;
+ const st=document.createElement('style'); st.textContent=`:root{--g1:${P.g1};--g2:${P.g2};--lab:${P.lab};--tint:${P.tint};--pri:${P.pri};--acc:${P.acc};--bg:${P.bg};--stripe:${P.stripe?'4px':'0'};--stripec:${P.stripe||'transparent'}}
+:root[data-theme="dark"]{${dk}}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){${dk}}}`; document.head.appendChild(st);
+ document.getElementById('kick-t').textContent=LG.nome+' · Dynasty · '+LG.stage; document.getElementById('h1-t').textContent=LG.time+' 2027'; document.title=LG.nick+' 2027 Dynasty · '+LG.nome;
+ const W=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>/Colts|COLTS|\bIND\b|18 picks|Indianapolis/.test(n.nodeValue)&&!n.parentNode.closest('script,select,#home')?1:2}); const ns=[]; while(W.nextNode()) ns.push(W.currentNode);
+ ns.forEach(n=>{n.nodeValue=n.nodeValue.replace(/Indianapolis Colts/g,LG.time).replace(/Colts/g,TN).replace(/COLTS/g,TN.toUpperCase()).replace(/\bIND\b/g,TF).replace(/18 picks/g,LG.npicks+' picks')});
+ /* ---- pagina inicial ---- */
+ const H=document.getElementById('home'), norm=x=>String(x||'').toLowerCase().replace(/\s+/g,'');
+ const U=window.__USER||'';
+ function lista(){const ids=LIGAS.map(l=>l.id); const box=document.getElementById('hleagues'), msg=document.getElementById('hmsg'), fm=document.getElementById('hform');
+  fm.style.display='none'; msg.textContent=''; document.getElementById('h1-home').textContent='Escolha sua liga';
+  box.innerHTML=ids.map(id=>{const l=LIGAS.find(x=>x.id===id),p=l.pal; return `<button class="lcard" data-id="${id}" style="background:linear-gradient(135deg,${p.g1},${p.g2});--c2:${p.stripe||p.lab}"><div class="ln">${l.nome} · ${l.stage}</div><div class="lt">${l.time}</div><div class="ls">${l.conf} · ir para o seu time</div></button>`}).join('')+'<p class="hu">Usuário <b>'+U.replace(/[<>&]/g,'')+'</b> · <a id="hsw">sair</a></p>';
+  box.querySelectorAll('.lcard').forEach(b=>b.onclick=()=>{location.href='?liga='+b.dataset.id}); document.getElementById('hsw').onclick=()=>window.__logout()}
+ if(HOME){H.hidden=false; document.body.style.overflow='hidden'; lista()} else {H.hidden=true; document.body.style.overflow=''}
+})();
+const ALL=window.__ALL; const DATA=ALL[LID];
+
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const f1=x=>x.toFixed(1).replace('.',','), f0=x=>Math.round(x).toString(), f2=x=>x.toFixed(2).replace('.',',');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let S={stage:LG.stage==='Contender'?0:LG.stage==='Mid'?1:2,scen:'N',band:1,pos:'',sort:'saldo',caro:false};
+try{const q=JSON.parse(localStorage.getItem('colts27'+KS)||'null'); if(q) S=Object.assign(S,q)}catch(e){}
+const save=()=>{try{localStorage.setItem('colts27'+KS,JSON.stringify(S))}catch(e){}};
+
+/* ---------- navegação ---------- */
+const HASFA=!!DATA.fa; const VIEWS=['roster','alvos','fa','como-ler'].filter(v=>v!=='fa'||HASFA);
+if(!HASFA){const a=document.getElementById('t-fa'); if(a) a.style.display='none'; document.querySelectorAll('[data-sc="cl-fa"]').forEach(x=>x.style.display='none'); const c=document.getElementById('cl-fa'); if(c) c.style.display='none';}
+function show(v){ if(v==='picks') v='alvos'; if(!VIEWS.includes(v)) v='roster';
+  VIEWS.forEach(k=>{$('#v-'+k).hidden=k!==v; $('#t-'+k).setAttribute('aria-selected',k===v)});
+  if(location.hash!=='#'+v) history.replaceState(null,'','#'+v); }
+$$('.tab').forEach(b=>b.addEventListener('click',()=>show(b.dataset.v)));
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+
+/* ---------- elenco ---------- */
+const ORDER=['Intocável','Importante','OK','Candidato a WET','Só Pela Regra','Trade block','Potencial Anistia','Sem Saída','Pode dropar','Taxi squad','Sem classificação'];
+const SCOL={'Intocável':'#12805c','Importante':'#2e90fa','OK':'#84a9d6','Candidato a WET':'#a15c07','Só Pela Regra':'#7a869c','Trade block':'#7a45d6','Potencial Anistia':'#b42318','Sem Saída':'#b42318','Pode dropar':'#9aa5b8','Taxi squad':'#4b6a99','Sem classificação':'#b3bccd'};
+function renderRoster(){
+  $('#cuts').innerHTML=[['Intocável','70,9'],['Importante','61,9'],['OK','54,0']].map(([a,b])=>`<div class="cut">${a} a partir de<b>${b}</b></div>`).join('');
+  const by={}; DATA.roster.forEach(p=>(by[p.prat]=by[p.prat]||[]).push(p));
+  $('#roster-body').innerHTML=ORDER.filter(k=>by[k]).map(k=>{
+    const ps=by[k].sort((a,b)=>(b.nota??-1)-(a.nota??-1));
+    return `<div class="shelf" style="--sc:${SCOL[k]}"><h3>${k}<span class="n">${ps.length}</span></h3><div class="pgrid">${ps.map(p=>{
+      const it=p.interesse?`<span class="chip ${p.interesse==='alto'?'hi':p.interesse==='médio'?'me':'lo'}">${p.interesse==='sem'?'sem interesse':p.interesse+' interesse'}</span>`:'';
+      return `<div class="pc"><div class="nm"><span>${esc(p.nome)}</span><span class="chip p">${p.pos}</span></div>
+      <div class="meta">${esc(p.nfl)} · ${p.idade!=null?f1(p.idade)+' anos':'idade n/d'}</div>
+      <div class="bar"><i style="width:${Math.max(0,Math.min(100,p.nota||0))}%"></i></div>
+      <div class="row"><span>Nota <b>${p.nota!=null?f1(p.nota):'n/d'}</b> ${it}</span><span>${p.sal!=null?'$'+f1(p.sal)+'M':''}${p.anos!=null?' · '+p.anos+(p.anos===1?' ano':' anos'):''}</span></div>
+      <div class="row"><span>Proj. 2027 <b>${p.proj27!=null?f1(p.proj27):'n/d'}</b> ppg</span><span>2026 <b>${p.ppg26!=null?f1(p.ppg26):'n/d'}</b> ppg</span></div></div>`}).join('')}</div></div>`}).join('');
+}
+
+/* ---------- picks ---------- */
+const PKL=DATA.picks, PK=Object.fromEntries(PKL.map(p=>[p.k,p.v])), PM=Object.fromEntries(PKL.map(p=>[p.k,p]));
+function renderPicks(){
+  const rows=PKL.map(p=>`<tr><td><b>${esc(p.k)}</b></td><td>${p.ano}</td><td>${p.rod}ª</td><td>${esc(p.origem)}</td><td>${esc(p.faixa)}</td><td><b>${f1(p.v)}</b></td></tr>`).join('');
+  $('#ptab').innerHTML=`<thead><tr><th>Pick</th><th>Ano</th><th>Rodada</th><th>Origem</th><th>Faixa</th><th>Valor V</th></tr></thead><tbody>${rows}</tbody>`;
+  $('#cap').textContent=f0(PKL.reduce((a,p)=>a+p.v,0));
+}
+
+/* ---------- alvos ---------- */
+const KEYS=Object.keys(PK), VALS=KEYS.map(k=>PK[k]); const LOWF=0.3; /* pick de baixo valor: menos de 30% do preço do alvo */
+const TB=['Cole Bishop','Mack Wilson Sr.','Josh Sweat'];
+const roster=Object.fromEntries(DATA.roster.map(p=>[p.nome,p]));
+const EX=DATA.exemplos.filter(e=>roster[e.nome]&&!['Intocável','Importante'].includes(roster[e.nome].prat)).sort((a,b)=>a.V-b.V);
+function build(v){
+  /* prefere picks que valem pelo menos 30% do preço (não fecha a conta com várias picks pequenas); se não cobre,
+     relaxa para 20% e, por fim, usa todas as picks. Melhor combinação: menor soma que cobre o preço, até 6 picks. */
+  const MAXS=6; let el=[], best=null;
+  for(const f of [LOWF,0.2,0]){
+    el=KEYS.filter(k=>PK[k]>=f*v); const n=el.length; best=null;
+    (function rec(start,cnt,sum,pick){
+      if(cnt>0&&sum>=v-0.5&&(best===null||sum<best.s-1e-9)) best={s:sum,c:pick.slice()};
+      if(cnt===MAXS) return;
+      for(let i=start;i<n;i++){pick.push(i);rec(i+1,cnt+1,sum+PK[el[i]],pick);pick.pop()}
+    })(0,0,0,[]);
+    if(best) break;
+  }
+  let combo;
+  if(best) combo=best.c.map(i=>el[i]);
+  else{ combo=[]; let t=0; for(const k of [...KEYS].sort((a,b)=>PK[b]-PK[a])){ if(combo.length>=MAXS||t>=v-0.5) break; combo.push(k); t+=PK[k]} }
+  const sum=()=>combo.reduce((a,k)=>a+PK[k],0);
+  /* sem sobra: troca a pick menos valiosa por outra, do mesmo ano, de menor valor */
+  let guard=40; while(sum()>v+0.5&&guard--){
+    const m=combo.reduce((a,k)=>PK[k]<PK[a]?k:a,combo[0]), rest=sum()-PK[m];
+    const cand=(best?el:KEYS).filter(k=>!combo.includes(k)&&PM[k].ano===PM[m].ano&&PK[k]<PK[m]-1e-9);
+    const ok=cand.filter(k=>rest+PK[k]<=v+0.5).sort((a,b)=>PK[b]-PK[a]);
+    const pick=ok.length?ok[0]:cand.sort((a,b)=>PK[a]-PK[b])[0];
+    combo=combo.filter(k=>k!==m); if(pick) combo.push(pick);
+  }
+  combo.sort((a,b)=>PK[b]-PK[a]); return {combo,gap:Math.max(0,v-sum())};
+}
+function example(gap){
+  if(gap<0.5) return '';
+  for(const n of TB){const e=EX.find(x=>x.nome===n); if(e&&e.V>=gap) return `${e.nome} (${e.pos}, V ${f0(e.V)})`}
+  const e=EX.find(x=>x.V>=gap); if(e) return `${e.nome} (${e.pos}, V ${f0(e.V)})`;
+  let b=null; for(let i=0;i<EX.length;i++)for(let j=i+1;j<EX.length;j++){const s=EX[i].V+EX[j].V; if(s>=gap&&(b===null||s<b.s)) b={s,i,j}}
+  return b?`${EX[b.i].nome} + ${EX[b.j].nome} (V ${f0(EX[b.i].V)} + ${f0(EX[b.j].V)})`:'mais de dois jogadores do elenco';
+}
+const SH=[['Barganha',1.5,'#12805c','var(--goodbg)'],['Bom negócio',1.15,'#1d5fc4','var(--midbg)'],['Justo',.85,'#5b6881','var(--flatbg)'],['Caro',-1,'#b42318','var(--badbg)']];
+const shelfOf=e=>SH.find(s=>e>=s[1]);
+function calc(){
+  const mk={C:'mC',N:'mN',A:'mA'}[S.scen];
+  return DATA.alvos.map(t=>{
+    const m=t[mk], price=t.P*m*S.band, Ua=t.U*Math.pow(m,S.stage), ef=Ua/price, nota=t.P/.8/2;
+    return {...t,m,price,Ua,ef,saldo:Ua-price,nota,sh:shelfOf(ef)};
+  });
+}
+const PLAYERS=DATA.exemplos.slice().sort((a,b)=>b.V-a.V);
+const FB=[[-.35,'r','Muito abaixo do preço','O GM tende a recusar.'],[-.10,'g','Abaixo do preço','Ótimo para você, mas o GM pode pedir mais.'],[.10,'m','Valor justo','Equilibrado para os dois lados.'],[.35,'w','Acima do preço','Você paga caro por este jogador.'],[Infinity,'r','Overpay','O jogador não se paga.']];
+const SHCL=new Set(); /* prateleiras recolhidas */
+function renderAlvos(){
+  const all=calc().filter(t=>(!S.pos||t.pos===S.pos));
+  const vis=all.filter(t=>S.caro||t.sh[0]!=='Caro');
+  const sorters={saldo:(a,b)=>b.saldo-a.saldo,ef:(a,b)=>b.ef-a.ef,price:(a,b)=>a.price-b.price,idade:(a,b)=>a.idade-b.idade,ganho:(a,b)=>b.ganho-a.ganho};
+  const cnt=Object.fromEntries(SH.map(s=>[s[0],all.filter(t=>t.sh[0]===s[0])]));
+  const age=a=>a.length?f1(a.reduce((x,t)=>x+t.idade,0)/a.length):'—';
+  $('#sumbar').innerHTML=SH.filter(s=>s[0]!=='Caro'||S.caro).map(s=>`<div class="sum"><b style="color:${s[2]}" data-n="${s[0]}">${cnt[s[0]].length}</b><span>${s[0]} · idade média ${age(cnt[s[0]])}</span></div>`).join('')+`<div class="sum"><b>${all.length}</b><span>jogadores na análise${S.pos?' ('+S.pos+')':''}</span></div>`;
+  $('#alvos-body').innerHTML=SH.filter(s=>S.caro||s[0]!=='Caro').map(s=>{
+    const ts=vis.filter(t=>t.sh[0]===s[0]).sort(sorters[S.sort]);
+    if(!ts.length) return `<details class="shelf" data-sh="${s[0]}" ${SHCL.has(s[0])?'':'open'} style="--sc:${s[2]}"><summary><h3>${s[0]}<span class="n">0</span></h3></summary><div class="empty">Nenhum jogador nesta prateleira com os filtros atuais.</div></details>`;
+    return `<details class="shelf" data-sh="${s[0]}" ${SHCL.has(s[0])?'':'open'} style="--sc:${s[2]}"><summary><h3>${s[0]}<span class="n">${ts.length}</span></h3></summary><div class="tgrid">${ts.map(t=>{
+      const b=build(t.price), ex=example(b.gap);
+      return `<article class="tc" style="--sc:${s[2]};--sbg:${s[3]}">
+      <div class="hd"><div><div class="nm">${esc(t.nome)}${t.st&&t.st!=='ativo'?` <span class="chip p" title="Status no Black Belt em 26/12">${t.st==='IR'?'IR':'taxi'}</span>`:''}</div><div class="who">${t.pos} · ${esc(t.nfl)} · de ${esc(t.dono)} · ${f1(t.idade)} anos · ${t.anos} ${t.anos===1?'ano':'anos'} de contrato</div></div><span class="tag">×${f2(t.ef)}</span></div>
+      <div class="nums"><div><b>${f0(t.nota)}</b><span>Nota</span></div><div><b>+${f1(t.ganho)}</b><span>Ganho ppg</span></div><div><b>${f1(t.price)}</b><span>Preço V</span></div><div><b>${t.saldo>=0?'+':''}${f1(t.saldo)}</b><span>Saldo</span></div></div>
+      <div class="pk">${b.combo.map(k=>`<span class="p">${esc(k)}</span>`).join('')}${b.gap>=.5?`<span class="c">(jogadores - ${f0(b.gap)} pontos)</span>`:''}</div>
+      ${ex?`<div class="ex">Exemplo para fechar: ${esc(ex)}</div>`:''}
+      <button class="simb" data-sim="${esc(t.nome)}">Simular esta troca</button></article>`}).join('')}</div></details>`}).join('');
+}
+$('#alvos-body').addEventListener('toggle',e=>{const d=e.target.closest&&e.target.closest('details.shelf'); if(!d) return; if(d.open) SHCL.delete(d.dataset.sh); else SHCL.add(d.dataset.sh)},true);
+function syncControls(){
+  $$('#s-stage button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===S.stage));
+  $$('#s-scen button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S.scen));
+  $('#f-pos').value=S.pos; $('#f-sort').value=S.sort; $('#f-caro').checked=S.caro;
+}
+$$('#s-stage button').forEach(b=>b.onclick=()=>{S.stage=+b.dataset.v;upd()});
+$$('#s-scen button').forEach(b=>b.onclick=()=>{S.scen=b.dataset.v;upd()});
+$('#f-pos').onchange=e=>{S.pos=e.target.value;upd()};
+$('#f-sort').onchange=e=>{S.sort=e.target.value;upd()};
+$('#f-caro').onchange=e=>{S.caro=e.target.checked;upd()};
+
+/* ---------- aba simulador de troca ---------- */
+const LIM={QB:2,RB:6,WR:6,TE:3,DL:6,LB:8,DB:8}, AT=DATA.ativos;
+let TR={alvo:'',sel:[]}; try{const q=JSON.parse(localStorage.getItem('colts27tr'+KS)||'null'); if(q) TR=q}catch(e){}
+const saveTR=()=>{try{localStorage.setItem('colts27tr'+KS,JSON.stringify(TR))}catch(e){}};
+const STG=['Contender','Mid','Rebuild'], SCN={C:'Conservador',N:'Normal',A:'Agressivo'};
+const fN=x=>Number.isInteger(x)?String(x):f1(x);
+function posCnt(list){const c=Object.fromEntries(Object.keys(LIM).map(k=>[k,0])); list.forEach(a=>{const ps=a.pos.split('/'); ps.forEach(p=>{if(c[p]!==undefined) c[p]+=1/ps.length})}); return c}
+function trTotal(){let s=0,np=0,nj=0; TR.sel.forEach(a=>{if(a.startsWith('p:')){s+=PK[a.slice(2)]||0;np++}else{const e=AT.find(x=>x.nome===a.slice(2)); if(e){s+=e.V;nj++}}}); return {s,np,nj}}
+function renderTrocas(){
+  const all=calc(); const t=all.find(x=>x.nome===TR.alvo);
+  $('#tr-dl').innerHTML=all.slice().sort((a,b)=>a.nome.localeCompare(b.nome)).map(x=>`<option value="${esc(x.nome)}">${x.pos} · ${esc(x.nfl)}</option>`).join('');
+  const stN={0:'Contender',1:'Mid',2:'Rebuild'}[S.stage]||S.stage;
+  $('#tr-ctx').innerHTML=`Preço calculado para a etapa <b>${stN}</b> e cenário <b>${SCN[S.scen]||S.scen}</b>. Para mudar, use os ajustes no topo da aba.`;
+  const body=$('#tr-body');
+  if(!t){ body.innerHTML='<div class="res n"><b>Escolha um alvo</b><span class="l2">Digite o nome de qualquer jogador da análise, inclusive os da prateleira Caro, e monte a oferta com suas picks e jogadores.</span></div>'; return }
+  TR.sel=TR.sel.filter(a=>a.startsWith('p:')?PK[a.slice(2)]!==undefined:AT.some(x=>x.nome===a.slice(2)));
+  const sel=new Set(TR.sel), {s,np,nj}=trTotal();
+  let res;
+  if(!sel.size) res=`<div class="res n"><b>Monte a oferta</b><span class="l2">Preço de ${esc(t.nome)}: ${f1(t.price)} pontos de V. Marque picks e jogadores abaixo.</span></div>`;
+  else{
+    const pv=[...sel].filter(a=>a.startsWith('p:')).map(a=>PK[a.slice(2)]), low=pv.filter(x=>x<LOWF*t.price);
+    const lowMsg=(low.length>=3)?`<span class="l2"><span style="display:block;margin-top:4px;font:700 14px var(--fb);color:#b42318;text-transform:none;letter-spacing:0">Muitas picks de baixo valor, o outro GM não irá aceitar.</span> ${low.length} de ${pv.length} picks valem menos de 30% do preço do alvo (${f1(LOWF*t.price)} pontos).</span>`:'';
+    const d=(s-t.price)/t.price, f=FB.find(x=>d<x[0]), pct=(d>=0?'+':'')+Math.round(d*100)+'%', gap=t.price-s;
+    res=`<div class="res ${f[1]}"><b>${f[2]} · ${pct}</b><span class="l2">${f[3]}</span>
+    <span class="l2">Oferta ${f1(s)} contra preço ${f1(t.price)}. ${gap>=0?'Faltam':'Sobram'} ${f1(Math.abs(gap))} pontos.</span>
+    <span class="l2">Valor de uso para os ${TN}: ${f1(t.Ua)}. Saldo da oferta: ${t.Ua-s>=0?'+':''}${f1(t.Ua-s)}.${s>t.Ua?` Mesmo que o GM aceite, o jogador não se paga para os ${TN}.`:''}</span>
+    ${lowMsg}</div>`;
+  }
+  /* checagem de elenco */
+  const out=AT.filter(a=>sel.has('j:'+a.nome)), act=AT.filter(a=>a.st==='ativo');
+  const inc=[{pos:t.pos}]; /* alvo sempre entra como ativo (IR volta saudável, taxi é ativado) */
+  const after=act.filter(a=>!sel.has('j:'+a.nome)).concat(inc);
+  const cNow=posCnt(act), cAft=posCnt(after), nNow=act.length, nAft=after.length;
+  const L=[]; L.push(`<span class="${nAft>34?'bd':nAft<28?'wn':'ok'}">Elenco ativo de 2027 (só contratos que seguem): ${nNow} → ${nAft} (faixa 28 a 34)${nAft<28?'. Abaixo do mínimo, vai precisar completar com free agents e draft.':nAft>34?'. Acima do máximo.':'.'}</span>`);
+  Object.keys(LIM).forEach(p=>{ if(cAft[p]>LIM[p]) L.push(`<span class="bd">${p}: ${fN(cAft[p])} depois da troca, acima do limite de ${LIM[p]}. Inclua um ${p} na oferta ou dispense alguém.</span>`); else if(cAft[p]!==cNow[p]) L.push(`<span class="ok">${p}: ${fN(cNow[p])} → ${fN(cAft[p])} (limite ${LIM[p]})</span>`)});
+  if(out.some(a=>a.ind)) L.push(`<span class="wn">A oferta inclui jogador de ${TF}: confira a regra de 6 titulares da franquia por rodada.</span>`);
+  const card=`<div class="tr-card"><div class="nm">${esc(t.nome)}<span class="tag">×${f2(t.ef)}</span>${t.st&&t.st!=='ativo'?` <span class="chip p">${t.st==='IR'?'IR':'taxi'}</span>`:''}</div>
+    <div class="who">${t.pos} · ${esc(t.nfl)} · de ${esc(t.dono)} · ${f1(t.idade)} anos · ${t.anos} ${t.anos===1?'ano':'anos'} de contrato · prateleira ${t.sh[0]}</div>
+    <div class="nums"><div><b>${f0(t.nota)}</b><span>Nota</span></div><div><b>+${f1(t.ganho)}</b><span>Ganho ppg</span></div><div><b>${f1(t.price)}</b><span>Preço V</span></div><div><b>${t.saldo>=0?'+':''}${f1(t.saldo)}</b><span>Saldo</span></div></div></div>`;
+  const ck=(id,txt,v,tag,off)=>`<label class="ck${off?' off':''}"><input type="checkbox" data-t="${esc(id)}" ${sel.has(id)?'checked':''} ${off?'disabled':''}>${esc(txt)} <small>${v==null?off:f1(v)}</small>${tag?` <span class="tg">${tag}</span>`:''}</label>`;
+  const pl=(a)=>ck('j:'+a.nome,a.nome+' ('+a.pos+')',a.V,(a.st!=='ativo'?(a.st==='IR'?'IR':'taxi'):'')+(a.ind?(a.st!=='ativo'?' · ':'')+TF:'')+(a.mot?' · '+a.mot:''),'');
+  const grp=(tt,l)=>l.length?`<div class="tr-grp">${tt}</div><div class="ckg">${l.map(pl).join('')}</div>`:'';
+  const byV=(a,b)=>(b.V??-1)-(a.V??-1);
+  const g1=AT.filter(a=>!a.ind&&a.st==='ativo').sort(byV), g2=AT.filter(a=>!a.ind&&a.st!=='ativo').sort(byV), g3=AT.filter(a=>a.ind).sort(byV);
+  body.innerHTML=card+`<div class="tr-res" id="tr-res">${res}</div>
+    <div class="tr-chk">${L.join('')}</div>
+    <div class="tr-grp">Suas picks</div><div class="ckg">${PKL.map(p=>ck('p:'+p.k,p.k,p.v)).join('')}</div>
+    ${grp('Jogadores ativos (fora da franquia '+TF+')',g1)}${grp('IR e taxi',g2)}${grp('Jogadores da franquia '+TF+'',g3)}`;
+}
+$('#tr-q').addEventListener('input',e=>{const v=e.target.value.trim(), t=DATA.alvos.find(x=>x.nome.toLowerCase()===v.toLowerCase()); if(t&&t.nome!==TR.alvo){TR.alvo=t.nome;TR.sel=[];saveTR();renderTrocas()}});
+$('#tr-panel').addEventListener('change',e=>{const i=e.target.closest('input[data-t]'); if(!i) return; const k=i.dataset.t; TR.sel=TR.sel.filter(x=>x!==k); if(i.checked) TR.sel.push(k); saveTR(); renderTrocas()});
+$('#tr-clr').onclick=()=>{TR.sel=[];saveTR();renderTrocas()};
+$('#tr-sug').onclick=()=>{const t=calc().find(x=>x.nome===TR.alvo); if(!t) return; TR.sel=build(t.price).combo.map(k=>'p:'+k); saveTR(); renderTrocas()};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-sc]'); if(t){const el=document.getElementById(t.dataset.sc); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}); return}
+  const b=e.target.closest('.simb'); if(!b) return; TR.alvo=b.dataset.sim; TR.sel=[]; saveTR(); $('#tr-q').value=TR.alvo; $('#tr-panel').open=true; renderTrocas(); $('#tr-panel').scrollIntoView({behavior:'smooth',block:'start'})});
+
+/* ---------- free agency ---------- */
+const FA=DATA.fa||{lista:[],cap:0,comprometido:0}, FAS=[['Prioridade','#12805c','var(--goodbg)','Ir atrás primeiro. Nota de 61,9 ou mais e projeção acima do nível de reposição.'],['Interessante','#1d5fc4','var(--midbg)','Bons, sem ser incríveis. Nota de 54,0 a 61,9.'],['Profundidade','#5b6881','var(--flatbg)','Reforço de elenco, sem prioridade. Nota de 45 a 54.'],['Apostas','#b86e00','var(--warnbg)','Longe de jogar há 1 a 2 anos, mas com teto alto. Lance mínimo de $1M por 1 ano.']];
+let FP=''; try{FP=localStorage.getItem('colts27fa'+KS)||''}catch(e){}
+function renderFA(){
+  const act=AT.filter(a=>a.st==='ativo'), n=act.length, c=posCnt(act);
+  const pri=FA.lista.filter(x=>x.prat==='Prioridade'), soma=pri.reduce((s,x)=>s+x.rec,0), livre=FA.cap-FA.comprometido;
+  $('#fa-pan').innerHTML=`<div class="fa-box"><h4>Elenco ativo em 2027</h4><div class="nums"><div><b>${n}</b><span>com contrato</span></div><div><b>${Math.max(0,28-n)}</b><span>para o mínimo (28)</span></div><div><b>${34-n}</b><span>até o máximo (34)</span></div></div><p>Conta só quem tem contrato além de 2026, fora IR e taxi.</p></div>
+  <div class="fa-box"><h4>Vagas por posição</h4>${Object.keys(LIM).map(p=>`<div class="fa-slot"><b>${p}</b><div class="cells">${Array.from({length:LIM[p]},(_,i)=>`<u class="${i<Math.round(c[p]-0.01)?'':'f'}"></u>`).join('')}</div><span>${fN(c[p])} de ${LIM[p]}</span></div>`).join('')}</div>
+  <div class="fa-box"><h4>Teto salarial 2027</h4><div class="nums"><div><b>$${f1(FA.comprometido)}M</b><span>comprometidos</span></div><div><b>${livre<0?'−':''}$${f1(Math.abs(livre))}M</b><span>${livre<0?'acima do teto':'livres'}</span></div></div><div class="fa-bar"><i style="width:${Math.min(100,FA.comprometido/FA.cap*100)}%"></i></div><p>As ${pri.length} prioridades somam $${f1(soma)}M por ano no preço recomendado${livre<0?'. O elenco já passa do teto de 2027 em $'+f1(-livre)+'M: é preciso abrir espaço antes de contratar.':soma>livre?', acima dos $'+f1(livre)+'M livres. Não dá para pegar todas sem abrir espaço.':', dentro do espaço livre.'}</p></div>`;
+  $('#fa-pos').value=FP;
+  $('#fa-body').innerHTML=FAS.map(([nome,col,bg,desc])=>{
+    const L=FA.lista.filter(x=>x.prat===nome&&(!FP||x.pos===FP)).sort((a,b)=>nome==='Apostas'?((b.ev==null?-99:b.ev)-(a.ev==null?-99:a.ev)||b.nota-a.nota):b.nota-a.nota);
+    return `<div class="shelf" style="--sc:${col}"><h3>${nome}<span class="n">${L.length}</span></h3><p class="tr-ctx" style="margin:-4px 0 8px">${desc}</p>`+(L.length?`<div class="tgrid">${L.map(x=>{
+      const chips=(x.seu?'<span class="chip p">seu, vence em 2026</span>':'')+(x.src==='3:2:1 histórico'&&nome!=='Apostas'?'<span class="chip">histórico 3:2:1</span>':'')+(x.baixa?'<span class="chip me">baixa confiança</span>':'')+(x.pos==='QB'?'<span class="chip">sem vaga de QB</span>':'')+(nome==='Apostas'?(x.ult!=null?`<span class="chip">último jogo em ${x.ult}</span>`:`<span class="chip">${f0(x.g26||0)} jogos em 2026</span>`):'');
+      const nums=nome==='Apostas'?`<div><b>${f1(x.idade)}</b><span>Idade</span></div><div><b>${f1(x.p27)}</b><span>Proj.</span></div>${x.p_ret!=null?`<div><b>${Math.round(x.p_ret*100)}%</b><span>Volta</span></div>`:`<div><b>${f0(x.nota)}</b><span>Nota</span></div>`}<div><b>$1M</b><span>Lance</span></div>`:`<div><b>${f1(x.idade)}</b><span>Idade</span></div><div><b>${f1(x.p27)}</b><span>Proj. 27</span></div><div><b>${x.N}</b><span>${x.N===1?'Ano':'Anos'}</span></div><div><b>$${f0(x.tot)}M</b><span>Total rec.</span></div>`;
+      const bids=nome==='Apostas'?'':`<div class="bids"><div><span>MÍN</span><b>$${f1(x.mn)}M</b></div><div class="rc"><span>RECOM.</span><b>$${f1(x.rec)}M</b></div><div><span>MÁX</span><b>$${f1(x.mx)}M</b></div></div>`;
+      return `<article class="tc" style="--sc:${col};--sbg:${bg}"><div class="hd"><div><div class="nm">${esc(x.nome)}</div><div class="who">${x.pos} · ${esc(x.nfl||'sem time')} · ${esc(x.origem)}</div></div><span class="tag">${f0(x.nota)}</span></div><div class="nums">${nums}</div>${bids}<div class="pk">${chips}</div></article>`}).join('')}</div>`:'<div class="empty">Nenhum jogador nesta prateleira com o filtro atual.</div>')+'</div>'}).join('');
+}
+$('#fa-pos').onchange=e=>{FP=e.target.value;try{localStorage.setItem('colts27fa'+KS,FP)}catch(x){} renderFA()};
+function upd(){save();syncControls();renderAlvos();renderTrocas()}
+renderRoster();renderPicks();syncControls();renderAlvos();renderTrocas();renderFA();if(TR.alvo){$('#tr-q').value=TR.alvo; $('#tr-panel').open=true}show(location.hash.slice(1));
+</script>
+<script>
+(function(){
+const $=id=>document.getElementById(id), H=$('home'), msg=$('hmsg');
+const norm=x=>String(x||'').toLowerCase().replace(/\s+/g,'');
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+document.body.style.overflow='hidden';
+async function load(user,pass){
+  const id=hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('dh27:'+norm(user)))).slice(0,20);
+  const r=await fetch('data/'+id+'.enc',{cache:'no-cache'}); if(!r.ok) throw new Error('x');
+  const j=await r.json();
+  const km=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(j.s),iterations:j.i,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(j.v)},key,b64(j.c));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function start(d,user){window.__LIGAS=d.l;window.__ALL=d.a;window.__USER=user;const s=document.createElement('script');s.textContent=$('app-js').textContent;document.body.appendChild(s)}
+function clear(){try{localStorage.removeItem('cred27');sessionStorage.removeItem('cred27')}catch(e){}}
+window.__logout=()=>{clear();location.href=location.pathname};
+async function tentar(user,pass,rem,silencioso){
+  msg.textContent=silencioso?'':'Abrindo…';
+  try{const d=await load(user,pass); try{(rem?localStorage:sessionStorage).setItem('cred27',JSON.stringify([user,pass]))}catch(e){} start(d,user)}
+  catch(e){clear(); $('hform').style.display=''; msg.textContent=silencioso?'':'Usuário ou senha incorretos.'; if(!window.crypto||!crypto.subtle) msg.textContent='Este navegador não abre o site (precisa de conexão segura, https).'}
+}
+$('hform').onsubmit=e=>{e.preventDefault(); const u=$('huser').value.trim(), p=$('hpass').value.trim(); if(!u||!p) return; tentar(u,p,$('hrem').checked,false)};
+let c=null; try{c=JSON.parse(localStorage.getItem('cred27')||sessionStorage.getItem('cred27')||'null')}catch(e){}
+if(c&&c[0]) tentar(c[0],c[1],!!localStorage.getItem('cred27'),true);
+})();
+</script>
+
+</html>
