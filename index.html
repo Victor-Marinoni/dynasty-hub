@@ -17,9 +17,9 @@
 .espera{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:22px 0;max-width:70ch}
 .espera h2{margin:0 0 8px}
 
-:root{--bg:#f3f5f9;--card:#fff;--ink:#14213a;--mute:#5b6881;--line:#dde3ee;--pri:#002c5f;--acc:#2e90fa;--lab:#84caff;--good:#12805c;--goodbg:#e2f5ec;--mid:#1d5fc4;--midbg:#e3edfc;--flat:#5b6881;--flatbg:#eceff5;--bad:#b42318;--badbg:#fde8e6;--warn:#a15c07;--warnbg:#fdf0d8;--fd:'Barlow Condensed','Arial Narrow',sans-serif;--fb:'Barlow',system-ui,sans-serif}
-:root[data-theme="dark"]{--bg:#0c1424;--card:#142038;--ink:#e8eefb;--mute:#9aa9c6;--line:#27375a;--pri:#0a4491;--good:#5ad3a2;--goodbg:#10382b;--mid:#7db4ff;--midbg:#122c55;--flat:#9aa9c6;--flatbg:#1c2a47;--bad:#ff8f84;--badbg:#44201d;--warn:#f2b560;--warnbg:#44300f;color-scheme:dark}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1424;--card:#142038;--ink:#e8eefb;--mute:#9aa9c6;--line:#27375a;--pri:#0a4491;--good:#5ad3a2;--goodbg:#10382b;--mid:#7db4ff;--midbg:#122c55;--flat:#9aa9c6;--flatbg:#1c2a47;--bad:#ff8f84;--badbg:#44201d;--warn:#f2b560;--warnbg:#44300f;color-scheme:dark}}
+:root{--bg:#f3f5f9;--card:#fff;--ink:#14213a;--mute:#5b6881;--line:#dde3ee;--pri:#002c5f;--acc:#2e90fa;--lab:#84caff;--good:#12805c;--goodbg:#e2f5ec;--mid:#1d5fc4;--midbg:#e3edfc;--flat:#5b6881;--flatbg:#eceff5;--bad:#b42318;--badbg:#fde8e6;--top:#6d28d9;--topbg:#efe7fd;--warn:#a15c07;--warnbg:#fdf0d8;--fd:'Barlow Condensed','Arial Narrow',sans-serif;--fb:'Barlow',system-ui,sans-serif}
+:root[data-theme="dark"]{--bg:#0c1424;--card:#142038;--ink:#e8eefb;--mute:#9aa9c6;--line:#27375a;--pri:#0a4491;--good:#5ad3a2;--goodbg:#10382b;--mid:#7db4ff;--midbg:#122c55;--flat:#9aa9c6;--flatbg:#1c2a47;--bad:#ff8f84;--badbg:#44201d;--top:#c4a1ff;--topbg:#2a1a4d;--warn:#f2b560;--warnbg:#44300f;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1424;--card:#142038;--ink:#e8eefb;--mute:#9aa9c6;--line:#27375a;--pri:#0a4491;--good:#5ad3a2;--goodbg:#10382b;--mid:#7db4ff;--midbg:#122c55;--flat:#9aa9c6;--flatbg:#1c2a47;--bad:#ff8f84;--badbg:#44201d;--top:#c4a1ff;--topbg:#2a1a4d;--warn:#f2b560;--warnbg:#44300f;color-scheme:dark}}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:15px;line-height:1.45}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -290,7 +290,7 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 <ul>
 <li><b>Valor de uso (U):</b> o que o jogador vale para o seu time, calculado sobre o ganho em relação ao pior titular da posição no elenco de hoje, no mesmo ano de 2027 e com os mesmos fatores de contrato e de posição do preço.</li>
 <li><b>Eficiência:</b> U ÷ preço. <b>Saldo:</b> U menos o preço, em pontos de V.</li>
-<li><b>Prateleira por posição:</b> a eficiência de cada jogador é comparada só com a dos outros da mesma posição. Os 20% mais eficientes da posição ficam em Barganha, os 25% seguintes em Bom negócio, os 30% seguintes em Justo e os 25% finais em Caro (escondido por padrão, mas dá para simular). Isso evita que uma posição inteira caia na mesma prateleira só porque o seu elenco está forte ou fraco nela. O número da eficiência (×1,2, por exemplo) continua absoluto: abaixo de ×1,0 o jogador custa mais do que acrescenta ao seu time.</li>
+<li><b>Prateleiras (cinco):</b> Prioridade máxima: eficiência de 1,5 ou mais. Barganha: de 1,0 a 1,5. Bom negócio: de 0,75 a 1,0. Justo: de 0,5 a 0,75. Caro: abaixo de 0,5 (fica escondido por padrão, mas dá para simular). A eficiência é absoluta, então a prateleira depende do seu elenco: onde o seu pior titular está fraco, mais jogadores ganham coeficiente alto. Abaixo de ×1,0 o jogador custa mais do que acrescenta ao seu time; as faixas de 0,5 a 1,0 mostram quem fica mais perto de compensar.</li>
 </ul>
 <h3>Estágio e idade</h3>
 <ul>
@@ -504,17 +504,14 @@ function example(gap){
   let b=null; for(let i=0;i<EX.length;i++)for(let j=i+1;j<EX.length;j++){const s=EX[i].V+EX[j].V; if(s>=gap&&(b===null||s<b.s)) b={s,i,j}}
   return b?`${EX[b.i].nome} + ${EX[b.j].nome} (V ${f0(EX[b.i].V)} + ${f0(EX[b.j].V)})`:'mais de dois jogadores do elenco';
 }
-const SH=[['Barganha',1.5,'#12805c','var(--goodbg)'],['Bom negócio',1.15,'#1d5fc4','var(--midbg)'],['Justo',.85,'#5b6881','var(--flatbg)'],['Caro',-1,'#b42318','var(--badbg)']];
+const SH=[['Prioridade máxima',1.5,'var(--top)','var(--topbg)'],['Barganha',1,'#12805c','var(--goodbg)'],['Bom negócio',.75,'#1d5fc4','var(--midbg)'],['Justo',.5,'#5b6881','var(--flatbg)'],['Caro',-1,'#b42318','var(--badbg)']];
 const shelfOf=e=>SH.find(s=>e>=s[1]);
 function calc(){
   const mk={C:'mC',N:'mN',A:'mA'}[S.scen];
   const L=DATA.alvos.map(t=>{
     const m=t[mk], price=t.P*m*S.band, Ua=t.U*Math.pow(m,S.stage), ef=Ua/price, nota=t.P/.8/2;
-    return {...t,m,price,Ua,ef,saldo:Ua-price,nota};
+    return {...t,m,price,Ua,ef,saldo:Ua-price,nota,sh:shelfOf(ef)};
   });
-  /* prateleira por posição: ordena a eficiência dentro de cada posição (20% Barganha, 25% Bom negócio, 30% Justo, 25% Caro) */
-  const by={}; L.forEach(t=>(by[t.pos]=by[t.pos]||[]).push(t));
-  Object.values(by).forEach(g=>{g.sort((a,b)=>b.ef-a.ef); g.forEach((t,i)=>{const q=(i+.5)/g.length; t.sh=q<=.20?SH[0]:q<=.45?SH[1]:q<=.75?SH[2]:SH[3]; t.rk=i+1; t.rn=g.length})});
   return L;
 }
 const PLAYERS=DATA.exemplos.slice().sort((a,b)=>b.V-a.V);
