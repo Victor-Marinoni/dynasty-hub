@@ -45,6 +45,34 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);f
 .hu{font-size:15px;margin:20px 0 0;color:#cfe2ff}.hu a{color:#fff;cursor:pointer;text-decoration:underline}
 .hn{color:#ffd9a0;font-size:14px;margin-top:16px}
 </style>
+<style>
+.pc{cursor:pointer;transition:border-color .12s,box-shadow .12s}
+.pc:hover,.pc:focus-visible{border-color:var(--acc);box-shadow:0 2px 10px rgba(46,144,250,.18);outline:none}
+.pc .more{font-size:11.5px;color:var(--acc);margin-top:4px}
+#cardov{position:fixed;inset:0;background:rgba(8,14,28,.55);display:none;z-index:60;overflow:auto;padding:20px 10px}
+#cardov.on{display:block}
+.cx{max-width:780px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px 22px;position:relative}
+.cx .x{position:absolute;top:10px;right:12px;border:0;background:var(--flatbg);color:var(--ink);border-radius:99px;width:34px;height:34px;font-size:18px;cursor:pointer}
+.cx h2{font:700 26px var(--fd);margin:0 40px 2px 0}
+.cx .sub{color:var(--mute);font-size:13.5px;margin-bottom:14px}
+.cx h4{font:700 15px var(--fd);text-transform:uppercase;letter-spacing:.05em;margin:20px 0 8px;color:var(--mute)}
+.cx .kp{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px}
+.cx .kp div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:96px}
+.cx .kp b{display:block;font:700 22px var(--fd);font-variant-numeric:tabular-nums}
+.cx .kp span{font-size:12px;color:var(--mute)}
+.cx .stp{width:100%;border-collapse:collapse;font-size:14px}
+.cx .stp td{padding:6px 4px;border-bottom:1px solid var(--line)}
+.cx .stp td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.cx .stp tr.tot td{border-bottom:0;font-size:15px}
+.cx .stp small{display:block;color:var(--mute);font-weight:400;font-size:12px}
+.cx .pr{display:grid;grid-template-columns:minmax(120px,190px) minmax(70px,auto) 1fr 46px;gap:4px 10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.cx .pr .l{color:var(--mute)}.cx .pr .v{font-weight:700;font-variant-numeric:tabular-nums}
+.cx .trk{height:10px;background:var(--flatbg);border-radius:99px;overflow:hidden}.cx .trk i{display:block;height:100%;border-radius:99px}
+.cx .pn{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.cx .nt{font-size:12.5px;color:var(--mute);margin-top:8px}
+.cx .hs{display:flex;gap:8px;flex-wrap:wrap}.cx .hs div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:13px}
+@media (max-width:560px){.cx .pr{grid-template-columns:1fr auto 44px}.cx .pr .trk{grid-column:1/-1;order:5}.cx{padding:16px 14px}}
+</style>
 </head>
 <body>
 <div id="home"><div class="hin"><div class="hk">Dynasty 2027</div><h1 id="h1-home">Entrar</h1>
@@ -363,11 +391,11 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 <h3>Quem perdeu a temporada</h3>
 <ul>
 <li>Para jogadores com menos de 6 jogos em 2026, o modelo usa a última temporada completa e aplica um desconto, porque na história (2018 a 2025) quem volta de uma temporada perdida rende menos do que o modelo projetaria.</li>
-<li><b>Lesionado</b> (6 ou mais semanas no IR em 2026): desconto por posição. RB 19%, WR 24%, TE 21%, DL 15%, LB 18% e DB 13%. QB não leva desconto: os QBs que voltaram renderam em média o esperado, mas só 4 de 10 voltaram a jogar 8 ou mais jogos no ano seguinte.</li>
-<li><b>IR curto</b> (2 a 5 semanas): 20%, exceto QB.</li>
+<li><b>Lesionado</b> (semanas no IR ou jogos perdidos em 2026, o maior dos dois): desconto por faixa, igual para RB, WR e TE. 6 a 9: 16%. 10 ou mais: 24%. DL, LB e DB mantêm a taxa por posição (DL 15%, LB 18%, DB 13%) para 6 ou mais. QB não leva desconto: poucos QBs voltaram nos dados (19 depois de 10 ou mais jogos perdidos) e só 4 de 10 voltaram a jogar 8 ou mais jogos no ano seguinte.</li>
+<li><b>IR curto</b> (2 a 5 semanas): 10% para RB, WR e TE; 20% para DL, LB e DB; QB não leva desconto.</li>
 <li><b>Sem IR</b> (banco ou fora do time): 30%. Quem fica a temporada sem jogar e sem IR quase nunca volta a ser relevante: só 11% voltaram a jogar 8 ou mais jogos.</li>
 <li><b>2 ou mais temporadas sem jogar:</b> 30%, em qualquer posição, inclusive QB.</li>
-<li>As taxas por posição vêm de 285 casos de lesionados que voltaram, aproximadas da média geral (17%) nas posições com poucos casos. O tipo da lesão (joelho, ombro etc.) e a duração do IR não explicaram diferença além da margem de erro, então não entram. Os descontos medem o jogador que volta; a chance de ele nem voltar não está incluída.</li>
+<li>As faixas de RB, WR e TE vêm de um estudo de 30/12 com lesões de 2016 a 2025 (relatórios semanais da NFL e estatísticas por temporada): o ppg do ano seguinte de quem perdeu jogos, comparado com jogadores da mesma posição e idade que não perderam. Resultado: 2 a 5 jogos perdidos, −10%; 6 a 9, −16%; 10 ou mais, −24%. Lesões de tecido mole da perna (isquiotibial, panturrilha) ficaram bem abaixo da média (cerca de −8%), mas os grupos por tipo têm poucos casos, então não entram. As taxas de DL, LB e DB vêm do estudo anterior e não foram recalibradas. Os descontos medem o jogador que volta; a chance de ele voltar a jogar 8 ou mais jogos cai de 8 a 48 pontos percentuais conforme os jogos perdidos, e isso não entra no ppg.</li>
 </ul>
 <h3>Reserva atrás de um titular melhor</h3>
 <ul>
@@ -450,11 +478,11 @@ function renderRoster(){
     const ps=by[k].sort((a,b)=>(b.nota??-1)-(a.nota??-1));
     return `<div class="shelf" style="--sc:${SCOL[k]}"><h3>${k}<span class="n">${ps.length}</span></h3><div class="pgrid">${ps.map(p=>{
       const it=p.interesse?`<span class="chip ${p.interesse==='alto'?'hi':p.interesse==='médio'?'me':'lo'}">${p.interesse==='sem'?'sem interesse':p.interesse+' interesse'}</span>`:'';
-      return `<div class="pc"><div class="nm"><span>${esc(p.nome)}</span><span class="chip p">${p.pos}</span></div>
+      return `<div class="pc" tabindex="0" role="button" data-n="${esc(p.nome)}" aria-label="Abrir detalhe de ${esc(p.nome)}"><div class="nm"><span>${esc(p.nome)}</span><span class="chip p">${p.pos}</span></div>
       <div class="meta">${esc(p.nfl)} · ${p.idade!=null?f1(p.idade)+' anos':'idade n/d'}</div>
       <div class="bar"><i style="width:${Math.max(0,Math.min(100,p.nota||0))}%"></i></div>
       <div class="row"><span>Nota <b>${p.nota!=null?f1(p.nota):'n/d'}</b> ${it}</span><span>${p.sal!=null?'$'+f1(p.sal)+'M':''}${p.anos!=null?' · '+p.anos+(p.anos===1?' ano':' anos'):''}</span></div>
-      <div class="row"><span>Proj. 2027 <b>${p.proj27!=null?f1(p.proj27):'n/d'}</b> ppg</span><span>2026 <b>${p.ppg26!=null?f1(p.ppg26):'n/d'}</b> ppg</span></div></div>`}).join('')}</div></div>`}).join('');
+      <div class="row"><span>Proj. 2027 <b>${p.proj27!=null?f1(p.proj27):'n/d'}</b> ppg</span><span>2026 <b>${p.ppg26!=null?f1(p.ppg26):'n/d'}</b> ppg</span></div><div class="more">Ver detalhe ▸</div></div>`}).join('')}</div></div>`}).join('');
 }
 
 /* ---------- picks ---------- */
@@ -624,8 +652,42 @@ function renderFA(){
 }
 $('#fa-pos').onchange=e=>{FP=e.target.value;try{localStorage.setItem('colts27fa'+KS,FP)}catch(x){} renderFA()};
 function upd(){save();syncControls();renderAlvos();renderTrocas()}
+
+/* ---------- card expandido do jogador ---------- */
+const sg=x=>(x>0?'+':x<0?'−':'')+f2(Math.abs(x));
+const pcol=p=>p>=75?'var(--good)':p>=50?'var(--mid)':p>=25?'var(--flat)':'var(--bad)';
+const prow=(l,v,p)=>`<div class="pr"><span class="l">${esc(l)}</span><span class="v">${esc(v)}</span><span class="trk">${p==null?'':`<i style="width:${Math.max(3,p)}%;background:${pcol(p)}"></i>`}</span><span class="pn" style="color:${p==null?'var(--mute)':pcol(p)}">${p==null?'n/d':p}</span></div>`;
+function openCard(nome){
+  const p=roster[nome]; if(!p) return; const d=p.det;
+  let h=`<button class="x" aria-label="Fechar" id="cx-x">×</button><h2>${esc(p.nome)}</h2>
+  <div class="sub">${p.pos} · ${esc(p.nfl)} · ${p.idade!=null?f1(p.idade)+' anos':'idade n/d'} · prateleira <b>${esc(p.prat)}</b>${p.nota!=null?' · nota '+f1(p.nota):''}${p.sal!=null?' · $'+f1(p.sal)+'M':''}${p.anos!=null?' · '+p.anos+(p.anos===1?' ano':' anos')+' de contrato':''}</div>`;
+  if(!d){ h+=`<p class="nt">Sem estatísticas de 2026 nem projeção detalhada para este jogador.</p>`; }
+  else{
+    h+=`<h4>Projeção para 2027</h4>${d.p27==null?'<p class="nt">Sem projeção própria no modelo para este jogador; o Elenco usa o nível de reposição da posição ('+f1(p.proj27)+' ppg).</p>':''}<div class="kp">${d.p27!=null?`<div><b>${f1(d.p27)}</b><span>ppg em 2027</span></div>`:''}${d.p28!=null?`<div><b>${f1(d.p28)}</b><span>ppg em 2028</span></div>`:''}${d.p29!=null?`<div><b>${f1(d.p29)}</b><span>ppg em 2029</span></div>`:''}${d.pp27!=null?`<div><b style="color:${pcol(d.pp27)}">${d.pp27}º</b><span>percentil da projeção 2027 na posição</span></div>`:''}</div>`;
+    if(d.base_adj!=null){
+      const pend=d.d_idade, les=d.d_les;
+      h+=`<table class="stp"><tr><td>Ponto de partida<small>${f1(d.base_ppg)} ppg em ${d.base_g} jogos de ${d.base_src}${Math.abs(d.base_adj-d.base_ppg)>=0.05?'; ajustado para '+f1(d.base_adj)+' porque amostras menores puxam para a média da posição':''}</small></td><td>${f1(d.base_adj)}</td></tr>
+      <tr><td>Idade e curva da posição<small>${d.age27!=null?f1(d.age27)+' anos em 2027':''}</small></td><td>${sg(pend)}</td></tr>
+      <tr><td>Corte de lesão<small>${les!==0?esc(d.mot||'fator '+f2(d.mult)):'sem corte'}${les!==0?' (fator '+f2(d.mult)+')':''}</small></td><td>${les===0?'0,00':sg(les)}</td></tr>
+      <tr class="tot"><td><b>Projeção 2027</b></td><td>${f1(d.p27)} ppg</td></tr></table>`;
+    }
+    if(d.hist&&d.hist.length) h+=`<div class="nt">Histórico (ppg na pontuação da liga):</div><div class="hs">${d.hist.map(x=>`<div><b>${x[0]}</b> · ${f1(x[2])} ppg · ${x[1]} jogos · ${f1(x[3])} anos</div>`).join('')}</div>`;
+    h+=`<h4>Temporada 2026 em campo</h4>`;
+    if(d.rows&&d.rows.length){
+      h+=(d.ppg26!=null?prow('Pontos por jogo (liga)',f1(d.ppg26)+' ppg em '+d.g26+' jogos',d.pppg):'')+d.rows.map(r=>prow(r.l,r.v,r.p)).join('');
+      h+=`<div class="nt">Percentil = % dos jogadores da posição que ele supera; 50 é a mediana, 90 é top 10%. Comparação com ${esc(d.pool)} na semana 16 de 2026.${d.g<8?' <b>Atenção: menos de 8 jogos, amostra pequena.</b>':''}</div>`;
+    } else h+=`<p class="nt">Sem estatísticas de 2026 para este jogador no arquivo da semana 16.</p>`;
+  }
+  $('#cx').innerHTML=h; $('#cardov').classList.add('on'); $('#cx-x').focus();
+}
+function closeCard(){ $('#cardov').classList.remove('on') }
+$('#cardov').addEventListener('click',e=>{ if(e.target.id==='cardov'||e.target.id==='cx-x') closeCard() });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeCard() });
+$('#roster-body').addEventListener('click',e=>{ const c=e.target.closest('.pc'); if(c) openCard(c.dataset.n) });
+$('#roster-body').addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ const c=e.target.closest('.pc'); if(c){ e.preventDefault(); openCard(c.dataset.n) } } });
 renderRoster();renderPicks();syncControls();renderAlvos();renderTrocas();renderFA();if(TR.alvo){$('#tr-q').value=TR.alvo; $('#tr-panel').open=true}show(location.hash.slice(1));
 </script>
+<div id="cardov" role="dialog" aria-modal="true" aria-label="Detalhe do jogador"><div class="cx" id="cx"></div></div>
 <script>
 (function(){
 const $=id=>document.getElementById(id), H=$('home'), msg=$('hmsg');
