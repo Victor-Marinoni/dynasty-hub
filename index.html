@@ -385,7 +385,7 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 <h2 class="sec" id="cl-proj">Como a projeção de pontos é feita</h2>
 <h3>Base</h3>
 <ul>
-<li>A projeção de 2027 parte dos pontos por jogo de 2026, puxados para a média da posição quando o jogador atuou pouco, e aplica uma curva de idade própria de cada posição. 2028 e 2029 seguem a mesma curva. É a projeção que alimenta nota, preço, valor de uso e prateleiras.</li>
+<li>A projeção de 2027 parte dos pontos por jogo de 2026, puxados para a média da posição quando o jogador atuou pouco, e aplica uma curva de idade própria de cada posição. Em RB, WR e TE a partir dos 26 anos a queda é exponencial: cada ano de idade acima de 26 tira uma porcentagem fixa do ppg (RB 3% ao ano e 4% depois dos 30, WR 2,5%, TE 1,5%; taxas estimadas em dados de 2017 a 2025). QB e defensores seguem a curva anterior. 2028 e 2029 seguem a mesma regra. Antes disso, o ppg de 2026 é misturado com 2025 e 2024 (RB 60/23/17, WR 55/27/18, TE 58/25/17, QB 40/35/25) para jogadores com pelo menos 6 jogos em cada ano. É a projeção que alimenta nota, preço, valor de uso e prateleiras.</li>
 <li>Em WR e TE a projeção usa também os alvos por jogo de 2026, junto com os pontos por jogo e a idade. Na validação cruzada por temporada isso reduziu o erro de projeção em WR e TE e não ajudou em RB, que fica sem esse fator por enquanto.</li>
 </ul>
 <h3>Quem perdeu a temporada</h3>
