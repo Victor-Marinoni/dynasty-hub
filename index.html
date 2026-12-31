@@ -251,12 +251,48 @@ h2{font:700 26px var(--fd);text-transform:uppercase;letter-spacing:.03em;margin:
 .tr-chk{font-size:12.5px;display:flex;flex-direction:column;gap:2px;margin:8px 0 0}
 .tr-chk .ok{color:var(--good)}.tr-chk .bd{color:var(--bad)}.tr-chk .wn{color:var(--warn)}
 .tr-sel{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
-</style><details class="tr-panel" id="tr-panel"><summary>Simulador de troca<span>escolha um jogador e monte a oferta</span></summary><p class="tr-ctx" style="margin-top:0">Escolha qualquer jogador da análise, inclusive os da prateleira Caro, e veja quanto custaria.</p>
+.tx-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:760px){.tx-grid{grid-template-columns:1fr}}
+.tx-col{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.tx-col h4{margin:0 0 8px;font:700 14px var(--fd);text-transform:uppercase;letter-spacing:.04em;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tx-col h4 span{font:500 12px var(--fb);color:var(--mute);text-transform:none;letter-spacing:0}
+.tx-col select{font:600 13px var(--fb);padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);max-width:100%}
+.tx-in{position:relative}
+.tx-in input{width:100%;box-sizing:border-box;font:500 14px var(--fb);padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tx-dd{position:absolute;left:0;right:0;top:100%;z-index:20;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 24px -10px rgba(0,0,0,.35);max-height:300px;overflow:auto;display:none}
+.tx-dd.on{display:block}
+.tx-dd button{display:flex;width:100%;justify-content:space-between;align-items:center;gap:8px;text-align:left;border:0;background:none;padding:7px 10px;font:500 13px var(--fb);color:var(--ink);cursor:pointer;border-bottom:1px solid var(--line)}
+.tx-dd button:hover{background:var(--flatbg)}
+.tx-dd small{color:var(--mute);font-weight:400}
+.tx-list{display:flex;flex-direction:column;gap:6px;margin:10px 0 6px}
+.tx-row{display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:7px 10px;background:var(--card)}
+.tx-row.top{border-color:var(--top);box-shadow:inset 3px 0 0 var(--top)}
+.tx-row .nm{color:var(--ink);font:600 14px var(--fb);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.tx-row .mt{font-size:12px;color:var(--mute)}
+.tx-row .vv{display:flex;align-items:center;gap:8px;font:700 15px var(--fd)}
+.tx-row .x{border:0;background:var(--flatbg);color:var(--mute);border-radius:50%;width:22px;height:22px;cursor:pointer;font:700 13px var(--fb);line-height:1}
+.tx-row .x:hover{background:var(--badbg);color:var(--bad)}
+.tx-sum{font:700 14px var(--fb);text-align:right}
+.tx-empty{font-size:12.5px;color:var(--mute);padding:6px 2px}
+.tx-best{font-size:12px;color:var(--mute);margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tx-best button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:2px 9px;font:600 12px var(--fb);cursor:pointer;color:var(--ink)}
+.tx-best button:hover{background:var(--flatbg)}
+.tx-lu{font-size:12.5px;margin:8px 0 0;display:flex;flex-direction:column;gap:2px}
+
+</style><details class="tr-panel" id="tr-panel"><summary>Simulador de troca<span>monte os dois lados da troca, como no KTC</span></summary>
+<p class="tr-ctx" style="margin-top:0">À esquerda ficam os jogadores e picks que você oferece; à direita, escolha o time do outro GM e o que você quer dele. Qualquer jogador vale, de qualquer prateleira, inclusive Caro.</p>
 <p class="tr-ctx" id="tr-ctx"></p>
-<div class="tr-top"><label>Jogador alvo<input id="tr-q" list="tr-dl" placeholder="Digite o nome do jogador" autocomplete="off"></label>
-<div class="sact"><button id="tr-sug">Usar pacote sugerido</button><button id="tr-clr">Limpar oferta</button></div></div>
-<datalist id="tr-dl"></datalist>
-<div id="tr-body"><div class="res n"><b>Escolha um alvo</b><span class="l2">Digite o nome de qualquer jogador da análise, inclusive os da prateleira Caro, e monte a oferta com suas picks e jogadores.</span></div></div>
+<div class="tx-grid">
+ <div class="tx-col"><h4>Você dá <span id="tx-me"></span></h4>
+  <div class="tx-in"><input id="tx-qL" type="text" placeholder="Digite um jogador ou pick seu" autocomplete="off"><div class="tx-dd" id="tx-ddL"></div></div>
+  <div class="tx-list" id="tx-listL"></div><div class="tx-sum" id="tx-sumL"></div></div>
+ <div class="tx-col"><h4>Você recebe de <select id="tx-team"></select></h4>
+  <div class="tx-in"><input id="tx-qR" type="text" placeholder="Escolha um time e digite um jogador ou pick" autocomplete="off"><div class="tx-dd" id="tx-ddR"></div></div>
+  <div class="tx-best" id="tx-best"></div>
+  <div class="tx-list" id="tx-listR"></div><div class="tx-sum" id="tx-sumR"></div></div>
+</div>
+<div class="sact" style="margin:10px 0"><button id="tx-fill">Completar com minhas picks</button><button id="tr-clr">Limpar troca</button></div>
+<div id="tr-body"></div>
 </details>
 <style>
 table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -378,21 +414,22 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 <h2 class="sec" id="cl-sim">Como ler o simulador de troca</h2>
 <h3>Como usar</h3>
 <ul>
-<li>A aba Trade Hub tem três blocos, nesta ordem: as prateleiras de alvos, o simulador de troca e o valor das suas picks. Cada prateleira, o simulador e as picks abrem e fecham com um clique no título. No simulador, digite qualquer jogador da análise, inclusive os da prateleira Caro, ou use o botão <b>Simular esta troca</b> de um card, que abre o simulador já com o jogador escolhido.</li>
-<li>Marque as suas picks e os seus jogadores. O preço do alvo segue o estágio e o fator de idade escolhidos nos ajustes do topo da aba.</li>
-<li>O botão <b>Usar pacote sugerido</b> monta só com picks o pacote mais próximo do preço, sem passar.</li>
+<li>A aba Trade Hub tem três blocos, nesta ordem: as prateleiras de alvos, o simulador de troca e o valor das suas picks. Cada um abre e fecha com um clique no título.</li>
+<li>O simulador tem duas caixas, como no KTC. À <b>esquerda</b> ficam os jogadores e as picks que você oferece. À <b>direita</b>, escolha o time do outro GM e digite os jogadores e as picks dele que você quer. Cada caixa aceita vários itens, de qualquer prateleira, inclusive Caro. Digite parte do nome (ou da pick, como 1.03 ou 2028) e escolha na lista que aparece.</li>
+<li>O botão <b>Simular esta troca</b>, em cada card de alvo, já abre o simulador com o time e o jogador preenchidos. O botão <b>Completar com minhas picks</b> acrescenta, do seu lado, as picks que mais se aproximam de cobrir a diferença. O preço dos jogadores segue o estágio e o fator de idade escolhidos nos ajustes do topo da aba.</li>
+<li><b>Tags:</b> cada jogador do outro time traz a tag da prateleira em que está (Prioridade máxima, Barganha, Bom negócio, Justo ou Caro). A Prioridade máxima vem com ★ e borda roxa, e o resultado avisa quando você pediu um jogador assim. Abaixo da caixa da direita aparecem também os destaques do time (Prioridade máxima e Barganha) para adicionar com um clique.</li>
 </ul>
 <h3>Resultado</h3>
 <ul>
 <li><b>Mais de 35% abaixo:</b> o GM tende a recusar. <b>De 35% a 10% abaixo:</b> bom para você, mas o GM pode pedir mais. <b>Até 10% para cima ou para baixo:</b> valor justo. <b>De 10% a 35% acima:</b> você paga caro. <b>Mais de 35% acima:</b> overpay, o jogador não se paga.</li>
-<li>Separado disso, o site mostra o valor de uso do jogador para os Colts e o saldo da oferta. Se a oferta passa do valor de uso, o jogador não se paga para o seu time, mesmo que o GM aceite.</li>
+<li>Separado disso, o site mostra o <b>efeito nos seus titulares</b>: a soma de pontos por jogo projetados em 2027 da melhor escalação (1 QB, 3 RB, 3 WR, 1 TE, 3 DL, 3 LB e 3 DB) antes e depois da troca, com a diferença por posição. Vaga vazia conta como nível de reposição. Uma troca pode estar equilibrada em preço e ainda assim piorar ou melhorar bastante o seu time titular.</li>
 </ul>
 <h3>Seus ativos</h3>
 <ul>
 <li>O valor dos seus jogadores é o V deles com o corte de 20%, igual ao preço dos alvos. Jogadores da franquia IND entram sem o bônus de franquia, porque para o outro GM eles valem só pela conferência.</li>
 <li>Jogadores com contrato que vence em 2026 não aparecem: já são free agents. Quem não tem projeção aparece com valor 0.</li>
-<li>Os avisos de elenco mostram o elenco ativo de 2027 antes e depois da troca (faixa de 28 a 34) e os limites por posição (QB 2, RB 6, WR 6, TE 3, DL 6, LB 8, DB 8). O alvo sempre conta como ativo, mesmo que esteja em IR ou taxi hoje. Há também o lembrete da regra dos 6 titulares da franquia quando a oferta inclui jogador de IND.</li>
-<li>Não há limite de picks. Uma pick conta como de baixo valor quando vale menos de 30% do preço do alvo. Se a oferta tem 3 ou mais picks assim, o simulador avisa "Muitas picks de baixo valor, o outro GM não irá aceitar".</li>
+<li>As picks dos outros times valem pela mesma curva das suas (2027 pelo slot real, 2028 pela faixa conforme a posição do time de origem, 2029 sempre Mid). Os avisos de elenco mostram o elenco ativo de 2027 antes e depois da troca (faixa de 28 a 34) e os limites por posição (QB 2, RB 6, WR 6, TE 3, DL 6, LB 8, DB 8). Os jogadores recebidos sempre contam como ativos, mesmo que estejam em IR ou taxi hoje. Há também o lembrete da regra dos 6 titulares da franquia quando a oferta inclui jogador de IND.</li>
+<li>Não há limite de picks. Uma pick conta como de baixo valor quando vale menos de 30% do preço do jogador mais caro que você recebe. Se a oferta tem 3 ou mais picks assim, o simulador avisa "Muitas picks de baixo valor, o outro GM não irá aceitar".</li>
 </ul>
 
 <h2 class="sec" id="cl-fa">Como ler a free agency</h2>
@@ -622,59 +659,105 @@ $('#f-caro').onchange=e=>{S.caro=e.target.checked;upd()};
 
 /* ---------- aba simulador de troca ---------- */
 const LIM={QB:2,RB:6,WR:6,TE:3,DL:6,LB:8,DB:8}, AT=DATA.ativos;
-let TR={alvo:'',sel:[]}; try{const q=JSON.parse(localStorage.getItem('colts27tr'+KS)||'null'); if(q) TR=q}catch(e){}
-const saveTR=()=>{try{localStorage.setItem('colts27tr'+KS,JSON.stringify(TR))}catch(e){}};
 const STG=['Contender','Mid','Rebuild'], SCN={C:'Conservador',N:'Normal',A:'Agressivo'};
 const fN=x=>Number.isInteger(x)?String(x):f1(x);
 function posCnt(list){const c=Object.fromEntries(Object.keys(LIM).map(k=>[k,0])); list.forEach(a=>{const ps=a.pos.split('/'); ps.forEach(p=>{if(c[p]!==undefined) c[p]+=1/ps.length})}); return c}
-function trTotal(){let s=0,np=0,nj=0; TR.sel.forEach(a=>{if(a.startsWith('p:')){s+=PK[a.slice(2)]||0;np++}else{const e=AT.find(x=>x.nome===a.slice(2)); if(e){s+=e.V;nj++}}}); return {s,np,nj}}
+/* ---------- simulador de troca (dois lados, estilo KTC) ---------- */
+const PKO=DATA.picks_outros||{}, REPLV=DATA.repl||{}, SL3={QB:1,RB:3,WR:3,TE:1,DL:3,LB:3,DB:3};
+let TX={team:'',give:[],get:[]}; try{const q=JSON.parse(localStorage.getItem('colts27tx'+KS)||'null'); if(q&&q.give&&q.get) TX=q}catch(e){}
+const saveTX=()=>{try{localStorage.setItem('colts27tx'+KS,JSON.stringify(TX))}catch(e){}};
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const shTag=sh=>`<span class="tag" style="--sc:${sh[2]};--sbg:${sh[3]}">${sh[0]==='Prioridade máxima'?'★ ':''}${sh[0]}</span>`;
+function txTeams(){return [...new Set(DATA.alvos.map(t=>t.dono).concat(Object.keys(PKO)))].sort()}
+function myAssets(){
+  const pl=AT.map(a=>({key:'j:'+a.nome,tipo:'j',nome:a.nome,pos:a.pos,nfl:a.nfl,v:a.V==null?0:a.V,st:a.st,ind:a.ind,sem:a.V==null}));
+  const pk=PKL.map(p=>({key:'p:'+p.k,tipo:'p',nome:p.k,v:p.v,sub:p.origem+' · '+p.faixa}));
+  return pl.concat(pk);
+}
+function theirAssets(){
+  if(!TX.team) return [];
+  const all=calc().filter(t=>t.dono===TX.team).map(t=>({key:'a:'+t.nome,tipo:'j',nome:t.nome,pos:t.pos,nfl:t.nfl,v:t.price,st:t.st,sh:t.sh,ef:t.ef,ganho:t.ganho,p27:t.p27,idade:t.idade,anos:t.anos}));
+  const pk=(PKO[TX.team]||[]).map(p=>({key:'q:'+p.k,tipo:'p',nome:p.k,v:p.v,sub:p.origem+' · '+p.faixa}));
+  return all.concat(pk);
+}
+function rowHTML(a,side){
+  const tag=a.sh?shTag(a.sh):'';
+  const chip=a.st&&a.st!=='ativo'?` <span class="chip p">${a.st==='IR'?'IR':'taxi'}</span>`:'';
+  const ind=a.ind?` <span class="chip me">${esc(TF)}</span>`:'';
+  const meta=a.tipo==='p'?esc(a.sub||''):`${a.pos} · ${esc(a.nfl||'')}${a.idade?' · '+f1(a.idade)+' anos':''}${a.anos?' · '+a.anos+(a.anos===1?' ano':' anos')+' de contrato':''}${a.ganho!=null?' · ganho +'+f1(a.ganho)+' ppg':''}${a.ef!=null?' · coef. ×'+f2(a.ef):''}${a.sem?' · sem preço no modelo':''}`;
+  return `<div class="tx-row${a.sh&&a.sh[0]==='Prioridade máxima'?' top':''}"><div><div class="nm">${esc(a.nome)}${tag}${chip}${ind}</div><div class="mt">${meta}</div></div><div class="vv">${f1(a.v)}<button class="x" data-rm="${side}" data-k="${esc(a.key)}" title="Remover">×</button></div></div>`;
+}
+function ddHTML(list,q,side){
+  const n=norm(q.trim()), sel=new Set(side==='L'?TX.give:TX.get);
+  let L=list.filter(a=>!sel.has(a.key)&&(!n||norm(a.nome+' '+(a.pos||'')+' '+(a.nfl||'')).includes(n)));
+  L.sort((x,y)=>(y.v||0)-(x.v||0)); L=L.slice(0,10);
+  if(!L.length) return '<div class="tx-empty" style="padding:8px 10px">Nenhum item encontrado.</div>';
+  return L.map(a=>`<button data-add="${side}" data-k="${esc(a.key)}"><span>${esc(a.nome)} <small>${a.tipo==='p'?'pick · '+esc(a.sub||''):a.pos+' · '+esc(a.nfl||'')}</small> ${a.sh?shTag(a.sh):''}</span><b>${f1(a.v)}</b></button>`).join('');
+}
+function lineup(names,extra){
+  /* melhor escalação (1 QB, 3 RB, 3 WR, 1 TE, 3 DL, 3 LB, 3 DB): elenco de hoje sem quem sai, mais quem entra; vaga vazia = reposição */
+  const pool=DATA.roster.filter(p=>p.prat!=='Taxi squad'&&p.proj27!=null&&!names.has(p.nome)).map(p=>({pos:String(p.pos).split('/')[0],p:p.proj27})).concat(extra);
+  const by={}; let tot=0; for(const [pos,n] of Object.entries(SL3)){const v=pool.filter(x=>x.pos===pos).map(x=>x.p).sort((a,b)=>b-a).slice(0,n); while(v.length<n) v.push(REPLV[pos]||0); by[pos]=v.reduce((a,b)=>a+b,0); tot+=by[pos]}
+  return {by,tot};
+}
 function renderTrocas(){
-  const all=calc(); const t=all.find(x=>x.nome===TR.alvo);
-  $('#tr-dl').innerHTML=all.slice().sort((a,b)=>a.nome.localeCompare(b.nome)).map(x=>`<option value="${esc(x.nome)}">${x.pos} · ${esc(x.nfl)}</option>`).join('');
+  const mine=Object.fromEntries(myAssets().map(a=>[a.key,a])), theirs=theirAssets(), th=Object.fromEntries(theirs.map(a=>[a.key,a]));
+  TX.give=TX.give.filter(k=>mine[k]); TX.get=TX.get.filter(k=>th[k]);
   const stN={0:'Contender',1:'Mid',2:'Rebuild'}[S.stage]||S.stage;
   $('#tr-ctx').innerHTML=`Preço calculado para a etapa <b>${stN}</b> e cenário <b>${SCN[S.scen]||S.scen}</b>. Para mudar, use os ajustes no topo da aba.`;
+  $('#tx-me').textContent='('+TN+')';
+  const sel=$('#tx-team'); if(!sel.options.length||sel.dataset.n!==String(txTeams().length)){sel.innerHTML='<option value="">escolha um time</option>'+txTeams().map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join(''); sel.dataset.n=String(txTeams().length)}
+  sel.value=TX.team; $('#tx-qR').disabled=!TX.team;
+  const G=TX.give.map(k=>mine[k]), R=TX.get.map(k=>th[k]);
+  const sg=G.reduce((s,a)=>s+a.v,0), sr=R.reduce((s,a)=>s+a.v,0);
+  $('#tx-listL').innerHTML=G.length?G.map(a=>rowHTML(a,'L')).join(''):'<div class="tx-empty">Nada adicionado. Digite acima para escolher jogadores e picks do seu time.</div>';
+  $('#tx-listR').innerHTML=R.length?R.map(a=>rowHTML(a,'R')).join(''):`<div class="tx-empty">${TX.team?'Nada adicionado. Digite acima ou use os destaques deste time.':'Escolha o time do outro GM.'}</div>`;
+  $('#tx-sumL').textContent=G.length?'Total que você dá: '+f1(sg):''; $('#tx-sumR').textContent=R.length?'Total que você recebe: '+f1(sr):'';
+  const best=theirs.filter(a=>a.tipo==='j'&&a.sh&&(a.sh[0]==='Prioridade máxima'||a.sh[0]==='Barganha')&&!TX.get.includes(a.key)).sort((x,y)=>y.ef-x.ef).slice(0,6);
+  $('#tx-best').innerHTML=best.length?'<span>Destaques deste time:</span>'+best.map(a=>`<button data-add="R" data-k="${esc(a.key)}">${a.sh[0]==='Prioridade máxima'?'★ ':''}${esc(a.nome)} ×${f2(a.ef)}</button>`).join(''):(TX.team?'<span>Este time não tem alvos em Prioridade máxima nem em Barganha.</span>':'');
   const body=$('#tr-body');
-  if(!t){ body.innerHTML='<div class="res n"><b>Escolha um alvo</b><span class="l2">Digite o nome de qualquer jogador da análise, inclusive os da prateleira Caro, e monte a oferta com suas picks e jogadores.</span></div>'; return }
-  TR.sel=TR.sel.filter(a=>a.startsWith('p:')?PK[a.slice(2)]!==undefined:AT.some(x=>x.nome===a.slice(2)));
-  const sel=new Set(TR.sel), {s,np,nj}=trTotal();
+  if(!G.length&&!R.length){ body.innerHTML='<div class="res n"><b>Monte a troca</b><span class="l2">Adicione o que você oferece à esquerda e o que quer receber à direita. Jogadores de Prioridade máxima aparecem com a tag ★ roxa.</span></div>'; return }
   let res;
-  if(!sel.size) res=`<div class="res n"><b>Monte a oferta</b><span class="l2">Preço de ${esc(t.nome)}: ${f1(t.price)} pontos de V. Marque picks e jogadores abaixo.</span></div>`;
+  const nTop=R.filter(a=>a.sh&&a.sh[0]==='Prioridade máxima'), nBar=R.filter(a=>a.sh&&a.sh[0]==='Barganha');
+  const topMsg=nTop.length?`<span class="l2"><b style="font:700 13px var(--fb);text-transform:none;letter-spacing:0">★ ${nTop.map(a=>esc(a.nome)).join(', ')}: Prioridade máxima. Vale insistir nesta troca.</b></span>`:'';
+  if(!R.length) res=`<div class="res n"><b>Falta o que você recebe</b><span class="l2">Você está dando ${f1(sg)} pontos de V. Escolha o que quer receber do outro time.</span></div>`;
+  else if(!G.length) res=`<div class="res n"><b>Falta a sua oferta</b><span class="l2">O que você quer custa ${f1(sr)} pontos de V. Adicione jogadores ou picks seus, ou use "Completar com minhas picks".</span>${topMsg}</div>`;
   else{
-    const pv=[...sel].filter(a=>a.startsWith('p:')).map(a=>PK[a.slice(2)]), low=pv.filter(x=>x<LOWF*t.price);
-    const lowMsg=(low.length>=3)?`<span class="l2"><span style="display:block;margin-top:4px;font:700 14px var(--fb);color:#b42318;text-transform:none;letter-spacing:0">Muitas picks de baixo valor, o outro GM não irá aceitar.</span> ${low.length} de ${pv.length} picks valem menos de 30% do preço do alvo (${f1(LOWF*t.price)} pontos).</span>`:'';
-    const d=(s-t.price)/t.price, f=FB.find(x=>d<x[0]), pct=(d>=0?'+':'')+Math.round(d*100)+'%', gap=t.price-s;
-    res=`<div class="res ${f[1]}"><b>${f[2]} · ${pct}</b><span class="l2">${f[3]}</span>
-    <span class="l2">Oferta ${f1(s)} contra preço ${f1(t.price)}. ${gap>=0?'Faltam':'Sobram'} ${f1(Math.abs(gap))} pontos.</span>
-    <span class="l2">Valor de uso para os ${TN}: ${f1(t.Ua)}. Saldo da oferta: ${t.Ua-s>=0?'+':''}${f1(t.Ua-s)}.${s>t.Ua?` Mesmo que o GM aceite, o jogador não se paga para os ${TN}.`:''}</span>
-    ${lowMsg}</div>`;
+    const pv=G.filter(a=>a.tipo==='p').map(a=>a.v), top=Math.max(...R.map(a=>a.v)), low=pv.filter(x=>x<LOWF*top);
+    const lowMsg=(low.length>=3)?`<span class="l2"><span style="display:block;margin-top:4px;font:700 14px var(--fb);color:#b42318;text-transform:none;letter-spacing:0">Muitas picks de baixo valor, o outro GM não irá aceitar.</span></span>`:'';
+    const d=(sg-sr)/sr, f=FB.find(x=>d<x[0]), pct=(d>=0?'+':'')+Math.round(d*100)+'%', gap=sr-sg;
+    res=`<div class="res ${f[1]}"><b>${f[2]} · ${pct}</b><span class="l2">${f[3]}</span><span class="l2">Você dá ${f1(sg)} e recebe ${f1(sr)}. ${gap>=0?'Faltam':'Sobram'} ${f1(Math.abs(gap))} pontos.</span>${topMsg}${lowMsg}</div>`;
   }
+  /* efeito no seu time titular */
+  const outN=new Set(G.filter(a=>a.tipo==='j').map(a=>a.nome)), inc=R.filter(a=>a.tipo==='j'&&a.p27!=null).map(a=>({pos:String(a.pos).split('/')[0],p:a.p27}));
+  const l0=lineup(new Set(),[]), l1=lineup(outN,inc), dl=l1.tot-l0.tot;
+  const rows=Object.keys(SL3).filter(p=>Math.abs(l1.by[p]-l0.by[p])>0.05).map(p=>`<span>${p}: ${f1(l0.by[p])} → ${f1(l1.by[p])} (${l1.by[p]-l0.by[p]>=0?'+':'−'}${f1(Math.abs(l1.by[p]-l0.by[p]))})</span>`).join('');
+  const lu=`<div class="tx-lu"><b>Efeito nos seus titulares (soma de ppg projetado 2027):</b><span>Total ${f1(l0.tot)} → ${f1(l1.tot)} (${dl>=0?'+':'−'}${f1(Math.abs(dl))} ppg)</span>${rows}</div>`;
   /* checagem de elenco */
-  const out=AT.filter(a=>sel.has('j:'+a.nome)), act=AT.filter(a=>a.st==='ativo');
-  const inc=[{pos:t.pos}]; /* alvo sempre entra como ativo (IR volta saudável, taxi é ativado) */
-  const after=act.filter(a=>!sel.has('j:'+a.nome)).concat(inc);
-  const cNow=posCnt(act), cAft=posCnt(after), nNow=act.length, nAft=after.length;
-  const L=[]; L.push(`<span class="${nAft>34?'bd':nAft<28?'wn':'ok'}">Elenco ativo de 2027 (só contratos que seguem): ${nNow} → ${nAft} (faixa 28 a 34)${nAft<28?'. Abaixo do mínimo, vai precisar completar com free agents e draft.':nAft>34?'. Acima do máximo.':'.'}</span>`);
-  Object.keys(LIM).forEach(p=>{ if(cAft[p]>LIM[p]) L.push(`<span class="bd">${p}: ${fN(cAft[p])} depois da troca, acima do limite de ${LIM[p]}. Inclua um ${p} na oferta ou dispense alguém.</span>`); else if(cAft[p]!==cNow[p]) L.push(`<span class="ok">${p}: ${fN(cNow[p])} → ${fN(cAft[p])} (limite ${LIM[p]})</span>`)});
-  if(out.some(a=>a.ind)) L.push(`<span class="wn">A oferta inclui jogador de ${TF}: confira a regra de 6 titulares da franquia por rodada.</span>`);
-  const card=`<div class="tr-card"><div class="nm">${esc(t.nome)}<span class="tag">×${f2(t.ef)}</span>${t.st&&t.st!=='ativo'?` <span class="chip p">${t.st==='IR'?'IR':'taxi'}</span>`:''}</div>
-    <div class="who">${t.pos} · ${esc(t.nfl)} · de ${esc(t.dono)} · ${f1(t.idade)} anos · ${t.anos} ${t.anos===1?'ano':'anos'} de contrato · prateleira ${t.sh[0]}</div>
-    <div class="nums"><div><b>${f0(t.nota)}</b><span>Nota</span></div><div><b>+${f1(t.ganho)}</b><span>Ganho ppg</span></div><div><b>${f1(t.price)}</b><span>Preço V</span></div><div><b>${t.saldo>=0?'+':''}${f1(t.saldo)}</b><span>Saldo</span></div></div></div>`;
-  const ck=(id,txt,v,tag,off)=>`<label class="ck${off?' off':''}"><input type="checkbox" data-t="${esc(id)}" ${sel.has(id)?'checked':''} ${off?'disabled':''}>${esc(txt)} <small>${v==null?off:f1(v)}</small>${tag?` <span class="tg">${tag}</span>`:''}</label>`;
-  const pl=(a)=>ck('j:'+a.nome,a.nome+' ('+a.pos+')',a.V,(a.st!=='ativo'?(a.st==='IR'?'IR':'taxi'):'')+(a.ind?(a.st!=='ativo'?' · ':'')+TF:'')+(a.mot?' · '+a.mot:''),'');
-  const grp=(tt,l)=>l.length?`<div class="tr-grp">${tt}</div><div class="ckg">${l.map(pl).join('')}</div>`:'';
-  const byV=(a,b)=>(b.V??-1)-(a.V??-1);
-  const g1=AT.filter(a=>!a.ind&&a.st==='ativo').sort(byV), g2=AT.filter(a=>!a.ind&&a.st!=='ativo').sort(byV), g3=AT.filter(a=>a.ind).sort(byV);
-  body.innerHTML=card+`<div class="tr-res" id="tr-res">${res}</div>
-    <div class="tr-chk">${L.join('')}</div>
-    <div class="tr-grp">Suas picks</div><div class="ckg">${PKL.map(p=>ck('p:'+p.k,p.k,p.v)).join('')}</div>
-    ${grp('Jogadores ativos (fora da franquia '+TF+')',g1)}${grp('IR e taxi',g2)}${grp('Jogadores da franquia '+TF+'',g3)}`;
+  const act=AT.filter(a=>a.st==='ativo'), inP=R.filter(a=>a.tipo==='j');
+  const after=act.filter(a=>!outN.has(a.nome)).concat(inP.map(a=>({pos:a.pos})));
+  const cNow=posCnt(act), cAft=posCnt(after), nNow=act.length, nAft=after.length, L=[];
+  L.push(`<span class="${nAft>34?'bd':nAft<28?'wn':'ok'}">Elenco ativo de 2027 (só contratos que seguem): ${nNow} → ${nAft} (faixa 28 a 34)${nAft<28?'. Abaixo do mínimo, vai precisar completar com free agency.':nAft>34?'. Acima do máximo, será preciso dispensar alguém.':'.'}</span>`);
+  Object.keys(LIM).forEach(p=>{ if(cAft[p]>LIM[p]) L.push(`<span class="bd">${p}: ${fN(cAft[p])} depois da troca, acima do limite de ${LIM[p]}. Inclua um ${p} na oferta ou dispense alguém.</span>`); else if(cAft[p]!==cNow[p]) L.push(`<span class="ok">${p}: ${fN(cNow[p])} → ${fN(cAft[p])} (limite ${LIM[p]}).</span>`)});
+  if(G.some(a=>a.ind)) L.push(`<span class="wn">A oferta inclui jogador de ${TF}: confira a regra de 6 titulares da franquia por rodada.</span>`);
+  if(inP.some(a=>a.st&&a.st!=='ativo')) L.push(`<span class="wn">Algum jogador recebido está no IR ou taxi do outro time; aqui ele entra como ativo.</span>`);
+  body.innerHTML=`<div class="tr-res" id="tr-res">${res}</div>${lu}<div class="tr-chk">${L.join('')}</div>`;
 }
-$('#tr-q').addEventListener('input',e=>{const v=e.target.value.trim(), t=DATA.alvos.find(x=>x.nome.toLowerCase()===v.toLowerCase()); if(t&&t.nome!==TR.alvo){TR.alvo=t.nome;TR.sel=[];saveTR();renderTrocas()}});
-$('#tr-panel').addEventListener('change',e=>{const i=e.target.closest('input[data-t]'); if(!i) return; const k=i.dataset.t; TR.sel=TR.sel.filter(x=>x!==k); if(i.checked) TR.sel.push(k); saveTR(); renderTrocas()});
-$('#tr-clr').onclick=()=>{TR.sel=[];saveTR();renderTrocas()};
-$('#tr-sug').onclick=()=>{const t=calc().find(x=>x.nome===TR.alvo); if(!t) return; TR.sel=build(t.price).combo.map(k=>'p:'+k); saveTR(); renderTrocas()};
+function ddOpen(side){const q=$('#tx-q'+side), dd=$('#tx-dd'+side); dd.innerHTML=ddHTML(side==='L'?myAssets():theirAssets(),q.value,side); dd.classList.add('on')}
+['L','R'].forEach(s=>{const q=$('#tx-q'+s); q.addEventListener('focus',()=>ddOpen(s)); q.addEventListener('input',()=>ddOpen(s))});
+$('#tx-team').addEventListener('change',e=>{TX.team=e.target.value;TX.get=[];saveTX();renderTrocas()});
+$('#tr-panel').addEventListener('click',e=>{
+  const ad=e.target.closest('[data-add]'); if(ad){const side=ad.dataset.add, k=ad.dataset.k; const arr=side==='L'?TX.give:TX.get; if(!arr.includes(k)) arr.push(k); saveTX(); $('#tx-q'+side).value=''; document.querySelectorAll('.tx-dd').forEach(d=>d.classList.remove('on')); renderTrocas(); return}
+  const rm=e.target.closest('[data-rm]'); if(rm){const arr=rm.dataset.rm==='L'?TX.give:TX.get, k=rm.dataset.k; const i=arr.indexOf(k); if(i>=0) arr.splice(i,1); saveTX(); renderTrocas(); return}
+});
+document.addEventListener('click',e=>{if(!e.target.closest('.tx-in')) document.querySelectorAll('.tx-dd').forEach(d=>d.classList.remove('on'))});
+$('#tr-clr').onclick=()=>{TX.give=[];TX.get=[];saveTX();renderTrocas()};
+$('#tx-fill').onclick=()=>{
+  const th=Object.fromEntries(theirAssets().map(a=>[a.key,a])), mine=Object.fromEntries(myAssets().map(a=>[a.key,a]));
+  const sr=TX.get.reduce((s,k)=>s+(th[k]?th[k].v:0),0), sg=TX.give.reduce((s,k)=>s+(mine[k]?mine[k].v:0),0), gap=sr-sg; if(gap<=0||!TX.get.length) return;
+  build(gap).combo.forEach(k=>{if(!TX.give.includes('p:'+k)) TX.give.push('p:'+k)}); saveTX(); renderTrocas()};
 document.addEventListener('click',e=>{const t=e.target.closest('[data-sc]'); if(t){const el=document.getElementById(t.dataset.sc); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}); return}
-  const b=e.target.closest('.simb'); if(!b) return; TR.alvo=b.dataset.sim; TR.sel=[]; saveTR(); $('#tr-q').value=TR.alvo; $('#tr-panel').open=true; renderTrocas(); $('#tr-panel').scrollIntoView({behavior:'smooth',block:'start'})});
+  const b=e.target.closest('.simb'); if(!b) return; const t0=calc().find(x=>x.nome===b.dataset.sim); if(!t0) return; TX.team=t0.dono; TX.get=['a:'+t0.nome]; TX.give=[]; saveTX(); $('#tr-panel').open=true; renderTrocas(); $('#tr-panel').scrollIntoView({behavior:'smooth',block:'start'})});
 
 /* ---------- free agency ---------- */
 const FA=DATA.fa||{lista:[],cap:0,comprometido:0}, FAS=[['Prioridade','#12805c','var(--goodbg)','Ir atrás primeiro. Nota de 61,9 ou mais e projeção acima do nível de reposição.'],['Interessante','#1d5fc4','var(--midbg)','Bons, sem ser incríveis. Nota de 54,0 a 61,9.'],['Profundidade','#5b6881','var(--flatbg)','Reforço de elenco, sem prioridade. Nota de 45 a 54.'],['Apostas','#b86e00','var(--warnbg)','Longe de jogar há 1 a 2 anos, mas com teto alto. Lance mínimo de $1M por 1 ano.']];
@@ -771,7 +854,7 @@ function renderSetor(){
   ${bom.length?`<p><b style="color:#12805c">Onde o dinheiro rende:</b> ${li(bom)}.</p>`:''}
   <p style="color:var(--mute);font-size:12.5px">${TIT?'Titulares: QB 1, RB 3, WR 3, TE 1, DL 3, LB 3, DB 3 (já contando o flex), os melhores pela projeção de 2027, sem taxi. Gasto = salário só desses titulares; ppg = média por titular; vaga sem jogador conta como reposição.':'Elenco inteiro: todos os contratos de 2027 do setor, titulares e banco. Gasto = soma dos salários; ppg = média projetada de todos os jogadores do setor com projeção.'} Só entram jogadores com contrato em 2027. O veredito compara a posição em gasto com a posição em produção entre os 16 times: Bom retorno = produz na mesma faixa (ou melhor) do que gasta e está na metade de cima; Atenção = produz 3 a 5 posições abaixo do gasto; Realocar = 6 ou mais posições abaixo; Reforçar = gasta pouco e está entre os piores em produção.</p></div>`;
 }
-renderRoster();renderSetor();renderPicks();syncControls();renderAlvos();renderTrocas();renderFA();if(TR.alvo){$('#tr-q').value=TR.alvo; $('#tr-panel').open=true}show(location.hash.slice(1));
+renderRoster();renderSetor();renderPicks();syncControls();renderAlvos();renderTrocas();renderFA();if(TX.get.length||TX.give.length){$('#tr-panel').open=true}show(location.hash.slice(1));
 </script>
 <div id="cardov" role="dialog" aria-modal="true" aria-label="Detalhe do jogador"><div class="cx" id="cx"></div></div>
 <script>
