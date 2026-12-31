@@ -137,6 +137,13 @@ h2{font:700 26px var(--fd);text-transform:uppercase;letter-spacing:.03em;margin:
 .cuts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 6px}
 .cut{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--mute)}
 .cut b{display:block;font:700 22px var(--fd);color:var(--ink)}
+.rstrip{display:flex;gap:2px;margin:14px 0 4px;border-radius:12px;overflow:hidden}
+.rstrip button{all:unset;box-sizing:border-box;cursor:pointer;color:#fff;text-align:center;padding:9px 4px;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--sc);transition:filter .15s}
+.rstrip button:hover,.rstrip button:focus-visible{filter:brightness(1.12)}
+.rstrip b{font:700 22px var(--fd);line-height:1}.rstrip small{font:600 10.5px var(--fb);line-height:1.15;opacity:.95;max-width:100%;text-align:center;overflow-wrap:normal}
+.rstrip button.sc-l{color:#1b2330}
+.rst-sub{font-size:12px;color:var(--mute);margin:0 0 6px}
+@media(max-width:700px){.rstrip{flex-wrap:wrap}.rstrip button{flex:1 1 22%}}
 .shelf{margin:18px 0 0}
 .shelf>summary{cursor:pointer;list-style:none}.shelf>summary::-webkit-details-marker{display:none}.shelf>summary h3::before{content:"▸";display:inline-block;transition:transform .15s;color:var(--mute);font-size:16px}.shelf[open]>summary h3::before{transform:rotate(90deg)}
 .shelf>summary h2{display:flex;align-items:center;gap:8px;margin:0 0 8px}.shelf>summary h2::before{content:"▸";display:inline-block;transition:transform .15s;color:var(--mute);font-size:18px}.shelf[open]>summary h2::before{transform:rotate(90deg)}
@@ -168,6 +175,7 @@ details.secdet{margin:26px 0 0}details.secdet>.lead{margin-top:0}
 <h2 style="margin-top:0">Elenco por prateleira</h2>
 <p class="lead">Cada jogador entra em uma prateleira pela nota (valor de uso, idade, posição e contrato). Cortes de nota: Importante a partir de 61,9, Intocável a partir de 70,9, OK a partir de 54,0.</p>
 <div class="cuts" id="cuts"></div>
+<div id="rstrip"></div>
 <div id="roster-body"></div>
 <details class="shelf secdet" id="setor-det" open style="--sc:var(--pri)"><summary><h2>Análise por setor</h2></summary>
 <p class="lead">Quanto dinheiro de 2027 o seu time põe em cada setor, quanto os titulares devem render e como isso se compara com os outros 15 times da liga. Posição 1 é a melhor colocação; em gasto, 1 é quem mais gasta.</p>
@@ -568,6 +576,9 @@ const RCL=new Set();
 function renderRoster(){
   $('#cuts').innerHTML=[['Intocável','70,9'],['Importante','61,9'],['OK','54,0']].map(([a,b])=>`<div class="cut">${a} a partir de<b>${b}</b></div>`).join('');
   const by={}; DATA.roster.forEach(p=>(by[p.prat]=by[p.prat]||[]).push(p));
+  const ks=ORDER.filter(k=>by[k]), tot=DATA.roster.length, SH={'Sem classificação':'Sem classif.','Candidato a WET':'Candidato a WET','Potencial Anistia':'Potencial Anistia','Só Pela Regra':'Só pela regra'};
+  $('#rstrip').innerHTML=`<div class="rst-sub">${tot} jogadores no elenco · clique numa categoria para ir até ela</div><div class="rstrip">${ks.map(k=>`<button type="button" class="${k==='Sem classificação'?'sc-l':''}" data-go="${k}" style="--sc:${SCOL[k]};flex:${by[k].length} 1 0;min-width:74px" title="${k}: ${by[k].length} (${Math.round(100*by[k].length/tot)}%)"><b>${by[k].length}</b><small>${SH[k]||k}</small></button>`).join('')}</div>`;
+  $('#rstrip').onclick=e=>{const b=e.target.closest('button[data-go]'); if(!b) return; const d=document.querySelector(`#roster-body details.shelf[data-rs="${b.dataset.go}"]`); if(!d) return; d.open=true; d.scrollIntoView({behavior:'smooth',block:'start'})};
   $('#roster-body').innerHTML=ORDER.filter(k=>by[k]).map(k=>{
     const ps=by[k].sort((a,b)=>(b.nota??-1)-(a.nota??-1));
     return `<details class="shelf" data-rs="${k}" ${RCL.has(k)?'':'open'} style="--sc:${SCOL[k]}"><summary><h3>${k}<span class="n">${ps.length}</span></h3></summary><div class="pgrid">${ps.map(p=>{
