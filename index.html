@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dynasty Hub 2027</title>
+<title>Prancheta Dynasty</title>
 <meta name="claude:search" content="Painel de dynasty fantasy football, com acesso por usuário e senha.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
@@ -29,7 +29,6 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);f
 #home[hidden]{display:none}
 .hin{max-width:560px;margin:0 auto;padding:56px 22px 40px}
 .hk{font:600 12px var(--fb);letter-spacing:.16em;text-transform:uppercase;color:#84caff}
-#home h1{font:700 44px/1 var(--fd);text-transform:uppercase;margin:8px 0 22px}
 #home label{display:block;font-size:13px;color:#cfe2ff;margin-bottom:6px}
 .hrow{display:flex;gap:8px}
 #huser{flex:1;font:500 16px var(--fb);padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff}
@@ -44,6 +43,40 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);f
 .lcard::after{content:"";position:absolute;right:0;top:0;bottom:0;width:8px;background:var(--c2)}
 .hu{font-size:15px;margin:20px 0 0;color:#cfe2ff}.hu a{color:#fff;cursor:pointer;text-decoration:underline}
 .hn{color:#ffd9a0;font-size:14px;margin-top:16px}
+</style>
+<style>
+#home{background:radial-gradient(1200px 600px at 80% -10%,#2a2f3a 0%,transparent 60%),linear-gradient(160deg,#16181d 0%,#1b1e24 55%,#121418 100%)}
+.lpw{max-width:1080px;margin:0 auto;padding:18px 22px 36px}
+.lp-top{display:flex;align-items:center;justify-content:space-between;padding:6px 0 10px}
+.lp-logo{display:flex;align-items:center;gap:10px;font:600 22px var(--fd);letter-spacing:.06em;text-transform:uppercase}.lp-logo b{color:#6ea8fe;font-weight:700}
+.lp-ent{color:#fff;text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:6px 16px}.lp-ent:hover{background:rgba(255,255,255,.12)}
+.lp-hero{display:grid;grid-template-columns:1.15fr 1fr;gap:36px;align-items:center;padding:34px 0 24px}
+#home .hk{color:#6ea8fe}
+#home h2{color:#fff}
+#home .lp-copy h1{font:700 clamp(36px,5.2vw,60px)/1.02 var(--fd);text-transform:uppercase;margin:10px 0 16px}
+.lp-sub{font-size:17px;color:#c9d1de;max-width:52ch;margin:0 0 16px}
+.lp-pts{list-style:none;margin:0;padding:0;display:grid;gap:8px;color:#c9d1de}.lp-pts li{padding-left:26px;position:relative}.lp-pts li::before{content:"✓";position:absolute;left:0;color:#6ea8fe;font-weight:700}
+.lp-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:24px;backdrop-filter:blur(4px)}
+#home .lp-card h2{font:700 30px var(--fd);text-transform:uppercase;margin:0 0 14px}
+.lp-card .hrow button{background:#6ea8fe;color:#1b1e24}
+.lp-wa{display:block;margin-top:10px;text-align:center;text-decoration:none;font:600 15px var(--fb);padding:11px 14px;border-radius:10px;border:1px solid #6ea8fe;color:#6ea8fe}.lp-wa:hover{background:rgba(255,255,255,.08)}
+.lp-acc{font-size:13px;color:#c9d1de;margin:16px 0 0}
+.lcard:focus-visible,.lp-card input:focus-visible,.lp-card button:focus-visible,.lp-ent:focus-visible{outline:2px solid #6ea8fe;outline-offset:2px}
+.lp-sec{padding:34px 0 6px}.lp-sec h2{font:700 30px var(--fd);text-transform:uppercase;margin:0 0 16px}
+.lp-feats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.lp-feats>div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px}
+.lp-feats i{font:700 14px var(--fb);font-style:normal;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#6ea8fe;color:#1b1e24}
+.lp-feats h3{font:700 20px var(--fd);text-transform:uppercase;margin:10px 0 6px}.lp-feats p{margin:0;font-size:14px;color:#c9d1de}
+.lp-prev{margin-top:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px}
+.lp-ptxt{font-size:12px;color:#c9d1de;margin-bottom:8px}.lp-strip{display:flex;gap:2px;border-radius:10px;overflow:hidden}
+.lp-strip span{color:#fff;text-align:center;padding:10px 4px;font:700 20px var(--fd);min-width:0}.lp-strip small{display:block;font:600 10px var(--fb)}
+.lp-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.lp-steps>div{display:flex;gap:12px;align-items:flex-start}
+.lp-steps b{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid #6ea8fe;color:#6ea8fe;display:grid;place-items:center;font:700 16px var(--fb)}.lp-steps p{margin:4px 0 0;color:#c9d1de}
+.lp-foot{margin-top:34px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:12px;color:#c9d1de;max-width:80ch}
+#home.logged .lp-top .lp-ent,#home.logged .lp-copy,#home.logged .lp-sec,#home.logged .lp-acc,#home.logged .lp-wa,#home.logged .lp-foot{display:none}
+#home.logged .lp-hero{grid-template-columns:minmax(0,560px);justify-content:center}
+@media(max-width:860px){.lp-hero{grid-template-columns:1fr;gap:22px;padding-top:18px}.lp-feats{grid-template-columns:1fr 1fr}.lp-steps{grid-template-columns:1fr}}
+@media(max-width:480px){.lp-feats{grid-template-columns:1fr}}
 </style>
 <style>
 .pc{cursor:pointer;transition:border-color .12s,box-shadow .12s}
@@ -95,15 +128,31 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);f
 </style>
 </head>
 <body>
-<div id="home"><div class="hin"><div class="hk">Dynasty 2027</div><h1 id="h1-home">Entrar</h1>
+<div id="home"><div class="lpw">
+<header class="lp-top"><div class="lp-logo"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="5" y="5" width="22" height="25" rx="3" fill="none" stroke="#6ea8fe" stroke-width="2"/><rect x="11" y="2.5" width="10" height="6" rx="2" fill="#6ea8fe"/><path d="M10 12l4 4M14 12l-4 4" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="21" cy="25" r="2.6" fill="none" stroke="#fff" stroke-width="2"/><path d="M13 22c4 0 5-4 8-5" stroke="#6ea8fe" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M19.5 14.5l2.5 2.5-3.2.8z" fill="#6ea8fe"/></svg><span>Prancheta <b>Dynasty</b></span></div><a class="lp-ent" href="#lp-login">Entrar</a></header>
+<section class="lp-hero"><div class="lp-copy"><div class="hk">Para ligas dynasty do Fantasy Black Belt</div>
+<h1>Decida seu elenco com dados, não com palpite.</h1>
+<p class="lp-sub">Veja quem é intocável, quem vale vender e quais trocas compensam, com preço em picks, teto salarial e projeção de pontos para 2027, 2028 e 2029.</p>
+<ul class="lp-pts"><li>Cada jogador do seu elenco numa prateleira, de Intocável a Pode dropar</li><li>Trade Hub com coeficiente de eficiência e simulador de troca dos dois lados</li><li>Análise por setor: onde você gasta mais do que rende</li></ul></div>
+<div class="lp-card" id="lp-login"><h2 id="h1-home">Entrar</h2>
 <div class="fase" id="fase-home"></div>
 <form id="hform"><label for="huser">Usuário do Sleeper</label><input id="huser" type="text" autocomplete="username" spellcheck="false" autocapitalize="off" style="width:100%;margin-bottom:12px"><label for="hpass">Senha</label><div class="hrow"><input id="hpass" type="password" autocomplete="current-password" style="flex:1"><button type="submit">Entrar</button></div><label style="margin-top:12px;display:flex;gap:8px;align-items:center"><input id="hrem" type="checkbox" style="width:auto"> Lembrar neste aparelho</label></form>
-<div id="hleagues"></div><p class="hn" id="hmsg"></p></div></div>
+<div id="hleagues"></div><p class="hn" id="hmsg"></p>
+<p class="lp-acc" id="lp-acc">Ainda não tem acesso? Estamos em fase piloto, só por convite.</p><a class="lp-wa" href="https://wa.me/393347924892?text=Ol%C3%A1!%20Quero%20pedir%20acesso%20%C3%A0%20Prancheta%20Dynasty." target="_blank" rel="noopener">Pedir acesso pelo WhatsApp</a></div></section>
+<section class="lp-sec" id="lp-more"><h2>O que você encontra</h2>
+<div class="lp-feats"><div><i>1</i><h3>Elenco por prateleira</h3><p>Nota de cada jogador por produção, idade, posição e contrato. Faixa-resumo e cards com projeção para os próximos anos.</p></div>
+<div><i>2</i><h3>Trade Hub</h3><p>Alvos de todos os times da liga com preço, coeficiente e prateleira, mais um simulador de troca com os dois lados.</p></div>
+<div><i>3</i><h3>Free agency</h3><p>Quem contratar, por quanto e por quantos anos, respeitando o teto de 2027.</p></div>
+<div><i>4</i><h3>Análise por setor</h3><p>Compara quanto você gasta em cada posição com os pontos por jogo que ela entrega, frente à liga inteira.</p></div></div>
+<div class="lp-prev" aria-hidden="true"><div class="lp-ptxt">Exemplo da faixa do elenco</div><div class="lp-strip"><span style="flex:1;background:#12805c">1<small>Intocável</small></span><span style="flex:3;background:#2e90fa">3<small>Importante</small></span><span style="flex:4;background:#84a9d6">4<small>OK</small></span><span style="flex:2;background:#7a45d6">2<small>Trade block</small></span><span style="flex:2;background:#e8590c">2<small>Pot. Anistia</small></span><span style="flex:5;background:#0e7c86">5<small>Pode dropar</small></span><span style="flex:3;background:#2b3f6b">3<small>Taxi squad</small></span></div></div></section>
+<section class="lp-sec"><h2>Como funciona</h2><div class="lp-steps"><div><b>1</b><p>Entre com seu usuário do Sleeper.</p></div><div><b>2</b><p>Escolha sua liga e veja seu elenco em prateleiras.</p></div><div><b>3</b><p>Use o Trade Hub e a free agency para montar o próximo passo.</p></div></div></section>
+<footer class="lp-foot">Prancheta Dynasty é uma ferramenta independente de apoio à decisão. Não é afiliada à NFL, ao Sleeper nem ao Fantasy Black Belt e não garante resultados. Os nomes citados pertencem aos seus donos.</footer></div></div>
 <style>
 .top{background:linear-gradient(135deg,var(--g1,#002c5f) 0%,var(--g2,#0a4491) 100%);color:#fff;padding:22px 20px 0;border-bottom:var(--stripe,0) solid var(--stripec,transparent)}
 .top .in{max-width:1180px;margin:0 auto}
 .kick{font:600 12px var(--fb);letter-spacing:.14em;color:var(--lab);text-transform:uppercase}
 .top h1{font:700 44px/1 var(--fd);margin:6px 0 4px;letter-spacing:.01em;text-transform:uppercase}
+.brand-sm{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font:600 14px var(--fd);letter-spacing:.08em;text-transform:uppercase;color:#fff;opacity:.92}.brand-sm b{color:#6ea8fe;font-weight:700}
 .sub{color:var(--tint,#cfe2ff);font-size:14px;max-width:70ch}
 .badge{display:inline-block;margin-top:10px;padding:3px 10px;border-radius:99px;background:#ffffff1f;border:1px solid #ffffff40;font-size:12px;color:#fff}
 .tabs{display:flex;gap:4px;margin-top:18px;overflow-x:auto}
@@ -119,8 +168,8 @@ h2{font:700 26px var(--fd);text-transform:uppercase;letter-spacing:.03em;margin:
 .lead{color:var(--mute);margin:0 0 14px;max-width:75ch}
 </style>
 <header class="top"><div class="in">
-  <div class="kick"><span id="kick-t">Dirty Birds AFC · Dynasty · Rebuild</span><a class="ligasel" id="home-link" href="?home=1">← Minhas ligas</a></div>
-  <h1 id="h1-t">Indianapolis Colts 2027</h1>
+  <div class="kick"><span id="kick-t">Dirty Birds AFC · Dynasty · Rebuild</span><a class="ligasel" id="home-link" href="?home=1">← Minhas ligas</a><span class="brand-sm"><svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><rect x="5" y="5" width="22" height="25" rx="3" fill="none" stroke="#6ea8fe" stroke-width="2"/><rect x="11" y="2.5" width="10" height="6" rx="2" fill="#6ea8fe"/><path d="M10 12l4 4M14 12l-4 4" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="21" cy="25" r="2.6" fill="none" stroke="#fff" stroke-width="2"/><path d="M13 22c4 0 5-4 8-5" stroke="#6ea8fe" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M19.5 14.5l2.5 2.5-3.2.8z" fill="#6ea8fe"/></svg>Prancheta <b>Dynasty</b></span></div>
+  <h1 id="h1-t">Indianapolis Colts</h1>
   <div class="sub">Elenco em prateleiras, alvos de troca com preço em picks e valor do seu capital de draft. Dados da temporada 2026 até a semana 15, projeções para 2027 a 2029, com teto salarial estimado de $325M em 2027 e contratos conferidos com o Black Belt em 26/12.</div>
   <div class="fase top" id="fase-top"></div>
   <nav class="tabs" role="tablist" aria-label="Seções">
@@ -538,14 +587,14 @@ const LG=LIGAS.find(l=>l.id===LID), KS=LID==='dirty-afc'?'':'_'+LID, TN=LG.nick,
 (function(){const P=LG.pal||{}, dk=`--pri:${P.priD};--bg:${P.bgD};--card:${P.cardD};--line:${P.lineD}`;
  const st=document.createElement('style'); st.textContent=`:root{--g1:${P.g1};--g2:${P.g2};--lab:${P.lab};--tint:${P.tint};--pri:${P.pri};--acc:${P.acc};--bg:${P.bg};--stripe:${P.stripe?'4px':'0'};--stripec:${P.stripe||'transparent'}}
 :root[data-theme="dark"]{${dk}}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){${dk}}}`; document.head.appendChild(st);
- document.getElementById('kick-t').textContent=LG.nome+' · Dynasty · '+LG.stage; document.getElementById('h1-t').textContent=LG.time+' 2027'; document.title=LG.nick+' 2027 Dynasty · '+LG.nome;
+ document.getElementById('kick-t').textContent=LG.nome+' · Dynasty · '+LG.stage; document.getElementById('h1-t').textContent=LG.time; document.title=LG.time+' · Prancheta Dynasty';
  const W=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>/Colts|COLTS|\bIND\b|18 picks|Indianapolis/.test(n.nodeValue)&&!n.parentNode.closest('script,select,#home')?1:2}); const ns=[]; while(W.nextNode()) ns.push(W.currentNode);
  ns.forEach(n=>{n.nodeValue=n.nodeValue.replace(/Indianapolis Colts/g,LG.time).replace(/Colts/g,TN).replace(/COLTS/g,TN.toUpperCase()).replace(/\bIND\b/g,TF).replace(/18 picks/g,LG.npicks+' picks')});
  /* ---- pagina inicial ---- */
  const H=document.getElementById('home'), norm=x=>String(x||'').toLowerCase().replace(/\s+/g,'');
  const U=window.__USER||'';
  function lista(){const ids=LIGAS.map(l=>l.id); const box=document.getElementById('hleagues'), msg=document.getElementById('hmsg'), fm=document.getElementById('hform');
-  fm.style.display='none'; msg.textContent=''; document.getElementById('h1-home').textContent='Escolha sua liga';
+  fm.style.display='none'; msg.textContent=''; H.classList.add('logged'); document.getElementById('h1-home').textContent='Escolha sua liga';
   box.innerHTML=ids.map(id=>{const l=LIGAS.find(x=>x.id===id),p=l.pal; return `<button class="lcard" data-id="${id}" style="background:linear-gradient(135deg,${p.g1},${p.g2});--c2:${p.stripe||p.lab}"><div class="ln">${l.nome} · ${l.stage}</div><div class="lt">${l.time}</div><div class="ls">${l.conf} · ir para o seu time</div></button>`}).join('')+'<p class="hu">Usuário <b>'+U.replace(/[<>&]/g,'')+'</b> · <a id="hsw">sair</a></p>';
   box.querySelectorAll('.lcard').forEach(b=>b.onclick=()=>{location.href='?liga='+b.dataset.id}); document.getElementById('hsw').onclick=()=>window.__logout()}
  if(HOME){H.hidden=false; document.body.style.overflow='hidden'; lista()} else {H.hidden=true; document.body.style.overflow=''}
