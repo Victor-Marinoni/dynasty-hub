@@ -563,7 +563,7 @@ addEventListener('hashchange',()=>show(location.hash.slice(1)));
 
 /* ---------- elenco ---------- */
 const ORDER=['Intocável','Importante','OK','Candidato a WET','Só Pela Regra','Trade block','Potencial Anistia','Sem Saída','Pode dropar','Taxi squad','Sem classificação'];
-const SCOL={'Intocável':'#12805c','Importante':'#2e90fa','OK':'#84a9d6','Candidato a WET':'#a15c07','Só Pela Regra':'#7a869c','Trade block':'#7a45d6','Potencial Anistia':'#b42318','Sem Saída':'#b42318','Pode dropar':'#9aa5b8','Taxi squad':'#4b6a99','Sem classificação':'#b3bccd'};
+const SCOL={'Intocável':'#12805c','Importante':'#2e90fa','OK':'#84a9d6','Candidato a WET':'#a15c07','Só Pela Regra':'#7a869c','Trade block':'#7a45d6','Potencial Anistia':'#e8590c','Sem Saída':'#b42318','Pode dropar':'#0e7c86','Taxi squad':'#2b3f6b','Sem classificação':'#c9b79c'};
 const RCL=new Set();
 function renderRoster(){
   $('#cuts').innerHTML=[['Intocável','70,9'],['Importante','61,9'],['OK','54,0']].map(([a,b])=>`<div class="cut">${a} a partir de<b>${b}</b></div>`).join('');
