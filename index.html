@@ -88,6 +88,16 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);f
 .cx .x{position:absolute;top:10px;right:12px;border:0;background:var(--flatbg);color:var(--ink);border-radius:99px;width:34px;height:34px;font-size:18px;cursor:pointer}
 .cx h2{font:700 26px var(--fd);margin:0 40px 2px 0}
 .cx .sub{color:var(--mute);font-size:13.5px;margin-bottom:14px}
+.cx .arq{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:-4px 0 12px}
+.ag{display:inline-block;font:700 12.5px var(--fb);padding:3px 10px;border-radius:999px;background:var(--midbg);color:var(--mid);border:1px solid var(--mid);cursor:help}
+.ag.two{background:transparent;font-weight:600}
+.ag.none{background:var(--flatbg);color:var(--flat);border:1px dashed var(--flat);font-weight:600}
+.arq .al{font:600 11.5px var(--fb);color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+#arqdoc table{border-collapse:collapse;width:100%;margin:6px 0 14px;font-size:14px}
+#arqdoc th,#arqdoc td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+#arqdoc th{font:700 12px var(--fb);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+#arqdoc td:first-child{white-space:nowrap;font-weight:700}
+
 .cx h4{font:700 15px var(--fd);text-transform:uppercase;letter-spacing:.05em;margin:20px 0 8px;color:var(--mute)}
 .cx .kp{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px}
 .cx .kp div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:96px}
@@ -431,7 +441,7 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 <h2>Como ler</h2>
 <p class="lead">Um guia por aba. Escolha o assunto para ir direto à seção.</p>
 <nav class="toc" aria-label="Assuntos">
-<button data-sc="cl-elenco">Elenco</button><button data-sc="cl-alvos">Trade Hub</button><button data-sc="cl-sim">Simulador de troca</button><button data-sc="cl-fa">Free agency</button><button data-sc="cl-picks">Picks</button><button data-sc="cl-proj">Projeção de pontos</button><button data-sc="cl-base">Dados e regras</button>
+<button data-sc="cl-elenco">Elenco</button><button data-sc="cl-alvos">Trade Hub</button><button data-sc="cl-sim">Simulador de troca</button><button data-sc="cl-fa">Free agency</button><button data-sc="cl-picks">Picks</button><button data-sc="cl-arq">Arquétipos</button><button data-sc="cl-proj">Projeção de pontos</button><button data-sc="cl-base">Dados e regras</button>
 </nav>
 <div class="doc">
 
@@ -540,6 +550,19 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 <li><b>De onde vem a curva:</b> a forma é o consenso de três tabelas de mercado de dynasty (KeepTradeCut, DynastyCalc e DynastyDealer). Na 1ª rodada a faixa Early vale 1,19 da Mid e a Late 0,84. A 2ª rodada vale 0,73, 0,63 e 0,57 da 1ª Mid (Early, Mid e Late), e a 3ª vale 0,41, 0,38 e 0,36. A 4ª rodada não tem fonte e vale 85% da 3ª. Dentro da rodada os slots são interpolados entre as faixas. Com isso, a 1.03 vale cerca de 1,4 vez a 1.15, e não 4 vezes como na curva anterior, que vinha só da produção histórica dos rookies.</li>
 <li><b>Escala:</b> o valor de uma pick parte do valor de um calouro do draft no primeiro ano (salário de rookie, contrato controlado de 4 anos), com +15% pelo controle do contrato e +8% pela idade jovem, como no preço dos jogadores. A curva de consenso distribui esse valor entre os slots e as rodadas. Na escala atual, uma 1ª rodada de 2027 no slot 3 vale cerca de 25 pontos e uma 2ª rodada no slot 3 cerca de 12.</li>
 </ul>
+
+<h2 class="sec" id="cl-arq">Como ler os arquétipos</h2>
+<p>O arquétipo descreve o <b>jeito de jogar</b> do jogador em 2024, 2025 e 2026 (temporada regular, 2026 até a semana 16). Ele aparece no topo do card de qualquer jogador, com o arquétipo principal e, quando há, um segundo. Passe o mouse (ou toque) na etiqueta para ver o que ela mede.</p>
+<h3>Como é calculado</h3>
+<ul>
+<li>Cada arquétipo tem uma nota de 0 a 100, que é a <b>média de percentis</b> das métricas que o definem, comparando o jogador com os outros da mesma posição. A nota não é uma nota de qualidade: um jogador pode ter nota alta em um perfil e ser um jogador ruim.</li>
+<li>O arquétipo principal é o de maior nota. O <b>segundo</b> aparece quando a nota dele é 60 ou mais e fica a até 15 pontos da primeira.</li>
+<li><b>Sem arquétipo definido:</b> se a maior nota fica abaixo de 50 (ataque) ou de 40 (defesa), o perfil é fraco demais para afirmar algo. O mesmo vale para quem tem poucos jogos ou pouco uso, que aparece como <b>Amostra pequena</b>.</li>
+<li><b>Temporadas que contam:</b> uma temporada em que o jogador perdeu 10 jogos ou mais não entra no cálculo. Quem não tem nenhuma temporada assim usa todas.</li>
+<li><b>Defesa:</b> as métricas são por 100 snaps defensivos. O DL é comparado separadamente entre <b>Edge</b> e <b>Interior</b>, e o DB entre <b>CB</b> e <b>Safety</b>. Linebackers da liga que jogam como edge rusher (muitas pressões e poucos tackles por snap, como Parsons ou T.J. Watt) são tratados como edge e recebem os arquétipos de DL. O grupo LB tem só inside linebackers.</li>
+<li>Fontes: estatísticas do nflverse, Pro Football Reference (avançadas), Next Gen Stats, snap counts e play-by-play.</li>
+</ul>
+<div id="arqdoc"></div>
 
 <h2 class="sec" id="cl-proj">Como a projeção de pontos é feita</h2>
 <h3>Base</h3>
@@ -959,10 +982,34 @@ document.addEventListener('click',e=>{
   const k=e.target.closest('#wkbox [data-wk]'); if(!k||!CHP||!CHP.det) return; const [a,v]=k.dataset.wk.split(':');
   if(a==='v'){CHS.view=v} else if(a==='y'){ CHS.yrs=v==='all'?['2026','2025','2024']:[v] } else if(a==='d'){CHS.view='sem';CHS.yrs=[v]}
   $('#wkbox').innerHTML=wkHTML(CHP.det)});
+const ARQD={
+ QB:[['Dual threat','Quem mais corre: jardas corridas e corridas por jogo.'],['Gunslinger','Joga longe e arrisca: jardas aéreas pretendidas, agressividade (passes em janela apertada), taxa de interceptação e % de passes de 20+ jardas.'],['Gerenciador','Passe curto e seguro: poucas jardas aéreas pretendidas, baixa agressividade, poucas interceptações e poucas jardas por passe.'],['Pocket passer','Quase não corre e segura a bola por mais tempo: poucas corridas, poucas jardas corridas e tempo até o lançamento alto.']],
+ RB:[['Workhorse','Carrega a bola: corridas por jogo.'],['Receiving back','Usado como receptor: alvos e recepções por jogo.'],['Criador após contato','Faz o defensor errar o primeiro tackle: tackles quebrados por corrida.'],['Explosivo','Corridas longas: % das corridas que passam de 10 jardas.'],['Goal-line back','Fica com a bola perto da end zone: corridas a 5 jardas ou menos por jogo e % das corridas de goal-line do time.'],['Explorador de espaço','Jardas antes do primeiro contato por corrida. Depende muito da linha ofensiva e do esquema.']],
+ WR:[['Volume','Recebe muita bola: alvos e recepções por jogo.'],['Deep threat','Joga longe: jardas por recepção e profundidade média do alvo.'],['YAC','Ganha jardas depois da recepção: YAC por recepção e YAC acima do esperado.'],['Endzone target','Alvo preferido do time perto da end zone: % dos alvos de red zone (10 jardas ou menos) do time, com mínimo de 5 alvos.'],['Possession receiver','Receptor de posse: % de recepção alta, alvos curtos e % dos alvos em 3ª descida.']],
+ TE:[['Receiving TE','Receptor de verdade: alvos e recepções por jogo.'],['Vertical threat','Ameaça vertical: profundidade média do alvo e jardas por recepção.'],['Possession TE','Receptor de posse: % de recepção alta, alvos curtos e % dos alvos em 3ª descida.'],['Endzone target','Alvo preferido do time perto da end zone: % dos alvos de red zone do time, com mínimo de 5 alvos.'],['Blocker','Joga muitos snaps e recebe poucos alvos por snap.']],
+ DL:[['Sack artist','Converte pressão em sack: sacks por 100 snaps e sacks por pressão (com mínimo de pressões).'],['Pressure generator','Gera muita pressão sem converter em sack: pressões e hits no QB por 100 snaps, com poucos sacks por pressão.'],['Run stuffer','Para a corrida: tackles e tackles para perda por 100 snaps.'],['Equilibrado','Bom em pressionar e em tackles ao mesmo tempo: o menor entre os dois percentis.']],
+ LB:[['Blitzer','Muito usado em blitz: blitzes por 100 snaps.'],['Run stopper','Muito tackle: tackles totais e tackles para perda por jogo.'],['Coverage','Fica em muita cobertura: alvos cobertos, passes defendidos e interceptações por 100 snaps e poucas jardas permitidas por alvo.'],['Equilibrado','Bom em tackles e em cobertura ao mesmo tempo: o menor entre os dois percentis.']],
+ DB:[['Ballhawk','Cria jogadas na bola: passes defendidos e interceptações (peso dobrado) e tackles para perda, por 100 snaps.'],['Lockdown','Cobre sem ser testado: poucas jardas permitidas por alvo e poucos alvos. Exige os dois.'],['Run support','Ajuda contra a corrida: tackles e tackles para perda por 100 snaps, com poucos passes defendidos.'],['Equilibrado','Bom em passes defendidos e em tackles ao mesmo tempo: o menor entre os dois percentis.']]};
+function arqDesc(pos,nome){ const L=ARQD[String(pos).split('/')[0]]||[]; const x=L.find(y=>y[0]===nome); return x?x[1]:'' }
+function archHTML(d,p){
+  const a=d&&d.arq, pos=String(p.pos).split('/')[0];
+  if(!a) return '<div class="arq"><span class="al">Arquétipo</span><span class="ag none" title="Sem jogos na NFL nos dados de 2024 a 2026 para definir o perfil.">Sem dados da NFL</span></div>';
+  if(!a.ok) return '<div class="arq"><span class="al">Arquétipo</span><span class="ag none" title="Poucos jogos ou pouco uso em 2024 a 2026 para definir o perfil.">Amostra pequena</span></div>';
+  if(a.a1==='Sem arquétipo definido') return '<div class="arq"><span class="al">Arquétipo</span><span class="ag none" title="'+esc('Nenhum perfil da posição chegou à nota mínima. O mais próximo foi '+a.cand+' (nota '+a.cs+').')+'">Sem arquétipo definido</span></div>';
+  const grp=a.edge?'Tratado como edge rusher (DL), comparado com os outros edges. ':a.grp?'Comparado com: '+a.grp+'. ':'';
+  const chip=(n,c)=>'<span class="ag'+(c?' two':'')+'" title="'+esc(grp+arqDesc(pos,n))+'">'+esc(n)+'</span>';
+  return '<div class="arq"><span class="al">Arquétipo</span>'+chip(a.a1,0)+(a.a2?chip(a.a2,1):'')+'</div>';
+}
+function arqDoc(){
+  const NMP={QB:'Quarterbacks',RB:'Running backs',WR:'Wide receivers',TE:'Tight ends',DL:'Linha defensiva (DL)',LB:'Linebackers',DB:'Defensive backs'};
+  const el=document.getElementById('arqdoc'); if(!el) return;
+  el.innerHTML=Object.keys(ARQD).map(p=>'<h3>'+NMP[p]+'</h3><table><thead><tr><th>Arquétipo</th><th>O que mede</th></tr></thead><tbody>'+ARQD[p].map(x=>'<tr><td>'+esc(x[0])+'</td><td>'+esc(x[1])+'</td></tr>').join('')+'</tbody></table>').join('');
+}
+arqDoc();
 function openCard(nome){
   const F=findPly(nome); if(!F) return; const p=F.p, d=p.det; CHS={view:'sem',yrs:['2026']}; CHP=p;
   let h=`<button class="x" aria-label="Fechar" id="cx-x">×</button><h2>${esc(p.nome)}</h2>
-  <div class="sub">${subLine(F)}</div>`;
+  <div class="sub">${subLine(F)}</div>${archHTML(d,p)}`;
   if(!d){ h+=`<p class="nt">Sem estatísticas de 2026 nem projeção detalhada para este jogador.</p>`; }
   else{
     h+=`<h4>Pontuação jogo a jogo</h4><div id="wkbox">${wkHTML(d)}</div>`;
