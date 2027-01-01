@@ -1169,6 +1169,7 @@ async function tentar(user,pass,rem,silencioso){
   catch(e){clear(); $('hform').style.display=''; msg.textContent=silencioso?'':'Usuário ou senha incorretos.'; if(!window.crypto||!crypto.subtle) msg.textContent='Este navegador não abre o site (precisa de conexão segura, https).'}
 }
 $('hform').onsubmit=e=>{e.preventDefault(); const u=$('huser').value.trim(), p=$('hpass').value.trim(); if(!u||!p) return; tentar(u,p,$('hrem').checked,false)};
+try{if(localStorage.getItem('home27v')!=='2'){clear();localStorage.setItem('home27v','2')}}catch(e){}
 let c=null; try{c=JSON.parse(localStorage.getItem('cred27')||sessionStorage.getItem('cred27')||'null')}catch(e){}
 if(c&&c[0]) tentar(c[0],c[1],!!localStorage.getItem('cred27'),true);
 })();
