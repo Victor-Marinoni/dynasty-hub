@@ -186,6 +186,12 @@ h2{font:700 26px var(--fd);text-transform:uppercase;letter-spacing:.03em;margin:
 .cuts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 6px}
 .cut{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--mute)}
 .cut b{display:block;font:700 22px var(--fd);color:var(--ink)}
+.scat-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px}
+.scat-wrap svg{display:block;width:100%;min-width:560px;height:auto}
+.scat-wrap .ax{font:11px var(--fb);fill:#8a93a6}.scat-wrap .axt{font:600 12px var(--fb);fill:#5b6881}.scat-wrap .zl{font:700 11px var(--fb)}.scat-wrap .pl{font:600 11px var(--fb);fill:#1b2433;paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-width:2.5px}
+.scat-wrap circle{cursor:pointer}.scat-wrap circle:hover{stroke:#14213a;stroke-width:2.5}
+.scat-note{font-size:12.5px;color:var(--mute);margin:8px 2px 0}
+.scat-leg{display:flex;flex-wrap:wrap;gap:6px 12px;margin:8px 2px 0;font-size:12px;color:var(--mute)}.scat-leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;background:var(--c)}
 .rstrip{display:flex;gap:2px;margin:14px 0 4px;border-radius:12px;overflow:hidden}
 .rstrip button{all:unset;box-sizing:border-box;cursor:pointer;color:#fff;text-align:center;padding:9px 4px;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--sc);transition:filter .15s}
 .rstrip button:hover,.rstrip button:focus-visible{filter:brightness(1.12)}
@@ -228,6 +234,7 @@ details.secdet{margin:26px 0 0}details.secdet>.lead{margin-top:0}
 <p class="lead">Cada jogador entra em uma prateleira pela nota (valor de uso, idade, posição e contrato). Cortes de nota: Importante a partir de 61,9, Intocável a partir de 70,9, OK a partir de 54,0.</p>
 <div class="cuts" id="cuts"></div>
 <div id="rstrip"></div>
+<details class="shelf" id="scat-det" open style="--sc:var(--pri);margin-top:14px"><summary><h2>Nota × salário: quem rende o que custa</h2></summary><div id="rscat"></div></details>
 <div id="roster-body"></div>
 <details class="shelf secdet" id="setor-det" open style="--sc:var(--pri)"><summary><h2>Análise por setor</h2></summary>
 <p class="lead">Quanto dinheiro de 2027 o seu time põe em cada setor, quanto os titulares devem render e como isso se compara com os outros 15 times da liga. Posição 1 é a melhor colocação; em gasto, 1 é quem mais gasta.</p>
@@ -623,13 +630,39 @@ addEventListener('hashchange',()=>show(location.hash.slice(1)));
 
 /* ---------- elenco ---------- */
 const ORDER=['Intocável','Importante','OK','Candidato a WET','Só Pela Regra','Trade block','Potencial Anistia','Sem Saída','Pode dropar','Taxi squad','Sem classificação'];
-const SCOL={'Intocável':'#12805c','Importante':'#2e90fa','OK':'#84a9d6','Candidato a WET':'#a15c07','Só Pela Regra':'#7a869c','Trade block':'#7a45d6','Potencial Anistia':'#e8590c','Sem Saída':'#b42318','Pode dropar':'#0e7c86','Taxi squad':'#2b3f6b','Sem classificação':'#c9b79c'};
+const SCOL={'Intocável':'#12805c','Importante':'#2e90fa','OK':'#84a9d6','Candidato a WET':'#a15c07','Só Pela Regra':'#7f8f1f','Trade block':'#7a45d6','Potencial Anistia':'#e8590c','Sem Saída':'#b42318','Pode dropar':'#0e7c86','Taxi squad':'#2b3f6b','Sem classificação':'#c9b79c'};
 const RCL=new Set();
+
+function renderScat(){
+  const W=560,H=410,L=50,B=40,T=14,Rr=14,pw=W-L-Rr,ph=H-T-B,YM=48,X=v=>L+pw*v/90,Y=v=>T+ph*Math.sqrt(Math.min(v,YM)/YM),CU=[54.0,61.9,70.9];
+  let o=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Nota por salário dos jogadores do elenco">`;
+  [[0,CU[0],'#FECDCA'],[CU[0],CU[1],'#E4E7EC'],[CU[1],CU[2],'#CFE5FF'],[CU[2],90,'#CDF5DC']].forEach(([a,b,c])=>o+=`<rect x="${X(a).toFixed(1)}" y="${T}" width="${(X(b)-X(a)).toFixed(1)}" height="${ph}" fill="${c}"/>`);
+  for(let v=0;v<=90;v+=10) o+=`<line x1="${X(v)}" y1="${T}" x2="${X(v)}" y2="${T+ph}" stroke="#fff"/><text x="${X(v)}" y="${H-24}" text-anchor="middle" class="ax">${v}</text>`;
+  [0,2,5,10,20,30,40].forEach(v=>o+=`<line x1="${L}" y1="${Y(v).toFixed(1)}" x2="${W-Rr}" y2="${Y(v).toFixed(1)}" stroke="#C9D0DC" stroke-width=".6"/><text x="${L-6}" y="${(Y(v)+4).toFixed(1)}" text-anchor="end" class="ax">$${v}M</text>`);
+  CU.forEach(c=>o+=`<line x1="${X(c)}" y1="${T}" x2="${X(c)}" y2="${T+ph}" stroke="#667085" stroke-dasharray="3 3"/>`);
+  const zy=T+ph-6, zl=[[CU[0]/2,'abaixo do OK','#B42318'],[(CU[0]+CU[1])/2,'OK','#475467'],[(CU[1]+CU[2])/2,'Importante','#1570EF'],[(CU[2]+90)/2,'Intocável','#039855']];
+  zl.forEach(([x,t,c])=>o+=`<text x="${X(x)}" y="${zy}" text-anchor="middle" class="zl" fill="${c}">${t}</text>`);
+  o+=`<text x="${L+pw/2}" y="${H-7}" text-anchor="middle" class="axt">Nota (0 a 100)</text><text transform="translate(12,${T+ph/2}) rotate(-90)" text-anchor="middle" class="axt">Salário em 2027 (menor = melhor)</text>`;
+  const pts=DATA.roster.filter(p=>p.nota!=null&&p.sal!=null).sort((a,b)=>b.sal-a.sal), placed=[];
+  pts.forEach(p=>{const x=X(p.nota),y=Y(p.sal),col=SCOL[p.prat]||'#667085';
+    o+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5.6" fill="${col}" stroke="#fff" stroke-width="1.5" data-n="${esc(p.nome)}"><title>${esc(p.nome)} · ${p.prat} · nota ${p.nota.toFixed(1).replace('.',',')} · $${p.sal.toFixed(1).replace('.',',')}M</title></circle>`;
+    const lab=p.nome.split(' ').filter(s=>!/^(jr\.?|sr\.?|ii|iii|iv)$/i.test(s)).pop(), w=lab.length*5.6+2;
+    for(const [dx,dy,an] of [[8,4,'start'],[-8,4,'end'],[0,-9,'middle'],[0,17,'middle'],[8,-8,'start'],[-8,-8,'end'],[8,14,'start'],[-8,14,'end']]){
+      const lx=x+dx,x0=an==='start'?lx:(an==='end'?lx-w:lx-w/2),bx=[x0,y+dy-11,x0+w,y+dy+3];
+      if(x0<L||x0+w>W-Rr) continue;
+      if(placed.every(b=>bx[2]<b[0]||bx[0]>b[2]||bx[3]<b[1]||bx[1]>b[3])){placed.push(bx);o+=`<text x="${lx.toFixed(1)}" y="${(y+dy).toFixed(1)}" text-anchor="${an}" class="pl">${esc(lab)}</text>`;break}
+    }});
+  o+='</svg>';
+  const ks=ORDER.filter(k=>pts.some(p=>p.prat===k)), sem=DATA.roster.length-pts.length;
+  $('#rscat').innerHTML=`<div class="scat-wrap">${o}</div><div class="scat-leg">${ks.map(k=>`<span><i style="--c:${SCOL[k]}"></i>${k}</span>`).join('')}</div><p class="scat-note">Cada ponto é um jogador do seu elenco, colorido pela categoria. O eixo vertical é invertido e comprimido: quanto mais alto, mais barato o contrato. Embaixo à esquerda ficam os contratos caros para a nota que entregam. Toque num ponto para abrir o card.${sem?` ${sem} jogador${sem>1?'es':''} sem contrato em 2027 não aparece${sem>1?'m':''}.`:''}</p>`;
+  $('#rscat').onclick=e=>{const c=e.target.closest('circle[data-n]'); if(c) openCard(c.dataset.n)};
+}
 function renderRoster(){
   $('#cuts').innerHTML=[['Intocável','70,9'],['Importante','61,9'],['OK','54,0']].map(([a,b])=>`<div class="cut">${a} a partir de<b>${b}</b></div>`).join('');
   const by={}; DATA.roster.forEach(p=>(by[p.prat]=by[p.prat]||[]).push(p));
   const ks=ORDER.filter(k=>by[k]), tot=DATA.roster.length, SH={'Sem classificação':'Sem classif.','Candidato a WET':'Candidato a WET','Potencial Anistia':'Potencial Anistia','Só Pela Regra':'Só pela regra'};
   $('#rstrip').innerHTML=`<div class="rst-sub">${tot} jogadores no elenco · clique numa categoria para ir até ela</div><div class="rstrip">${ks.map(k=>`<button type="button" class="${k==='Sem classificação'?'sc-l':''}" data-go="${k}" style="--sc:${SCOL[k]};flex:${by[k].length} 1 0;min-width:74px" title="${k}: ${by[k].length} (${Math.round(100*by[k].length/tot)}%)"><b>${by[k].length}</b><small>${SH[k]||k}</small></button>`).join('')}</div>`;
+  renderScat();
   $('#rstrip').onclick=e=>{const b=e.target.closest('button[data-go]'); if(!b) return; const d=document.querySelector(`#roster-body details.shelf[data-rs="${b.dataset.go}"]`); if(!d) return; d.open=true; d.scrollIntoView({behavior:'smooth',block:'start'})};
   $('#roster-body').innerHTML=ORDER.filter(k=>by[k]).map(k=>{
     const ps=by[k].sort((a,b)=>(b.nota??-1)-(a.nota??-1));
