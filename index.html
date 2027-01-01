@@ -192,6 +192,12 @@ h2{font:700 26px var(--fd);text-transform:uppercase;letter-spacing:.03em;margin:
 .scat-wrap circle{cursor:pointer}.scat-wrap circle:hover{stroke:#14213a;stroke-width:2.5}
 .scat-note{font-size:12.5px;color:var(--mute);margin:8px 2px 0}
 .scat-leg{display:flex;flex-wrap:wrap;gap:6px 12px;margin:8px 2px 0;font-size:12px;color:var(--mute)}.scat-leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;background:var(--c)}
+.cx .wkc{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}.cx .seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.cx .seg button{border:0;background:transparent;color:var(--mute);font:600 13px var(--fb);padding:6px 12px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}.cx .seg button.on{background:var(--ink);color:var(--card)}
+.cx .seg button i{width:9px;height:9px;border-radius:50%;background:var(--yc)}
+.cx .wkw{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:6px}.cx .wksvg{display:block;width:100%;height:auto}.cx .wx{font:11px var(--fb);fill:var(--mute)}
+.cx .wkt{overflow-x:auto;margin-top:8px}.cx .wkt table{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}.cx .wkt th{font-weight:600;color:var(--mute);text-align:right;padding:4px 6px;white-space:nowrap}.cx .wkt td{text-align:right;padding:5px 6px;border-top:1px solid var(--line);white-space:nowrap}.cx .wkt td:first-child,.cx .wkt th:first-child{text-align:left}.cx .wkt td i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.cn{all:unset;cursor:pointer;color:inherit;font:inherit;border-bottom:1px dotted currentColor}.cn:hover,.cn:focus-visible{border-bottom-style:solid;outline:0}
 .rstrip{display:flex;gap:2px;margin:14px 0 4px;border-radius:12px;overflow:hidden}
 .rstrip button{all:unset;box-sizing:border-box;cursor:pointer;color:#fff;text-align:center;padding:9px 4px;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--sc);transition:filter .15s}
 .rstrip button:hover,.rstrip button:focus-visible{filter:brightness(1.12)}
@@ -751,7 +757,7 @@ function renderAlvos(){
     return `<details class="shelf" data-sh="${s[0]}" ${SHCL.has(s[0])?'':'open'} style="--sc:${s[2]}"><summary><h3>${s[0]}<span class="n">${ts.length}</span></h3></summary><div class="tgrid">${ts.map(t=>{
       const b=build(t.price), ex=example(b.gap);
       return `<article class="tc" style="--sc:${s[2]};--sbg:${s[3]}">
-      <div class="hd"><div><div class="nm">${esc(t.nome)}${t.st&&t.st!=='ativo'?` <span class="chip p" title="Status no Black Belt em 26/12">${t.st==='IR'?'IR':'taxi'}</span>`:''}${bcChip(t.bc)}</div><div class="who">${t.pos} · ${esc(t.nfl)} · de ${esc(t.dono)} · ${f1(t.idade)} anos · ${t.anos} ${t.anos===1?'ano':'anos'} de contrato</div></div><span class="tag">×${f2(t.ef)}</span></div>
+      <div class="hd"><div><div class="nm"><button type="button" class="cn" data-card="${esc(t.nome)}">${esc(t.nome)}</button>${t.st&&t.st!=='ativo'?` <span class="chip p" title="Status no Black Belt em 26/12">${t.st==='IR'?'IR':'taxi'}</span>`:''}${bcChip(t.bc)}</div><div class="who">${t.pos} · ${esc(t.nfl)} · de ${esc(t.dono)} · ${f1(t.idade)} anos · ${t.anos} ${t.anos===1?'ano':'anos'} de contrato</div></div><span class="tag">×${f2(t.ef)}</span></div>
       <div class="nums"><div><b>${f2(t.ef)}</b><span>Coef.</span></div><div><b>${f0(t.nota)}</b><span>Nota</span></div><div><b>+${f1(t.ganho)}</b><span>Ganho ppg</span></div><div><b>${f1(t.price)}</b><span>Preço V</span></div><div><b>${t.saldo>=0?'+':''}${f1(t.saldo)}</b><span>Saldo</span></div></div>
       <div class="pk">${b.combo.map(k=>`<span class="p">${esc(k)}</span>`).join('')}${b.gap>=.5?`<span class="c">(jogadores - ${f0(b.gap)} pontos)</span>`:''}</div>
       ${ex?`<div class="ex">Exemplo para fechar: ${esc(ex)}</div>`:''}
@@ -797,7 +803,7 @@ function rowHTML(a,side){
   const chip=a.st&&a.st!=='ativo'?` <span class="chip p">${a.st==='IR'?'IR':'taxi'}</span>`:'';
   const ind=(a.ind?` <span class="chip me">${esc(TF)}</span>`:'')+bcChip(a.bc);
   const meta=a.tipo==='p'?esc(a.sub||''):`${a.pos} · ${esc(a.nfl||'')}${a.idade?' · '+f1(a.idade)+' anos':''}${a.anos?' · '+a.anos+(a.anos===1?' ano':' anos')+' de contrato':''}${a.ganho!=null?' · ganho +'+f1(a.ganho)+' ppg':''}${a.ef!=null?' · coef. ×'+f2(a.ef):''}${a.sem?' · sem preço no modelo':''}`;
-  return `<div class="tx-row${a.sh&&a.sh[0]==='Prioridade máxima'?' top':''}"><div><div class="nm">${esc(a.nome)}${tag}${chip}${ind}</div><div class="mt">${meta}</div></div><div class="vv">${f1(a.v)}<button class="x" data-rm="${side}" data-k="${esc(a.key)}" title="Remover">×</button></div></div>`;
+  return `<div class="tx-row${a.sh&&a.sh[0]==='Prioridade máxima'?' top':''}"><div><div class="nm"><button type="button" class="cn" data-card="${esc(a.nome)}">${esc(a.nome)}</button>${tag}${chip}${ind}</div><div class="mt">${meta}</div></div><div class="vv">${f1(a.v)}<button class="x" data-rm="${side}" data-k="${esc(a.key)}" title="Remover">×</button></div></div>`;
 }
 function ddHTML(list,q,side){
   const n=norm(q.trim()), sel=new Set(side==='L'?TX.give:TX.get);
@@ -887,7 +893,7 @@ function renderFA(){
       const chips=(x.seu?'<span class="chip p">seu, vence em 2026</span>':'')+(x.src==='3:2:1 histórico'&&nome!=='Apostas'?'<span class="chip">histórico 3:2:1</span>':'')+(x.baixa?'<span class="chip me">baixa confiança</span>':'')+(x.pos==='QB'?'<span class="chip">sem vaga de QB</span>':'')+(nome==='Apostas'?(x.ult!=null?`<span class="chip">último jogo em ${x.ult}</span>`:`<span class="chip">${f0(x.g26||0)} jogos em 2026</span>`):'');
       const nums=nome==='Apostas'?`<div><b>${f1(x.idade)}</b><span>Idade</span></div><div><b>${f1(x.p27)}</b><span>Proj.</span></div>${x.p_ret!=null?`<div><b>${Math.round(x.p_ret*100)}%</b><span>Volta</span></div>`:`<div><b>${f0(x.nota)}</b><span>Nota</span></div>`}<div><b>$1M</b><span>Lance</span></div>`:`<div><b>${f1(x.idade)}</b><span>Idade</span></div><div><b>${f1(x.p27)}</b><span>Proj. 27</span></div><div><b>${x.N}</b><span>${x.N===1?'Ano':'Anos'}</span></div><div><b>$${f0(x.tot)}M</b><span>Total rec.</span></div>`;
       const bids=nome==='Apostas'?'':`<div class="bids"><div><span>MÍN</span><b>$${f1(x.mn)}M</b></div><div class="rc"><span>RECOM.</span><b>$${f1(x.rec)}M</b></div><div><span>MÁX</span><b>$${f1(x.mx)}M</b></div></div>`;
-      return `<article class="tc" style="--sc:${col};--sbg:${bg}"><div class="hd"><div><div class="nm">${esc(x.nome)}</div><div class="who">${x.pos} · ${esc(x.nfl||'sem time')} · ${esc(x.origem)}</div></div><span class="tag">${f0(x.nota)}</span></div><div class="nums">${nums}</div>${bids}<div class="pk">${chips}</div></article>`}).join('')}</div>`:'<div class="empty">Nenhum jogador nesta prateleira com o filtro atual.</div>')+'</div>'}).join('');
+      return `<article class="tc" style="--sc:${col};--sbg:${bg}"><div class="hd"><div><div class="nm"><button type="button" class="cn" data-card="${esc(x.nome)}">${esc(x.nome)}</button></div><div class="who">${x.pos} · ${esc(x.nfl||'sem time')} · ${esc(x.origem)}</div></div><span class="tag">${f0(x.nota)}</span></div><div class="nums">${nums}</div>${bids}<div class="pk">${chips}</div></article>`}).join('')}</div>`:'<div class="empty">Nenhum jogador nesta prateleira com o filtro atual.</div>')+'</div>'}).join('');
 }
 $('#fa-pos').onchange=e=>{FP=e.target.value;try{localStorage.setItem('colts27fa'+KS,FP)}catch(x){} renderFA()};
 function upd(){save();syncControls();renderAlvos();renderTrocas()}
@@ -896,12 +902,70 @@ function upd(){save();syncControls();renderAlvos();renderTrocas()}
 const sg=x=>(x>0?'+':x<0?'−':'')+f2(Math.abs(x));
 const pcol=p=>p>=75?'var(--good)':p>=50?'var(--mid)':p>=25?'var(--flat)':'var(--bad)';
 const prow=(l,v,p)=>`<div class="pr"><span class="l">${esc(l)}</span><span class="v">${esc(v)}</span><span class="trk">${p==null?'':`<i style="width:${Math.max(3,p)}%;background:${pcol(p)}"></i>`}</span><span class="pn" style="color:${p==null?'var(--mute)':pcol(p)}">${p==null?'n/d':p}</span></div>`;
+
+let CHS={view:'sem',yrs:['2026']}, CHP=null;
+function findPly(n){
+  if(roster[n]) return {p:roster[n],t:'elenco'};
+  const a=(DATA.alvos||[]).find(x=>x.nome===n); if(a) return {p:a,t:'alvo'};
+  const f=((DATA.fa||{}).lista||[]).find(x=>x.nome===n); if(f) return {p:f,t:'fa'};
+  return null;
+}
+function subLine(F){
+  const p=F.p, b=[p.pos, esc(p.nfl||'sem time'), p.idade!=null?f1(p.idade)+' anos':'idade n/d'];
+  if(F.t==='elenco'){ b.push('prateleira <b>'+esc(p.prat)+'</b>'); if(p.nota!=null) b.push('nota '+f1(p.nota)); if(p.sal!=null) b.push('$'+f1(p.sal)+'M'); if(p.anos!=null) b.push(p.anos+(p.anos===1?' ano':' anos')+' de contrato') }
+  else if(F.t==='alvo'){ b.push('de '+esc(p.dono)); if(p.nota!=null) b.push('nota '+f0(p.nota)); b.push(p.anos+(p.anos===1?' ano':' anos')+' de contrato'); const t=calc().find(x=>x.nome===p.nome); if(t) b.push('coef. <b>'+f2(t.ef)+'</b> · preço V '+f1(t.price)+' · ganho +'+f1(t.ganho)+' ppg') }
+  else { b.push(esc(p.origem||'free agent')); if(p.nota!=null) b.push('nota '+f0(p.nota)); if(p.rec!=null) b.push('lance recomendado $'+f1(p.rec)+'M por ano') }
+  return b.join(' · ');
+}
+const WKC={'2026':'#2e90fa','2025':'#f79009','2024':'#7a869c'};
+function wkStats(arr,rep){
+  const v=arr.filter(x=>x!=null); if(!v.length) return null;
+  const s=[...v].sort((a,b)=>a-b), n=v.length, m=v.reduce((a,b)=>a+b,0)/n, sd=Math.sqrt(v.reduce((a,b)=>a+(b-m)*(b-m),0)/n), md=n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2, l4=v.slice(-4), m4=l4.reduce((a,b)=>a+b,0)/l4.length;
+  return {n,m,md,mx:s[n-1],mn:s[0],sd,ok:v.filter(x=>x>=rep).length/n,m4};
+}
+function wkHTML(d){
+  const W=d.wk, pos=String(CHP.pos).split('/')[0], rep=(DATA.repl||{})[pos];
+  if(!W||!Object.keys(W).length) return '<p class="nt">Sem pontuação semanal de 2024 a 2026 para este jogador.</p>';
+  const yrs=['2026','2025','2024'].filter(y=>W[y]), sel=CHS.yrs.filter(y=>W[y]);
+  const ctr=`<div class="wkc"><div class="seg"><button type="button" data-wk="v:sem" class="${CHS.view==='sem'?'on':''}">Semana a semana</button><button type="button" data-wk="v:ano" class="${CHS.view==='ano'?'on':''}">Ano a ano</button></div>${CHS.view==='sem'?`<div class="seg">${yrs.map(y=>`<button type="button" data-wk="y:${y}" class="${sel.length===1&&sel[0]===y?'on':''}" style="--yc:${WKC[y]}"><i></i>${y}</button>`).join('')}${yrs.length>1?`<button type="button" data-wk="y:all" class="${sel.length>1?'on':''}">Comparar anos</button>`:''}</div>`:''}</div>`;
+  const Wd=560,H=250,L=40,R=12,T=14,B=30,pw=Wd-L-R,ph=H-T-B;
+  const all=(CHS.view==='sem'?sel:yrs).flatMap(y=>W[y].filter(x=>x!=null)); let mxv=Math.max(rep||0,...all,10); mxv=Math.ceil(mxv/10)*10;
+  const Y=v=>T+ph*(1-Math.max(v,0)/mxv);
+  let o=`<svg viewBox="0 0 ${Wd} ${H}" class="wksvg" role="img" aria-label="Pontos por jogo">`;
+  for(let v=0;v<=mxv;v+=10) o+=`<line x1="${L}" y1="${Y(v)}" x2="${Wd-R}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end" class="wx">${v}</text>`;
+  if(rep!=null) o+=`<line x1="${L}" y1="${Y(rep)}" x2="${Wd-R}" y2="${Y(rep)}" stroke="#b42318" stroke-dasharray="5 4" stroke-width="1.2"/><text x="${Wd-R}" y="${Y(rep)-4}" text-anchor="end" class="wx" fill="#b42318" style="fill:#b42318">reposição ${f1(rep)}</text>`;
+  let tab='';
+  if(CHS.view==='sem'){
+    const X=w=>L+pw*(w-1)/17; for(let w=1;w<=18;w++) o+=`<text x="${X(w)}" y="${H-12}" text-anchor="middle" class="wx">${w}</text>`;
+    o+=`<text x="${L+pw/2}" y="${H-1}" text-anchor="middle" class="wx">Semana</text>`;
+    [...sel].reverse().forEach(y=>{const a=W[y]; let seg=[]; const flush=()=>{if(seg.length>1) o+=`<polyline points="${seg.join(' ')}" fill="none" stroke="${WKC[y]}" stroke-width="2"/>`; seg=[]};
+      a.forEach((v,i)=>{ if(v==null){flush();return} seg.push(X(i+1).toFixed(1)+','+Y(v).toFixed(1)) }); flush();
+      a.forEach((v,i)=>{ if(v!=null) o+=`<circle cx="${X(i+1).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="4" fill="${WKC[y]}" stroke="#fff" stroke-width="1.2"><title>${y}, semana ${i+1}: ${f1(v)} pontos</title></circle>` }) });
+    tab=sel;
+  } else {
+    const n=yrs.length, ys=[...yrs].reverse(), X=i=>L+pw*(i+.5)/ys.length;
+    ys.forEach((y,i)=>{const s=wkStats(W[y],rep||0); if(!s) return; const bw=Math.min(90,pw/ys.length*.55);
+      o+=`<rect data-wk="d:${y}" x="${X(i)-bw/2}" y="${Y(s.m)}" width="${bw}" height="${T+ph-Y(s.m)}" rx="4" fill="${WKC[y]}" opacity=".85" style="cursor:pointer"><title>${y}: ${f1(s.m)} ppg em ${s.n} jogos. Clique para ver semana a semana.</title></rect>`;
+      W[y].forEach(v=>{ if(v!=null) o+=`<circle cx="${(X(i)+((v*7)%13-6)*bw/26).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="2.6" fill="#1b2433" opacity=".55"/>` });
+      o+=`<text x="${X(i)}" y="${Y(s.m)-6}" text-anchor="middle" class="wx" style="font-weight:700;fill:var(--ink)">${f1(s.m)}</text><text x="${X(i)}" y="${H-12}" text-anchor="middle" class="wx">${y} · ${s.n} jogos</text>` });
+    tab=yrs;
+  }
+  o+='</svg>';
+  const rows=tab.map(y=>{const s=wkStats(W[y],rep||0); return s?`<tr><td><i style="background:${WKC[y]}"></i>${y}</td><td>${s.n}</td><td>${f1(s.m)}</td><td>${f1(s.mn)} a ${f1(s.mx)}</td><td>${Math.round(s.ok*100)}% dos jogos</td></tr>`:''}).join('');
+  return ctr+`<div class="wkw">${o}</div><div class="wkt"><table><thead><tr><th></th><th>Jogos</th><th>Média</th><th>Pior a melhor</th><th>Acima da reposição</th></tr></thead><tbody>${rows}</tbody></table></div><div class="nt">Pontos na pontuação da liga, um ponto por jogo (semana de folga ou sem jogo fica sem ponto). <b>Acima da reposição</b> = em quantos jogos ele fez mais pontos que o nível de reposição da posição (linha tracejada); quanto maior, mais regular.${CHS.view==='ano'?' Toque numa barra para abrir semana a semana.':''}</div>`;
+}
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-card]'); if(c&&!e.target.closest('#cx')){ e.preventDefault(); e.stopPropagation(); openCard(c.dataset.card); return }
+  const k=e.target.closest('#wkbox [data-wk]'); if(!k||!CHP||!CHP.det) return; const [a,v]=k.dataset.wk.split(':');
+  if(a==='v'){CHS.view=v} else if(a==='y'){ CHS.yrs=v==='all'?['2026','2025','2024']:[v] } else if(a==='d'){CHS.view='sem';CHS.yrs=[v]}
+  $('#wkbox').innerHTML=wkHTML(CHP.det)});
 function openCard(nome){
-  const p=roster[nome]; if(!p) return; const d=p.det;
+  const F=findPly(nome); if(!F) return; const p=F.p, d=p.det; CHS={view:'sem',yrs:['2026']}; CHP=p;
   let h=`<button class="x" aria-label="Fechar" id="cx-x">×</button><h2>${esc(p.nome)}</h2>
-  <div class="sub">${p.pos} · ${esc(p.nfl)} · ${p.idade!=null?f1(p.idade)+' anos':'idade n/d'} · prateleira <b>${esc(p.prat)}</b>${p.nota!=null?' · nota '+f1(p.nota):''}${p.sal!=null?' · $'+f1(p.sal)+'M':''}${p.anos!=null?' · '+p.anos+(p.anos===1?' ano':' anos')+' de contrato':''}</div>`;
+  <div class="sub">${subLine(F)}</div>`;
   if(!d){ h+=`<p class="nt">Sem estatísticas de 2026 nem projeção detalhada para este jogador.</p>`; }
   else{
+    h+=`<h4>Pontuação jogo a jogo</h4><div id="wkbox">${wkHTML(d)}</div>`;
     h+=`<h4>Projeção para 2027</h4>${d.p27==null?'<p class="nt">Sem projeção própria no modelo para este jogador; o Elenco usa o nível de reposição da posição ('+f1(p.proj27)+' ppg).</p>':''}<div class="kp">${d.p27!=null?`<div><b>${f1(d.p27)}</b><span>ppg em 2027</span></div>`:''}${d.p28!=null?`<div><b>${f1(d.p28)}</b><span>ppg em 2028</span></div>`:''}${d.p29!=null?`<div><b>${f1(d.p29)}</b><span>ppg em 2029</span></div>`:''}${d.pp27!=null?`<div><b style="color:${pcol(d.pp27)}">${d.pp27}º</b><span>percentil da projeção 2027 na posição</span></div>`:''}</div>`;
     if(d.base_adj!=null){
       const pend=d.d_idade, les=d.d_les;
