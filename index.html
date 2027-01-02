@@ -184,7 +184,7 @@ h2{font:700 26px var(--fd);text-transform:uppercase;letter-spacing:.03em;margin:
 <header class="top"><div class="in">
   <div class="kick"><span id="kick-t">Dirty Birds AFC · Dynasty · Rebuild</span><a class="ligasel" id="home-link" href="?home=1">← Minhas ligas</a><span class="brand-sm"><svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><rect x="5" y="5" width="22" height="25" rx="3" fill="none" stroke="#6ea8fe" stroke-width="2"/><rect x="11" y="2.5" width="10" height="6" rx="2" fill="#6ea8fe"/><path d="M10 12l4 4M14 12l-4 4" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="21" cy="25" r="2.6" fill="none" stroke="#fff" stroke-width="2"/><path d="M13 22c4 0 5-4 8-5" stroke="#6ea8fe" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M19.5 14.5l2.5 2.5-3.2.8z" fill="#6ea8fe"/></svg>Prancheta <b>Dynasty</b></span></div>
   <h1 id="h1-t">Indianapolis Colts</h1>
-  <div class="sub">Elenco em prateleiras, alvos de troca com preço em picks e valor do seu capital de draft. Dados da temporada 2026 até a semana 15, projeções para 2027 a 2029, com teto salarial estimado de $325M em 2027 e contratos conferidos com o Black Belt em 26/12.</div>
+  <div class="sub">Elenco em prateleiras, alvos de troca com preço em picks e valor do seu capital de draft. Dados da temporada 2026 até a semana 16, projeções para 2027 a 2029, com teto salarial estimado de $325M em 2027 e contratos conferidos com o Black Belt em 26/12. <b>Atualizado em 02/01/2027.</b></div>
   <div class="fase top" id="fase-top"></div>
   <nav class="tabs" role="tablist" aria-label="Seções">
     <button class="tab" role="tab" id="t-roster" data-v="roster">Elenco</button>
@@ -646,7 +646,7 @@ table.pt{border-collapse:collapse;width:100%;max-width:640px;background:var(--ca
 </ul>
 <h3>Limites do protótipo</h3>
 <ul>
-<li>Os dados são um retrato da temporada 2026 até a semana 15. Contratos conferidos com o Black Belt em 26/12.</li>
+<li>Os dados são um retrato da temporada 2026 até a semana 16. Contratos conferidos com o Black Belt em 26/12. Última atualização: 02/01/2027.</li>
 <li>Cada alvo é avaliado sozinho. O ganho de dois jogadores da mesma posição não soma.</li>
 <li>Sem taxa de consolidação (dar várias picks por um jogador) e sem ajuste por teto salarial nas trocas.</li>
 </ul>
@@ -1165,7 +1165,7 @@ renderRoster();renderSetor();renderPicks();syncControls();renderAlvos();renderTr
 <script>
 // ---- fase da temporada (datas do regulamento da liga; ajuste aqui se o calendario mudar)
 const FASES=[
- {id:1,ate:'2027-01-10T23:59',nome:'Temporada regular da NFL',cor:'#1d6fb8',curto:'Temporada',txt:'A temporada regular da NFL termina em 10/01 (semana 18) e os dados do site vão até a semana 15. Em 01/01 a liga vira para a off-season: todos os contratos perdem 1 ano, os salários sobem 20% e o teto passa a ser flexível. Elencos e projeções ainda podem mudar com lesões, descansos de titulares e cortes.'},
+ {id:1,ate:'2027-01-10T23:59',nome:'Temporada regular da NFL',cor:'#1d6fb8',curto:'Temporada',txt:'A temporada regular da NFL termina em 10/01 (semana 18) e os dados do site vão até a semana 16. Em 01/01 a liga vira para a off-season: todos os contratos perdem 1 ano, os salários sobem 20% e o teto passa a ser flexível. Elencos e projeções ainda podem mudar com lesões, descansos de titulares e cortes.'},
  {id:2,ate:'2027-03-31T23:59',nome:'Off-season, antes da free agency',cor:'#c4620a',curto:'Off-season',txt:'Período de espera, sem free agency nem draft. As análises usam o <b>elenco atual, pré-free agency</b>. Posições vazias usam o nível de reposição e os contratos que vencem agora ainda contam como parte do elenco, porque só viram free agents em 16/04.'},
  {id:3,ate:'2027-04-15T23:59',nome:'Janela de tags e anistia (01 a 14/04)',cor:'#7a3fb3',curto:'Tags e anistia',txt:'Entre 01 e 14/04 cada GM define Franchise Tag, Waiver Extension Tag (WET), holdouts e a cláusula de anistia. O elenco ainda é o <b>pré-free agency</b>: quem vai para o leilão só fica claro depois dessas decisões.'},
  {id:4,ate:'2027-06-04T23:59',nome:'Trocas abertas, antes do leilão de free agency',cor:'#0f7b8a',curto:'Trocas abertas',txt:'Em 16/04 os contratos de 0 anos viram free agents (exceto quem recebeu tag), o leilão de Franchise Tag corre até 30/04 e as trocas abrem. As análises usam o <b>elenco depois das tags</b>, antes do leilão de free agency de 05/06.'},
